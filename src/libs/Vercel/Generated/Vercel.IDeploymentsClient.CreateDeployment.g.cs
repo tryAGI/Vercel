@@ -26,7 +26,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::Vercel.AutoSDKSharedfa14d5567a1f8352, global::Vercel.CreateDeploymentResponse2>> CreateDeploymentAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::Vercel.AutoSDKShared6150004703e5eef8, global::Vercel.CreateDeploymentResponse2>> CreateDeploymentAsync(
 
             global::Vercel.CreateDeploymentRequest request,
             global::Vercel.CreateDeploymentForceNew? forceNew = default,
@@ -57,7 +57,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::Vercel.AutoSDKSharedfa14d5567a1f8352, global::Vercel.CreateDeploymentResponse2>>> CreateDeploymentAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::Vercel.AutoSDKShared6150004703e5eef8, global::Vercel.CreateDeploymentResponse2>>> CreateDeploymentAsResponseAsync(
 
             global::Vercel.CreateDeploymentRequest request,
             global::Vercel.CreateDeploymentForceNew? forceNew = default,
@@ -136,7 +136,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::Vercel.AutoSDKSharedfa14d5567a1f8352, global::Vercel.CreateDeploymentResponse2>> CreateDeploymentAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::Vercel.AutoSDKShared6150004703e5eef8, global::Vercel.CreateDeploymentResponse2>> CreateDeploymentAsync(
             string name,
             global::Vercel.CreateDeploymentForceNew? forceNew = default,
             global::Vercel.CreateDeploymentSkipAutoDetectionConfirmation? skipAutoDetectionConfirmation = default,
@@ -148,7 +148,7 @@ namespace Vercel
             global::System.Collections.Generic.IList<global::Vercel.OneOf<global::Vercel.CreateDeploymentRequestFileInlinedFile, global::Vercel.CreateDeploymentRequestFileUploadedFile>>? files = default,
             string? gitAccessToken = default,
             global::Vercel.CreateDeploymentRequestGitMetadata? gitMetadata = default,
-            global::Vercel.AnyOf<global::Vercel.CreateDeploymentRequestGitSourceVariant1, global::Vercel.CreateDeploymentRequestGitSourceVariant2, global::Vercel.CreateDeploymentRequestGitSourceVariant3, global::Vercel.CreateDeploymentRequestGitSourceVariant4, global::Vercel.CreateDeploymentRequestGitSourceVariant5, global::Vercel.CreateDeploymentRequestGitSourceVariant6, global::Vercel.CreateDeploymentRequestGitSourceVariant7, global::Vercel.CreateDeploymentRequestGitSourceVariant8, global::Vercel.CreateDeploymentRequestGitSourceVariant9>? gitSource = default,
+            global::Vercel.AnyOf<global::Vercel.CreateDeploymentRequestGitSourceVariant1, global::Vercel.CreateDeploymentRequestGitSourceVariant2, global::Vercel.CreateDeploymentRequestGitSourceVariant3, global::Vercel.CreateDeploymentRequestGitSourceVariant4, global::Vercel.CreateDeploymentRequestGitSourceVariant5, global::Vercel.CreateDeploymentRequestGitSourceVariant6, global::Vercel.CreateDeploymentRequestGitSourceVariant7, global::Vercel.CreateDeploymentRequestGitSourceVariant8, global::Vercel.CreateDeploymentRequestGitSourceVariant9, global::Vercel.CreateDeploymentRequestGitSourceVariant10>? gitSource = default,
             global::System.Collections.Generic.Dictionary<string, string>? meta = default,
             string? monorepoManager = default,
             string? project = default,

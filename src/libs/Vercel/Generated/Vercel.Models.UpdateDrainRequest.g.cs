@@ -74,6 +74,12 @@ namespace Vercel
         public global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>? Source { get; set; }
 
         /// <summary>
+        /// Whether Vercel may pause the drain when most of its deliveries keep failing for 3 days. Defaults to `true`. Failure emails are sent either way.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("enableAutoPause")]
+        public bool? EnableAutoPause { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -92,6 +98,9 @@ namespace Vercel
         /// <param name="transforms"></param>
         /// <param name="status"></param>
         /// <param name="source"></param>
+        /// <param name="enableAutoPause">
+        /// Whether Vercel may pause the drain when most of its deliveries keep failing for 3 days. Defaults to `true`. Failure emails are sent either way.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -105,7 +114,8 @@ namespace Vercel
             global::System.Collections.Generic.IList<global::Vercel.UpdateDrainRequestSamplingItem>? sampling,
             global::System.Collections.Generic.IList<global::Vercel.UpdateDrainRequestTransform>? transforms,
             global::Vercel.UpdateDrainRequestStatus? status,
-            global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>? source)
+            global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>? source,
+            bool? enableAutoPause)
         {
             this.Name = name;
             this.Projects = projects;
@@ -117,6 +127,7 @@ namespace Vercel
             this.Transforms = transforms;
             this.Status = status;
             this.Source = source;
+            this.EnableAutoPause = enableAutoPause;
         }
 
         /// <summary>

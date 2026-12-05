@@ -37,6 +37,7 @@ namespace Vercel
             ref string? target,
             ref double? to,
             ref string? users,
+            ref string? creators,
             ref double? since,
             ref double? until,
             ref string? state,
@@ -56,6 +57,7 @@ namespace Vercel
             string? target,
             double? to,
             string? users,
+            string? creators,
             double? since,
             double? until,
             string? state,
@@ -75,7 +77,7 @@ namespace Vercel
 
         /// <summary>
         /// List deployments<br/>
-        /// List deployments under the authenticated user or team. If a deployment hasn't finished uploading (is incomplete), the `url` property will have a value of `null`.
+        /// List deployments under the authenticated user or team. If a deployment hasn't finished uploading (is incomplete), the `url` property will have a value of `null`. To filter by a metadata key, add `meta-&lt;key&gt;=&lt;value&gt;` to the query string. For example, send `meta-prId=42` to get deployments that have `meta.prId` equal to `"42"`.
         /// </summary>
         /// <param name="app">
         /// Name of the deployment.<br/>
@@ -109,6 +111,10 @@ namespace Vercel
         /// Filter out deployments based on users who have created the deployment.<br/>
         /// Example: kr1PsOIzqEL5Xg6M4VZcZosf,K4amb7K9dAt5R2vBJWF32bmY
         /// </param>
+        /// <param name="creators">
+        /// Filter out deployments based on their creators.<br/>
+        /// Example: kr1PsOIzqEL5Xg6M4VZcZosf,cl_x7Bk2mQ9sV4nP1rT
+        /// </param>
         /// <param name="since">
         /// Get Deployments created after this JavaScript timestamp.<br/>
         /// Example: 1540095775941L
@@ -125,10 +131,10 @@ namespace Vercel
         /// Filter deployments based on their rollback candidacy
         /// </param>
         /// <param name="branch">
-        /// Filter deployments based on the branch name
+        /// Filter deployments by branch name. This filter matches `gitSource.ref`, `meta.githubCommitRef`, `meta.gitlabCommitRef`, `meta.bitbucketCommitRef`, `meta.cursorOriginCommitRef`, or `meta.gitCommitRef`.
         /// </param>
         /// <param name="sha">
-        /// Filter deployments based on the SHA
+        /// Filter deployments by commit SHA. This filter matches `gitSource.sha`, `meta.githubCommitSha`, `meta.gitlabCommitSha`, `meta.bitbucketCommitSha`, `meta.cursorOriginCommitSha`, or `meta.gitCommitSha`.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -148,6 +154,7 @@ namespace Vercel
             string? target = default,
             double? to = default,
             string? users = default,
+            string? creators = default,
             double? since = default,
             double? until = default,
             string? state = default,
@@ -168,6 +175,7 @@ namespace Vercel
                 target: target,
                 to: to,
                 users: users,
+                creators: creators,
                 since: since,
                 until: until,
                 state: state,
@@ -184,7 +192,7 @@ namespace Vercel
         }
         /// <summary>
         /// List deployments<br/>
-        /// List deployments under the authenticated user or team. If a deployment hasn't finished uploading (is incomplete), the `url` property will have a value of `null`.
+        /// List deployments under the authenticated user or team. If a deployment hasn't finished uploading (is incomplete), the `url` property will have a value of `null`. To filter by a metadata key, add `meta-&lt;key&gt;=&lt;value&gt;` to the query string. For example, send `meta-prId=42` to get deployments that have `meta.prId` equal to `"42"`.
         /// </summary>
         /// <param name="app">
         /// Name of the deployment.<br/>
@@ -218,6 +226,10 @@ namespace Vercel
         /// Filter out deployments based on users who have created the deployment.<br/>
         /// Example: kr1PsOIzqEL5Xg6M4VZcZosf,K4amb7K9dAt5R2vBJWF32bmY
         /// </param>
+        /// <param name="creators">
+        /// Filter out deployments based on their creators.<br/>
+        /// Example: kr1PsOIzqEL5Xg6M4VZcZosf,cl_x7Bk2mQ9sV4nP1rT
+        /// </param>
         /// <param name="since">
         /// Get Deployments created after this JavaScript timestamp.<br/>
         /// Example: 1540095775941L
@@ -234,10 +246,10 @@ namespace Vercel
         /// Filter deployments based on their rollback candidacy
         /// </param>
         /// <param name="branch">
-        /// Filter deployments based on the branch name
+        /// Filter deployments by branch name. This filter matches `gitSource.ref`, `meta.githubCommitRef`, `meta.gitlabCommitRef`, `meta.bitbucketCommitRef`, `meta.cursorOriginCommitRef`, or `meta.gitCommitRef`.
         /// </param>
         /// <param name="sha">
-        /// Filter deployments based on the SHA
+        /// Filter deployments by commit SHA. This filter matches `gitSource.sha`, `meta.githubCommitSha`, `meta.gitlabCommitSha`, `meta.bitbucketCommitSha`, `meta.cursorOriginCommitSha`, or `meta.gitCommitSha`.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -257,6 +269,7 @@ namespace Vercel
             string? target = default,
             double? to = default,
             string? users = default,
+            string? creators = default,
             double? since = default,
             double? until = default,
             string? state = default,
@@ -280,6 +293,7 @@ namespace Vercel
                 target: ref target,
                 to: ref to,
                 users: ref users,
+                creators: ref creators,
                 since: ref since,
                 until: ref until,
                 state: ref state,
@@ -324,6 +338,7 @@ namespace Vercel
                                 .AddOptionalParameter("target", target)
                                 .AddOptionalParameter("to", to?.ToString())
                                 .AddOptionalParameter("users", users)
+                                .AddOptionalParameter("creators", creators)
                                 .AddOptionalParameter("since", since?.ToString())
                                 .AddOptionalParameter("until", until?.ToString())
                                 .AddOptionalParameter("state", state)
@@ -381,6 +396,7 @@ namespace Vercel
                     target: target,
                     to: to,
                     users: users,
+                    creators: creators,
                     since: since,
                     until: until,
                     state: state,
@@ -591,7 +607,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_400 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_400,
                                     responseBody: __content_400,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -623,7 +639,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_401 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_401 is { Length: > 0 } ? __content_401 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_401,
                                     responseBody: __content_401,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -655,7 +671,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_403 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
                                     responseBody: __content_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -687,7 +703,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_404 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
                                     responseBody: __content_404,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -719,7 +735,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_410 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_410 is { Length: > 0 } ? __content_410 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_410,
                                     responseBody: __content_410,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -751,7 +767,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_422 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_422 is { Length: > 0 } ? __content_422 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_422,
                                     responseBody: __content_422,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -793,7 +809,7 @@ namespace Vercel
                                 {
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -838,7 +854,7 @@ namespace Vercel
 
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

@@ -72,7 +72,9 @@ namespace Vercel
         /// <param name="slug">
         /// Example: my-team-url-slug
         /// </param>
-        /// <param name="autoExposeSystemEnvs"></param>
+        /// <param name="autoExposeSystemEnvs">
+        /// Specifies if Vercel adds System Environment Variables to builds and deployments of the project. A new project starts with `true`.
+        /// </param>
         /// <param name="autoAssignCustomDomains"></param>
         /// <param name="autoAssignCustomDomainsUpdatedBy"></param>
         /// <param name="buildCommand">
@@ -87,7 +89,7 @@ namespace Vercel
         /// </param>
         /// <param name="directoryListing"></param>
         /// <param name="framework">
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, the project keeps its current framework. If you send `null`, the project uses the \"Other\" preset and Vercel does not detect the framework.
         /// </param>
         /// <param name="gitForkProtection">
         /// Specifies whether PRs from Git forks should require a team member's authorization before it can be deployed

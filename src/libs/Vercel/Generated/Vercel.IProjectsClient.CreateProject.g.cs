@@ -20,7 +20,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedc734cd9afdf7614a> CreateProjectAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedf1ca910b1cbfa70d> CreateProjectAsync(
 
             global::Vercel.CreateProjectRequest request,
             string? teamId = default,
@@ -41,7 +41,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKSharedc734cd9afdf7614a>> CreateProjectAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKSharedf1ca910b1cbfa70d>> CreateProjectAsResponseAsync(
 
             global::Vercel.CreateProjectRequest request,
             string? teamId = default,
@@ -84,7 +84,7 @@ namespace Vercel
         /// Collection of ENV Variables the Project will use
         /// </param>
         /// <param name="framework">
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, Vercel detects the framework on the first deployment. If you send `null`, the project uses the \"Other\" preset and Vercel does not detect the framework.
         /// </param>
         /// <param name="gitRepository">
         /// The Git Repository that will be connected to the project. When this is defined, any pushes to the specified connected Git Repository will be automatically deployed
@@ -126,7 +126,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedc734cd9afdf7614a> CreateProjectAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedf1ca910b1cbfa70d> CreateProjectAsync(
             string name,
             string? teamId = default,
             string? slug = default,

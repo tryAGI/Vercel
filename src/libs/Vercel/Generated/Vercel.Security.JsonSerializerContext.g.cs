@@ -11,15 +11,7 @@ namespace Vercel
         GenerationMode = global::System.Text.Json.Serialization.JsonSourceGenerationMode.Metadata
     )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.UpdateFirewallConfigRequestVariant1, global::Vercel.UpdateFirewallConfigRequestVariant2, global::Vercel.UpdateFirewallConfigRequestVariant3, global::Vercel.UpdateFirewallConfigRequestVariant4, global::Vercel.UpdateFirewallConfigRequestVariant5, global::Vercel.UpdateFirewallConfigRequestVariant6, global::Vercel.UpdateFirewallConfigRequestVariant7, global::Vercel.UpdateFirewallConfigRequestVariant8, global::Vercel.UpdateFirewallConfigRequestVariant9, global::Vercel.UpdateFirewallConfigRequestVariant10, global::Vercel.UpdateFirewallConfigRequestVariant11, global::Vercel.UpdateFirewallConfigRequestVariant12, global::Vercel.UpdateFirewallConfigRequestVariant13, global::Vercel.UpdateFirewallConfigRequestVariant14, global::Vercel.UpdateFirewallConfigRequestVariant15, global::Vercel.UpdateFirewallConfigRequestVariant16, global::Vercel.UpdateFirewallConfigRequestVariant17, global::Vercel.UpdateFirewallConfigRequestVariant18, global::Vercel.UpdateFirewallConfigRequestVariant19, global::Vercel.UpdateFirewallConfigRequestVariant20, global::Vercel.UpdateFirewallConfigRequestVariant21, global::Vercel.UpdateFirewallConfigRequestVariant22, global::Vercel.UpdateFirewallConfigRequestVariant23>), TypeInfoPropertyName = "UpdateFirewallConfigRequestVariant23_ab55dd30fb3b76c9")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.OneOf<global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4>>), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant4_d4d78201aabdab13")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4>), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant4_14ea0b25a1657ee2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.OneOf<global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4>>), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant4_f9a5a5f12dcf0127")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4>), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant4_3fad443cd64787f8")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.UpdateFirewallConfigRequestVariant1, global::Vercel.UpdateFirewallConfigRequestVariant2, global::Vercel.UpdateFirewallConfigRequestVariant3, global::Vercel.UpdateFirewallConfigRequestVariant4, global::Vercel.UpdateFirewallConfigRequestVariant5, global::Vercel.UpdateFirewallConfigRequestVariant6, global::Vercel.UpdateFirewallConfigRequestVariant7, global::Vercel.UpdateFirewallConfigRequestVariant8, global::Vercel.UpdateFirewallConfigRequestVariant9, global::Vercel.UpdateFirewallConfigRequestVariant10, global::Vercel.UpdateFirewallConfigRequestVariant11, global::Vercel.UpdateFirewallConfigRequestVariant12, global::Vercel.UpdateFirewallConfigRequestVariant13, global::Vercel.UpdateFirewallConfigRequestVariant14, global::Vercel.UpdateFirewallConfigRequestVariant15, global::Vercel.UpdateFirewallConfigRequestVariant16, global::Vercel.UpdateFirewallConfigRequestVariant17, global::Vercel.UpdateFirewallConfigRequestVariant18, global::Vercel.UpdateFirewallConfigRequestVariant19, global::Vercel.UpdateFirewallConfigRequestVariant20, global::Vercel.UpdateFirewallConfigRequestVariant21, global::Vercel.UpdateFirewallConfigRequestVariant22, global::Vercel.UpdateFirewallConfigRequestVariant23>?), TypeInfoPropertyName = "UpdateFirewallConfigRequestVariant23_43dd324249a78dff")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4>?), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant4_1deb3d50984ce47b")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4>?), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant4_a57b757c2ac7e800")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.OneOf<global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4>>), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant4_2f85faef10d6c987")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.OneOf<global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4>>), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant4_927780f4c901c903")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<object>), TypeInfoPropertyName = "SystemCollectionsGeneric_ObjectList")]
@@ -43,6 +35,59 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItemCondition))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItemConditionOp), TypeInfoPropertyName = "AutoSDKShared44c5e53073934a2bConditionGroupItemConditionOp2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItemConditionType), TypeInfoPropertyName = "AutoSDKShared44c5e53073934a2bConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4d))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared45a5f1569b399a4dChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dChange))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dChangeCreator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dChangeCreatorType), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dChangeCreatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared45a5f1569b399a4dCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOp), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOp2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionType), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrs))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsGen))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsGenAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsGenAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsJava))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsJavaAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsJavaAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsLfi))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsLfiAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsLfiAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsMa))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsMaAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsMaAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsPhp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsPhpAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsPhpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRce))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRceAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsRceAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRfi))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRfiAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsRfiAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSd))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSdAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsSdAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSf))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSfAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsSfAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSqli))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSqliAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsSqliAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsXss))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsXssAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dCrsXssAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared45a5f1569b399a4dIp>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dIp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dIpAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dIpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders?>), TypeInfoPropertyName = "OneOfIListStringAutoSDKShared45a5f1569b399a4dLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRules))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesAiBots))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtection))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesOwasp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesOwaspAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dManagedRulesOwaspAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSources))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRuleset))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetAction), TypeInfoPropertyName = "AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared2a792fc701a6e66d>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5461df8584cbc999), TypeInfoPropertyName = "AutoSDKShared5461df8584cbc9992")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharede10df3c22a339c10>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKShared5461df8584cbc999Variant22>))]
@@ -54,8 +99,6 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2RateLimitAction), TypeInfoPropertyName = "AutoSDKShared5461df8584cbc999Variant2RateLimitAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2RateLimitAlgo), TypeInfoPropertyName = "AutoSDKShared5461df8584cbc999Variant2RateLimitAlgo2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2Redirect))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared6ed60ada20c5170a))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared2a792fc701a6e66d>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharede10df3c22a339c10))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb38a5d43be350768Action))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ActionMitigate))]
@@ -72,7 +115,88 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemCondition))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionOp), TypeInfoPropertyName = "AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionOp2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionType), TypeInfoPropertyName = "AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535a))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc096c4bc447c535aChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aChange))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aChangeCreator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aChangeCreatorType), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aChangeCreatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc096c4bc447c535aCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOp), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOp2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionType), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedf05f436e77310b1f))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc096c4bc447c535aIp>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aIp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aIpAction), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aIpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders?>), TypeInfoPropertyName = "OneOfIListStringAutoSDKSharedc096c4bc447c535aLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRules))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesAiBots))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsAction), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtection))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionAction), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesOwasp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesOwaspAction), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aManagedRulesOwaspAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSources))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesAction), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRuleset))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetAction), TypeInfoPropertyName = "AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6d))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc94f4f46e9071c6dChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dChange))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dChangeCreator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dChangeCreatorType), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dChangeCreatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc94f4f46e9071c6dCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOp), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOp2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionType), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrs))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsGen))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsGenAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsGenAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsJava))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsJavaAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsJavaAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsLfi))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsLfiAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsLfiAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsMa))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsMaAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsMaAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsPhp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsPhpAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsPhpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRce))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRceAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsRceAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRfi))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRfiAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsRfiAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSd))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSdAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsSdAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSf))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSfAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsSfAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSqli))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSqliAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsSqliAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsXss))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsXssAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dCrsXssAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc94f4f46e9071c6dIp>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dIp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dIpAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dIpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders?>), TypeInfoPropertyName = "OneOfIListStringAutoSDKSharedc94f4f46e9071c6dLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRules))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBots))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtection))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwasp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSources))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRuleset))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetAction), TypeInfoPropertyName = "AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItemCondition>))]
@@ -88,8 +212,6 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ActionMitigateRateLimitAction), TypeInfoPropertyName = "AutoSDKSharede10df3c22a339c10ActionMitigateRateLimitAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ActionMitigateRateLimitAlgo), TypeInfoPropertyName = "AutoSDKSharede10df3c22a339c10ActionMitigateRateLimitAlgo2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ActionMitigateRedirect))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865c))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedf05f436e77310b1f))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedf05f436e77310b1fGen))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedf05f436e77310b1fGenAction), TypeInfoPropertyName = "AutoSDKSharedf05f436e77310b1fGenAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedf05f436e77310b1fJava))]
@@ -232,38 +354,6 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateFirewallConfigRequestVariant23))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AddBypassIpRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RemoveBypassIpRequest))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequest))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.CreateConditionalBypassRequestConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op), TypeInfoPropertyName = "CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequest))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.UpdateConditionalBypassRequestConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op), TypeInfoPropertyName = "UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallEventsSort), TypeInfoPropertyName = "GetSecurityFirewallEventsSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GetSecurityFirewallEventsActionItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallEventsActionItem), TypeInfoPropertyName = "GetSecurityFirewallEventsActionItem2")]
@@ -277,7 +367,7 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallEventsSummaryRuleKind), TypeInfoPropertyName = "GetSecurityFirewallEventsSummaryRuleKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateAttackChallengeModeResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallConfigResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared6ed60ada20c5170a>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc94f4f46e9071c6d>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PutFirewallConfigResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteSecurityFirewallConfigByConfigVersionResponse), TypeInfoPropertyName = "DeleteSecurityFirewallConfigByConfigVersionResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<object, global::Vercel.GetActiveAttackStatusResponseVariant2>), TypeInfoPropertyName = "OneOfObjectGetActiveAttackStatusResponseVariant22")]
@@ -296,38 +386,6 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AddBypassIpResponseVariant2ResultItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction), TypeInfoPropertyName = "AddBypassIpResponseVariant2ResultItemAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RemoveBypassIpResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.GetConditionalBypassResponseVariant1, global::Vercel.GetConditionalBypassResponseVariant2>), TypeInfoPropertyName = "OneOfGetConditionalBypassResponseVariant1GetConditionalBypassResponseVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemCondition))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp), TypeInfoPropertyName = "GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType), TypeInfoPropertyName = "GetConditionalBypassResponseVariant1ConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GetConditionalBypassResponseVariant2Rule>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant2Rule))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemCondition))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp), TypeInfoPropertyName = "GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType), TypeInfoPropertyName = "GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.CreateConditionalBypassResponseConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.CreateConditionalBypassResponseConditionGroupItemCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemCondition))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp), TypeInfoPropertyName = "CreateConditionalBypassResponseConditionGroupItemConditionOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType), TypeInfoPropertyName = "CreateConditionalBypassResponseConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.UpdateConditionalBypassResponseConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.UpdateConditionalBypassResponseConditionGroupItemCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemCondition))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp), TypeInfoPropertyName = "UpdateConditionalBypassResponseConditionGroupItemConditionOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType), TypeInfoPropertyName = "UpdateConditionalBypassResponseConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteConditionalBypassResponse), TypeInfoPropertyName = "DeleteConditionalBypassResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallEventsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GetSecurityFirewallEventsResponseAction>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallEventsResponseAction))]
@@ -343,6 +401,8 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GenerateFirewallRuleResponseRuleConditionGroupItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GenerateFirewallRuleResponseRuleConditionGroupItemCondition>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GenerateFirewallRuleResponseRuleConditionGroupItemCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared2a792fc701a6e66d?), TypeInfoPropertyName = "NullableAutoSDKShared2a792fc701a6e66d2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared44c5e53073934a2bActionMitigateAction?), TypeInfoPropertyName = "NullableAutoSDKShared44c5e53073934a2bActionMitigateAction2")]
@@ -352,6 +412,28 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared44c5e53073934a2bActionMitigateRateLimitAlgo?), TypeInfoPropertyName = "NullableAutoSDKShared44c5e53073934a2bActionMitigateRateLimitAlgo2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableAutoSDKShared44c5e53073934a2bConditionGroupItemConditionOp2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableAutoSDKShared44c5e53073934a2bConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dChangeCreatorType?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dChangeCreatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOp2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsGenAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsGenAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsJavaAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsJavaAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsLfiAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsLfiAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsMaAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsMaAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsPhpAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsPhpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRceAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsRceAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRfiAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsRfiAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSdAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsSdAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSfAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsSfAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSqliAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsSqliAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsXssAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dCrsXssAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dIpAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dIpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders?>?), TypeInfoPropertyName = "NullableOneOfIListStringAutoSDKShared45a5f1569b399a4dLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dManagedRulesAiBotsAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesOwaspAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dManagedRulesOwaspAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetAction?), TypeInfoPropertyName = "NullableAutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5461df8584cbc999?), TypeInfoPropertyName = "NullableAutoSDKShared5461df8584cbc9992")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2Action?), TypeInfoPropertyName = "NullableAutoSDKShared5461df8584cbc999Variant2Action2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared5461df8584cbc999Variant2LogHeaders?>?), TypeInfoPropertyName = "NullableOneOfIListStringAutoSDKShared5461df8584cbc999Variant2LogHeaders2")]
@@ -365,6 +447,39 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ActionMitigateRateLimitAlgo?), TypeInfoPropertyName = "NullableAutoSDKSharedb38a5d43be350768ActionMitigateRateLimitAlgo2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableAutoSDKSharedb38a5d43be350768ConditionGroupItemConditionOp2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableAutoSDKSharedb38a5d43be350768ConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aChangeCreatorType?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aChangeCreatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOp2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aIpAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aIpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders?>?), TypeInfoPropertyName = "NullableOneOfIListStringAutoSDKSharedc096c4bc447c535aLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aManagedRulesAiBotsAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesOwaspAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aManagedRulesOwaspAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dChangeCreatorType?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dChangeCreatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOp2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsGenAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsGenAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsJavaAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsJavaAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsLfiAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsLfiAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsMaAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsMaAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsPhpAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsPhpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRceAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsRceAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRfiAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsRfiAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSdAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsSdAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSfAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsSfAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSqliAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsSqliAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsXssAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dCrsXssAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dIpAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dIpAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders?>?), TypeInfoPropertyName = "NullableOneOfIListStringAutoSDKSharedc94f4f46e9071c6dLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dLogHeaders2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetAction?), TypeInfoPropertyName = "NullableAutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableAutoSDKSharede10df3c22a339c10ConditionGroupItemConditionOp2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableAutoSDKSharede10df3c22a339c10ConditionGroupItemConditionType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ActionMitigateAction?), TypeInfoPropertyName = "NullableAutoSDKSharede10df3c22a339c10ActionMitigateAction2")]
@@ -428,24 +543,6 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateFirewallConfigRequestVariant18ValueAction?), TypeInfoPropertyName = "NullableUpdateFirewallConfigRequestVariant18ValueAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateFirewallConfigRequestVariant20Id?), TypeInfoPropertyName = "NullableUpdateFirewallConfigRequestVariant20Id2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateFirewallConfigRequestVariant20ValueAction?), TypeInfoPropertyName = "NullableUpdateFirewallConfigRequestVariant20ValueAction2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant1Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant1Key2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant2Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant3Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant3Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant4Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op?), TypeInfoPropertyName = "NullableCreateConditionalBypassRequestConditionGroupItemConditionVariant4Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op?), TypeInfoPropertyName = "NullableUpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallEventsSort?), TypeInfoPropertyName = "NullableGetSecurityFirewallEventsSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallEventsActionItem?), TypeInfoPropertyName = "NullableGetSecurityFirewallEventsActionItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSecurityFirewallEventsActionTypeItem?), TypeInfoPropertyName = "NullableGetSecurityFirewallEventsActionTypeItem2")]
@@ -458,25 +555,33 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetBypassIpResponseResultItemAction?), TypeInfoPropertyName = "NullableGetBypassIpResponseResultItemAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AddBypassIpResponseVariant1, global::Vercel.AddBypassIpResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfAddBypassIpResponseVariant1AddBypassIpResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction?), TypeInfoPropertyName = "NullableAddBypassIpResponseVariant2ResultItemAction2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.GetConditionalBypassResponseVariant1, global::Vercel.GetConditionalBypassResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfGetConditionalBypassResponseVariant1GetConditionalBypassResponseVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableGetConditionalBypassResponseVariant1ConditionGroupItemConditionOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableGetConditionalBypassResponseVariant1ConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableGetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableGetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableCreateConditionalBypassResponseConditionGroupItemConditionOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableCreateConditionalBypassResponseConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp?), TypeInfoPropertyName = "NullableUpdateConditionalBypassResponseConditionGroupItemConditionOp2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType?), TypeInfoPropertyName = "NullableUpdateConditionalBypassResponseConditionGroupItemConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteConditionalBypassResponse?), TypeInfoPropertyName = "NullableDeleteConditionalBypassResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.List<string>, global::Vercel.AutoSDKShared44c5e53073934a2bActionMitigateLogHeaders?>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItemCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared45a5f1569b399a4dChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared45a5f1569b399a4dCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared45a5f1569b399a4dIp>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.List<string>, global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders?>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared2a792fc701a6e66d>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharede10df3c22a339c10>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.List<string>, global::Vercel.AutoSDKShared5461df8584cbc999Variant2LogHeaders?>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared2a792fc701a6e66d>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.List<string>, global::Vercel.AutoSDKSharedb38a5d43be350768ActionMitigateLogHeaders?>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc096c4bc447c535aChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc096c4bc447c535aCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc096c4bc447c535aIp>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.List<string>, global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders?>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc94f4f46e9071c6dChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc94f4f46e9071c6dCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemCondition>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc94f4f46e9071c6dIp>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.List<string>, global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders?>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItemCondition>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.List<string>, global::Vercel.AutoSDKSharede10df3c22a339c10ActionMitigateLogHeaders?>))]
@@ -492,25 +597,14 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpdateFirewallConfigRequestVariant11ValueConditionGroupItemCondition>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpdateFirewallConfigRequestVariant12ValueConditionGroupItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpdateFirewallConfigRequestVariant12ValueConditionGroupItemCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.CreateConditionalBypassRequestConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpdateConditionalBypassRequestConditionGroupItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetSecurityFirewallEventsActionItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetSecurityFirewallEventsActionTypeItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetSecurityFirewallEventsSummaryActionItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetSecurityFirewallEventsSummaryActionTypeItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared6ed60ada20c5170a>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKSharedc94f4f46e9071c6d>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetBypassIpResponseResultItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AddBypassIpResponseVariant1ResultItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AddBypassIpResponseVariant2ResultItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetConditionalBypassResponseVariant2Rule>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.CreateConditionalBypassResponseConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.CreateConditionalBypassResponseConditionGroupItemCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpdateConditionalBypassResponseConditionGroupItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpdateConditionalBypassResponseConditionGroupItemCondition>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetSecurityFirewallEventsResponseAction>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GenerateFirewallRuleResponseRuleConditionGroupItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GenerateFirewallRuleResponseRuleConditionGroupItemCondition>))]
@@ -565,8 +659,11 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared2a792fc701a6e66dJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared5461df8584cbc999JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared44c5e53073934a2bActionMitigateLogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared5461df8584cbc999Variant2LogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedb38a5d43be350768ActionMitigateLogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharede10df3c22a339c10ActionMitigateLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateAttackChallengeModeRequestVariant1, global::Vercel.UpdateAttackChallengeModeRequestVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateFirewallConfigRequestVariant1, global::Vercel.UpdateFirewallConfigRequestVariant2, global::Vercel.UpdateFirewallConfigRequestVariant3, global::Vercel.UpdateFirewallConfigRequestVariant4, global::Vercel.UpdateFirewallConfigRequestVariant5, global::Vercel.UpdateFirewallConfigRequestVariant6, global::Vercel.UpdateFirewallConfigRequestVariant7, global::Vercel.UpdateFirewallConfigRequestVariant8, global::Vercel.UpdateFirewallConfigRequestVariant9, global::Vercel.UpdateFirewallConfigRequestVariant10, global::Vercel.UpdateFirewallConfigRequestVariant11, global::Vercel.UpdateFirewallConfigRequestVariant12, global::Vercel.UpdateFirewallConfigRequestVariant13, global::Vercel.UpdateFirewallConfigRequestVariant14, global::Vercel.UpdateFirewallConfigRequestVariant15, global::Vercel.UpdateFirewallConfigRequestVariant16, global::Vercel.UpdateFirewallConfigRequestVariant17, global::Vercel.UpdateFirewallConfigRequestVariant18, global::Vercel.UpdateFirewallConfigRequestVariant19, global::Vercel.UpdateFirewallConfigRequestVariant20, global::Vercel.UpdateFirewallConfigRequestVariant21, global::Vercel.UpdateFirewallConfigRequestVariant22, global::Vercel.UpdateFirewallConfigRequestVariant23>());
@@ -576,11 +673,8 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.UpdateFirewallConfigRequestVariant12ValueActionMitigateRateLimit, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.UpdateFirewallConfigRequestVariant12ValueActionMitigateRateLimitAction?, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.UpdateFirewallConfigRequestVariant12ValueActionMitigateRedirect, string>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.GetActiveAttackStatusResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AddBypassIpResponseVariant1, global::Vercel.AddBypassIpResponseVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetConditionalBypassResponseVariant1, global::Vercel.GetConditionalBypassResponseVariant2>());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
         }
 
@@ -626,6 +720,90 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItemConditionType?)
 
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dChangeCreatorType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dChangeCreatorType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOp)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOp?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsGenAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsGenAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsJavaAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsJavaAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsLfiAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsLfiAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsMaAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsMaAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsPhpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsPhpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRceAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRceAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRfiAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRfiAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSdAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSdAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSfAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSfAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSqliAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSqliAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsXssAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsXssAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dIpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dIpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesOwaspAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesOwaspAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetAction?)
+
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2Action)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2Action?)
@@ -665,6 +843,130 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionType)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aChangeCreatorType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aChangeCreatorType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOp)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOp?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aIpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aIpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesOwaspAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesOwaspAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dChangeCreatorType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dChangeCreatorType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOp)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOp?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsGenAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsGenAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsJavaAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsJavaAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsLfiAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsLfiAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsMaAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsMaAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsPhpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsPhpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRceAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRceAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRfiAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRfiAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSdAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSdAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSfAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSfAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSqliAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSqliAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsXssAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsXssAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dIpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dIpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetAction?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItemConditionOp)
 
@@ -886,78 +1188,6 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant20ValueAction?)
 
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op?)
-
                     || typeToConvert == typeof(global::Vercel.GetSecurityFirewallEventsSort)
 
                     || typeToConvert == typeof(global::Vercel.GetSecurityFirewallEventsSort?)
@@ -996,43 +1226,7 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction)
 
-                    || typeToConvert == typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction?)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.DeleteConditionalBypassResponse)
-
-                    || typeToConvert == typeof(global::Vercel.DeleteConditionalBypassResponse?);
+                    || typeToConvert == typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -1097,6 +1291,216 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared44c5e53073934a2bConditionGroupItemConditionType?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShared44c5e53073934a2bConditionGroupItemConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dChangeCreatorType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dChangeCreatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dChangeCreatorType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dChangeCreatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOp))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOpJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOp?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionOpNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dConditionConditionGroupItemConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsGenAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsGenActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsGenAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsGenActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsJavaAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsJavaActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsJavaAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsJavaActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsLfiAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsLfiActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsLfiAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsLfiActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsMaAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsMaActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsMaAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsMaActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsPhpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsPhpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsPhpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsPhpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRceAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsRceActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRceAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsRceActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRfiAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsRfiActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsRfiAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsRfiActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSdAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsSdActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSdAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsSdActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSfAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsSfActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSfAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsSfActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSqliAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsSqliActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsSqliAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsSqliActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsXssAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsXssActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dCrsXssAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dCrsXssActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dIpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dIpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dIpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dIpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dLogHeadersJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dLogHeaders?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dLogHeadersNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesAiBotsActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesBotProtectionActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesOwaspAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesOwaspActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesOwaspAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesOwaspActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesTrafficSourcesActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared45a5f1569b399a4dManagedRulesVercelRulesetActionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2Action))
@@ -1197,6 +1601,316 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionType?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharedb38a5d43be350768ConditionGroupItemConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aChangeCreatorType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aChangeCreatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aChangeCreatorType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aChangeCreatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOp))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOpJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOp?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionOpNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aConditionConditionGroupItemConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aIpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aIpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aIpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aIpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aLogHeadersJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aLogHeaders?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aLogHeadersNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesAiBotsActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesBotProtectionActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesOwaspAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesOwaspActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesOwaspAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesOwaspActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesTrafficSourcesActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc096c4bc447c535aManagedRulesVercelRulesetActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dChangeCreatorType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dChangeCreatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dChangeCreatorType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dChangeCreatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOp))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOpJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOp?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionOpNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dConditionConditionGroupItemConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsGenAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsGenActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsGenAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsGenActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsJavaAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsJavaActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsJavaAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsJavaActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsLfiAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsLfiActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsLfiAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsLfiActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsMaAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsMaActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsMaAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsMaActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsPhpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsPhpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsPhpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsPhpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRceAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsRceActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRceAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsRceActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRfiAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsRfiActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsRfiAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsRfiActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSdAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsSdActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSdAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsSdActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSfAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsSfActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSfAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsSfActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSqliAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsSqliActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsSqliAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsSqliActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsXssAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsXssActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dCrsXssAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dCrsXssActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dIpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dIpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dIpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dIpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dLogHeadersJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dLogHeaders?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dLogHeadersNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesAiBotsActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesBotProtectionActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesOwaspActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesTrafficSourcesActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc94f4f46e9071c6dManagedRulesVercelRulesetActionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItemConditionOp))
@@ -1749,186 +2463,6 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant20ValueActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1KeyJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1KeyNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant2OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant2OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant3TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant3TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant3OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant3OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant4OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant4OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1KeyJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1KeyNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4OpNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Vercel.GetSecurityFirewallEventsSort))
                 {
                     return new global::Vercel.JsonConverters.GetSecurityFirewallEventsSortJsonConverter();
@@ -2027,96 +2561,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction?))
                 {
                     return new global::Vercel.JsonConverters.AddBypassIpResponseVariant2ResultItemActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant1ConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant1ConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassResponseConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassResponseConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassResponseConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassResponseConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassResponseConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassResponseConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassResponseConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassResponseConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.DeleteConditionalBypassResponse))
-                {
-                    return new global::Vercel.JsonConverters.DeleteConditionalBypassResponseJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.DeleteConditionalBypassResponse?))
-                {
-                    return new global::Vercel.JsonConverters.DeleteConditionalBypassResponseNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

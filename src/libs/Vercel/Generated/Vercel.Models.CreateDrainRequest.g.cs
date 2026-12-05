@@ -69,6 +69,12 @@ namespace Vercel
         public global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.CreateDrainRequestSourceVariant1, global::Vercel.CreateDrainRequestSourceVariant2, global::Vercel.CreateDrainRequestSourceVariant3>?, global::Vercel.CreateDrainRequestSource2>? Source { get; set; }
 
         /// <summary>
+        /// Whether Vercel may pause the drain when most of its deliveries keep failing for 3 days. Defaults to `true`. Failure emails are sent either way.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("enableAutoPause")]
+        public bool? EnableAutoPause { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -86,6 +92,9 @@ namespace Vercel
         /// <param name="sampling"></param>
         /// <param name="transforms"></param>
         /// <param name="source"></param>
+        /// <param name="enableAutoPause">
+        /// Whether Vercel may pause the drain when most of its deliveries keep failing for 3 days. Defaults to `true`. Failure emails are sent either way.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -98,7 +107,8 @@ namespace Vercel
             global::Vercel.OneOf<global::Vercel.CreateDrainRequestDeliveryVariant1, global::Vercel.CreateDrainRequestDeliveryVariant2, global::Vercel.CreateDrainRequestDeliveryVariant3>? delivery,
             global::System.Collections.Generic.IList<global::Vercel.CreateDrainRequestSamplingItem>? sampling,
             global::System.Collections.Generic.IList<global::Vercel.CreateDrainRequestTransform>? transforms,
-            global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.CreateDrainRequestSourceVariant1, global::Vercel.CreateDrainRequestSourceVariant2, global::Vercel.CreateDrainRequestSourceVariant3>?, global::Vercel.CreateDrainRequestSource2>? source)
+            global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.CreateDrainRequestSourceVariant1, global::Vercel.CreateDrainRequestSourceVariant2, global::Vercel.CreateDrainRequestSourceVariant3>?, global::Vercel.CreateDrainRequestSource2>? source,
+            bool? enableAutoPause)
         {
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.Projects = projects;
@@ -109,6 +119,7 @@ namespace Vercel
             this.Sampling = sampling;
             this.Transforms = transforms;
             this.Source = source;
+            this.EnableAutoPause = enableAutoPause;
         }
 
         /// <summary>
