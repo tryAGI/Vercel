@@ -30,7 +30,7 @@ namespace Vercel
         public global::Vercel.CreateStorageStoresBlobRequestAccess? Access { get; set; }
 
         /// <summary>
-        ///
+        /// ID of a project to connect to the new store in the Production, Preview, and Development environments. This connection adds the Blob environment variables of the store to the project. To see the connection, call `GET /storage/stores/{id}` with the ID of the new store and read `projectsMetadata`.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("projectId")]
         public string? ProjectId { get; set; }
@@ -49,7 +49,9 @@ namespace Vercel
         /// <param name="access">
         /// Default Value: public
         /// </param>
-        /// <param name="projectId"></param>
+        /// <param name="projectId">
+        /// ID of a project to connect to the new store in the Production, Preview, and Development environments. This connection adds the Blob environment variables of the store to the project. To see the connection, call `GET /storage/stores/{id}` with the ID of the new store and read `projectsMetadata`.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif

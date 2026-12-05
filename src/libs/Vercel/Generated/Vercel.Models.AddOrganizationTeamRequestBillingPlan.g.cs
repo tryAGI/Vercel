@@ -4,16 +4,17 @@
 namespace Vercel
 {
     /// <summary>
-    ///
+    /// The billing plan for the child team. Required for `mode: "link"`. Optional for `mode: "create"` (defaults to `platform`). A `platform` child team runs on Pro, and its usage rolls up to the organization's billing team. An `enterprise` child team draws down the organization's Flex commit. The API cannot delete an `enterprise` child team.<br/>
+    /// Example: platform
     /// </summary>
     public enum AddOrganizationTeamRequestBillingPlan
     {
         /// <summary>
-        ///
+        /// "link"`. Optional for `mode: "create"` (defaults to `platform`). A `platform` child team runs on Pro, and its usage rolls up to the organization's billing team. An `enterprise` child team draws down the organization's Flex commit. The API cannot delete an `enterprise` child team.
         /// </summary>
         Enterprise,
         /// <summary>
-        ///
+        /// "link"`. Optional for `mode: "create"` (defaults to `platform`). A `platform` child team runs on Pro, and its usage rolls up to the organization's billing team. An `enterprise` child team draws down the organization's Flex commit. The API cannot delete an `enterprise` child team.
         /// </summary>
         Platform,
     }

@@ -11,6 +11,27 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botCategory")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string BotCategory { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botName")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string BotName { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botStatus")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string BotStatus { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("browserName")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string BrowserName { get; set; }
@@ -171,6 +192,9 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="CountEventsResponseDataVariant1" /> class.
         /// </summary>
+        /// <param name="botCategory"></param>
+        /// <param name="botName"></param>
+        /// <param name="botStatus"></param>
         /// <param name="browserName"></param>
         /// <param name="country"></param>
         /// <param name="deviceType"></param>
@@ -197,6 +221,9 @@ namespace Vercel
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CountEventsResponseDataVariant1(
+            string botCategory,
+            string botName,
+            string botStatus,
             string browserName,
             string country,
             string deviceType,
@@ -220,6 +247,9 @@ namespace Vercel
             string utmTerm,
             string visitorId)
         {
+            this.BotCategory = botCategory ?? throw new global::System.ArgumentNullException(nameof(botCategory));
+            this.BotName = botName ?? throw new global::System.ArgumentNullException(nameof(botName));
+            this.BotStatus = botStatus ?? throw new global::System.ArgumentNullException(nameof(botStatus));
             this.BrowserName = browserName ?? throw new global::System.ArgumentNullException(nameof(browserName));
             this.Country = country ?? throw new global::System.ArgumentNullException(nameof(country));
             this.DeviceType = deviceType ?? throw new global::System.ArgumentNullException(nameof(deviceType));

@@ -11,6 +11,24 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botCategory")]
+        public string? BotCategory { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botName")]
+        public string? BotName { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botStatus")]
+        public string? BotStatus { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("browserName")]
         public string? BrowserName { get; set; }
 
@@ -145,6 +163,9 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="AggregatePageviewsResponseDataVariant1Item" /> class.
         /// </summary>
         /// <param name="timestamp"></param>
+        /// <param name="botCategory"></param>
+        /// <param name="botName"></param>
+        /// <param name="botStatus"></param>
         /// <param name="browserName"></param>
         /// <param name="country"></param>
         /// <param name="deviceType"></param>
@@ -170,6 +191,9 @@ namespace Vercel
 #endif
         public AggregatePageviewsResponseDataVariant1Item(
             global::System.DateTime timestamp,
+            string? botCategory,
+            string? botName,
+            string? botStatus,
             string? browserName,
             string? country,
             string? deviceType,
@@ -191,6 +215,9 @@ namespace Vercel
             string? utmTerm,
             string? visitorId)
         {
+            this.BotCategory = botCategory;
+            this.BotName = botName;
+            this.BotStatus = botStatus;
             this.BrowserName = browserName;
             this.Country = country;
             this.DeviceType = deviceType;

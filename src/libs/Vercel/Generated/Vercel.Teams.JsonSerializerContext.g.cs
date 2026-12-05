@@ -22,7 +22,7 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.InvitedTeamMemberTeamRole>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.InvitedTeamMemberTeamRole), TypeInfoPropertyName = "InvitedTeamMemberTeamRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.Team))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82feb))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.TeamLimited))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.TeamLimitedDirectorySyncSource), TypeInfoPropertyName = "TeamLimitedDirectorySyncSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.TeamLimitedLimitedByItem>))]
@@ -32,15 +32,15 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.TeamLimitedSamlConnectionSyncState), TypeInfoPropertyName = "TeamLimitedSamlConnectionSyncState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.TeamLimitedSamlDirectory))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.TeamLimitedSamlDirectorySyncState), TypeInfoPropertyName = "TeamLimitedSamlDirectorySyncState2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared39b84c098d962a66Entitlement>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66Entitlement))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFrom))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin), TypeInfoPropertyName = "AutoSDKShared39b84c098d962a66JoinedFromOrigin2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role), TypeInfoPropertyName = "AutoSDKShared39b84c098d962a66Role2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission), TypeInfoPropertyName = "AutoSDKShared39b84c098d962a66TeamPermission2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared39b84c098d962a66TeamRole>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole), TypeInfoPropertyName = "AutoSDKShared39b84c098d962a66TeamRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared5dd9960a4fc82febEntitlement>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febEntitlement))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febJoinedFrom))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febJoinedFromOrigin), TypeInfoPropertyName = "AutoSDKShared5dd9960a4fc82febJoinedFromOrigin2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febRole), TypeInfoPropertyName = "AutoSDKShared5dd9960a4fc82febRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared5dd9960a4fc82febTeamPermission>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamPermission), TypeInfoPropertyName = "AutoSDKShared5dd9960a4fc82febTeamPermission2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared5dd9960a4fc82febTeamRole>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamRole), TypeInfoPropertyName = "AutoSDKShared5dd9960a4fc82febTeamRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.InviteUserToTeamRequestItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.InviteUserToTeamRequestItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.InviteUserToTeamRequestItemRole), TypeInfoPropertyName = "InviteUserToTeamRequestItemRole2")]
@@ -84,7 +84,10 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.JoinTeamResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateTeamMemberResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RemoveTeamMemberResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetTeamsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.GetTeamsResponseVariant1, global::Vercel.GetTeamsResponseVariant2>), TypeInfoPropertyName = "OneOfGetTeamsResponseVariant1GetTeamsResponseVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetTeamsResponseVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.Team>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetTeamsResponseVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.OneOf<global::Vercel.Team, global::Vercel.TeamLimited>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.Team, global::Vercel.TeamLimited>), TypeInfoPropertyName = "OneOfTeamTeamLimited2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateTeamResponse))]
@@ -93,6 +96,8 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteTeamInviteCodeResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateMicrofrontendsGroupResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateMicrofrontendsGroupResponseUpdatedMicrofrontendsGroup))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.InvitedTeamMemberRole?), TypeInfoPropertyName = "NullableInvitedTeamMemberRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.InvitedTeamMemberTeamPermission?), TypeInfoPropertyName = "NullableInvitedTeamMemberTeamPermission2")]
@@ -101,10 +106,10 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.TeamLimitedLimitedByItem?), TypeInfoPropertyName = "NullableTeamLimitedLimitedByItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.TeamLimitedSamlConnectionSyncState?), TypeInfoPropertyName = "NullableTeamLimitedSamlConnectionSyncState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.TeamLimitedSamlDirectorySyncState?), TypeInfoPropertyName = "NullableTeamLimitedSamlDirectorySyncState2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin?), TypeInfoPropertyName = "NullableAutoSDKShared39b84c098d962a66JoinedFromOrigin2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role?), TypeInfoPropertyName = "NullableAutoSDKShared39b84c098d962a66Role2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission?), TypeInfoPropertyName = "NullableAutoSDKShared39b84c098d962a66TeamPermission2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole?), TypeInfoPropertyName = "NullableAutoSDKShared39b84c098d962a66TeamRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febJoinedFromOrigin?), TypeInfoPropertyName = "NullableAutoSDKShared5dd9960a4fc82febJoinedFromOrigin2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febRole?), TypeInfoPropertyName = "NullableAutoSDKShared5dd9960a4fc82febRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamPermission?), TypeInfoPropertyName = "NullableAutoSDKShared5dd9960a4fc82febTeamPermission2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamRole?), TypeInfoPropertyName = "NullableAutoSDKShared5dd9960a4fc82febTeamRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.InviteUserToTeamRequestItemRole?), TypeInfoPropertyName = "NullableInviteUserToTeamRequestItemRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.InviteUserToTeamRequestItemProjectRole?), TypeInfoPropertyName = "NullableInviteUserToTeamRequestItemProjectRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RequestAccessToTeamRequestJoinedFromOrigin?), TypeInfoPropertyName = "NullableRequestAccessToTeamRequestJoinedFromOrigin2")]
@@ -113,18 +118,20 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetTeamMembersRole?), TypeInfoPropertyName = "NullableGetTeamMembersRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RequestAccessToTeamResponseJoinedFromOrigin?), TypeInfoPropertyName = "NullableRequestAccessToTeamResponseJoinedFromOrigin2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetTeamAccessRequestResponseJoinedFromOrigin?), TypeInfoPropertyName = "NullableGetTeamAccessRequestResponseJoinedFromOrigin2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.GetTeamsResponseVariant1, global::Vercel.GetTeamsResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfGetTeamsResponseVariant1GetTeamsResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.Team, global::Vercel.TeamLimited>?), TypeInfoPropertyName = "NullableOneOfTeamTeamLimited2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.InvitedTeamMemberTeamPermission>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.InvitedTeamMemberTeamRole>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.TeamLimitedLimitedByItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared39b84c098d962a66Entitlement>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared39b84c098d962a66TeamRole>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared5dd9960a4fc82febEntitlement>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared5dd9960a4fc82febTeamPermission>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AutoSDKShared5dd9960a4fc82febTeamRole>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.InviteUserToTeamRequestItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.InviteUserToTeamRequestItemProject>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpdateTeamMemberRequestTeamPermission>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpdateTeamMemberRequestProject>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.DeleteTeamRequestReason>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.Team>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.OneOf<global::Vercel.Team, global::Vercel.TeamLimited>>))]
     internal sealed partial class TeamsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
@@ -174,6 +181,7 @@ namespace Vercel
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             global::Vercel.PartitionCoreSourceGenerationContext.AddConverters(options);
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetTeamsResponseVariant1, global::Vercel.GetTeamsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.Team, global::Vercel.TeamLimited>());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
         }
@@ -224,21 +232,21 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.TeamLimitedSamlDirectorySyncState?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febJoinedFromOrigin)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febJoinedFromOrigin?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febRole)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febRole?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamPermission)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamPermission?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamRole)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamRole?)
 
                     || typeToConvert == typeof(global::Vercel.InviteUserToTeamRequestItemRole)
 
@@ -347,44 +355,44 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.TeamLimitedSamlDirectorySyncStateNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febJoinedFromOrigin))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66JoinedFromOriginJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared5dd9960a4fc82febJoinedFromOriginJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febJoinedFromOrigin?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66JoinedFromOriginNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared5dd9960a4fc82febJoinedFromOriginNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febRole))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66RoleJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared5dd9960a4fc82febRoleJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febRole?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66RoleNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared5dd9960a4fc82febRoleNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamPermission))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66TeamPermissionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared5dd9960a4fc82febTeamPermissionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamPermission?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66TeamPermissionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared5dd9960a4fc82febTeamPermissionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamRole))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66TeamRoleJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared5dd9960a4fc82febTeamRoleJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5dd9960a4fc82febTeamRole?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66TeamRoleNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared5dd9960a4fc82febTeamRoleNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.InviteUserToTeamRequestItemRole))

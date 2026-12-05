@@ -278,21 +278,21 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("functions")]
-        public global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKShared3aee88dc9f99cb9b>? Functions { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKSharedb5be092955692089>? Functions { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("gitRepo")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dJsonConverter))]
-        public global::Vercel.AutoSDKShared6ed7be4e006b051d? GitRepo { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291JsonConverter))]
+        public global::Vercel.AutoSDKSharedc5e9e47c6ed00291? GitRepo { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("gitSource")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcJsonConverter))]
-        public global::Vercel.AutoSDKShared4cd5b795d6ac66fc? GitSource { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badJsonConverter))]
+        public global::Vercel.AutoSDKShared8e0c6598fa572bad? GitSource { get; set; }
 
         /// <summary>
         /// A string holding the unique ID of the deployment<br/>
@@ -503,7 +503,7 @@ namespace Vercel
         public double? Ready { get; set; }
 
         /// <summary>
-        /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state<br/>
+        /// The state of the deployment. `READY` shows that the build is ready. `READY` does not show that production serves the deployment. A new production deployment starts to serve production traffic when `readySubstate` changes to `PROMOTED`.<br/>
         /// Example: READY
         /// </summary>
         /// <example>READY</example>
@@ -519,7 +519,7 @@ namespace Vercel
         public string? ReadyStateReason { get; set; }
 
         /// <summary>
-        /// Substate of deployment when readyState is 'READY' Tracks whether or not deployment has seen production traffic: - STAGED: never seen production traffic - ROLLING: in the process of having production traffic gradually transitioned. - PROMOTED: has seen production traffic
+        /// The substate of a deployment when `readyState` is `READY`: - `STAGED`: production does not serve the deployment. - `ROLLING`: a rolling release sends part of the production traffic to the deployment. - `PROMOTED`: Vercel promoted the deployment to serve production traffic. The value stays after a newer deployment takes production.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("readySubstate")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetDeploymentResponseVariant2ReadySubstateJsonConverter))]
@@ -556,7 +556,7 @@ namespace Vercel
         /// Services detected during build from vercel.json experimentalServices or auto-detected from project structure. Used to inject service URLs as environment variables at runtime.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("services")]
-        public global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedb3e24a966396db5b>? Services { get; set; }
+        public global::System.Collections.Generic.IList<global::Vercel.AutoSDKShareded60720eb5bb462b>? Services { get; set; }
 
         /// <summary>
         /// flag to indicate if the deployment was deleted by retention policy<br/>
@@ -597,12 +597,6 @@ namespace Vercel
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("team")]
         public global::Vercel.GetDeploymentResponseVariant2Team? Team { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("ttyBuildLogs")]
-        public bool? TtyBuildLogs { get; set; }
 
         /// <summary>
         ///
@@ -700,7 +694,7 @@ namespace Vercel
         /// Example: false
         /// </param>
         /// <param name="readyState">
-        /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state<br/>
+        /// The state of the deployment. `READY` shows that the build is ready. `READY` does not show that production serves the deployment. A new production deployment starts to serve production traffic when `readySubstate` changes to `PROMOTED`.<br/>
         /// Example: READY
         /// </param>
         /// <param name="regions">
@@ -808,7 +802,7 @@ namespace Vercel
         /// <param name="ready"></param>
         /// <param name="readyStateReason"></param>
         /// <param name="readySubstate">
-        /// Substate of deployment when readyState is 'READY' Tracks whether or not deployment has seen production traffic: - STAGED: never seen production traffic - ROLLING: in the process of having production traffic gradually transitioned. - PROMOTED: has seen production traffic
+        /// The substate of a deployment when `readyState` is `READY`: - `STAGED`: production does not serve the deployment. - `ROLLING`: a rolling release sends part of the production traffic to the deployment. - `PROMOTED`: Vercel promoted the deployment to serve production traffic. The value stays after a newer deployment takes production.
         /// </param>
         /// <param name="resourceConfig"></param>
         /// <param name="routes"></param>
@@ -833,7 +827,6 @@ namespace Vercel
         /// <param name="team">
         /// The team that owns the deployment if any
         /// </param>
-        /// <param name="ttyBuildLogs"></param>
         /// <param name="type"></param>
         /// <param name="undeletedAt">
         /// A number containing the date when the deployment was undeleted at milliseconds<br/>
@@ -906,9 +899,9 @@ namespace Vercel
             string? errorMessage,
             string? errorStep,
             global::Vercel.OneOf<global::Vercel.GetDeploymentResponseVariant2Flags, global::System.Collections.Generic.IList<object>>? flags,
-            global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKShared3aee88dc9f99cb9b>? functions,
-            global::Vercel.AutoSDKShared6ed7be4e006b051d? gitRepo,
-            global::Vercel.AutoSDKShared4cd5b795d6ac66fc? gitSource,
+            global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKSharedb5be092955692089>? functions,
+            global::Vercel.AutoSDKSharedc5e9e47c6ed00291? gitRepo,
+            global::Vercel.AutoSDKShared8e0c6598fa572bad? gitSource,
             global::Vercel.GetDeploymentResponseVariant2Images? images,
             double? initReadyAt,
             string? inspectorUrl,
@@ -935,12 +928,11 @@ namespace Vercel
             global::Vercel.AutoSDKShared693ab19349d28dd8? resourceConfig,
             global::System.Collections.Generic.IList<global::Vercel.AutoSDKShareda2a71ce8831cd3f8>? routes,
             global::Vercel.GetDeploymentResponseVariant2SeatBlock? seatBlock,
-            global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedb3e24a966396db5b>? services,
+            global::System.Collections.Generic.IList<global::Vercel.AutoSDKShareded60720eb5bb462b>? services,
             bool? softDeletedByRetention,
             global::Vercel.GetDeploymentResponseVariant2Source? source,
             global::Vercel.GetDeploymentResponseVariant2Target? target,
             global::Vercel.GetDeploymentResponseVariant2Team? team,
-            bool? ttyBuildLogs,
             global::Vercel.GetDeploymentResponseVariant2Type type,
             double? undeletedAt,
             global::System.Collections.Generic.IList<string>? userAliases,
@@ -1033,7 +1025,6 @@ namespace Vercel
             this.Status = status;
             this.Target = target;
             this.Team = team;
-            this.TtyBuildLogs = ttyBuildLogs;
             this.Type = type;
             this.UndeletedAt = undeletedAt;
             this.Url = url ?? throw new global::System.ArgumentNullException(nameof(url));
