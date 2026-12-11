@@ -13,7 +13,7 @@ namespace Vercel
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("flags")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::System.Collections.Generic.IList<object> Flags { get; set; }
+        public required global::System.Collections.Generic.IList<global::Vercel.GetDeploymentFeatureFlagsResponseFlag> Flags { get; set; }
 
         /// <summary>
         ///
@@ -36,7 +36,7 @@ namespace Vercel
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public GetDeploymentFeatureFlagsResponse(
-            global::System.Collections.Generic.IList<object> flags,
+            global::System.Collections.Generic.IList<global::Vercel.GetDeploymentFeatureFlagsResponseFlag> flags,
             global::Vercel.GetDeploymentFeatureFlagsResponseStatus? status)
         {
             this.Flags = flags ?? throw new global::System.ArgumentNullException(nameof(flags));

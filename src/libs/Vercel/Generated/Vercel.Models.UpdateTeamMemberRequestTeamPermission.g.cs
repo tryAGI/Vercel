@@ -35,7 +35,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiTranscriptsFromTeamViewer,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectorManager,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectorProjectDeveloper,
         /// <summary>
         ///
         /// </summary>
@@ -104,7 +112,9 @@ namespace Vercel
                 UpdateTeamMemberRequestTeamPermission.AiGatewayTranscriptsManager => "AiGatewayTranscriptsManager",
                 UpdateTeamMemberRequestTeamPermission.AiGatewayTranscriptsViewer => "AiGatewayTranscriptsViewer",
                 UpdateTeamMemberRequestTeamPermission.AiGatewayUser => "AiGatewayUser",
+                UpdateTeamMemberRequestTeamPermission.AiTranscriptsFromTeamViewer => "AiTranscriptsFromTeamViewer",
                 UpdateTeamMemberRequestTeamPermission.ConnectorManager => "ConnectorManager",
+                UpdateTeamMemberRequestTeamPermission.ConnectorProjectDeveloper => "ConnectorProjectDeveloper",
                 UpdateTeamMemberRequestTeamPermission.CreateProject => "CreateProject",
                 UpdateTeamMemberRequestTeamPermission.EnvVariableManager => "EnvVariableManager",
                 UpdateTeamMemberRequestTeamPermission.EnvironmentManager => "EnvironmentManager",
@@ -133,7 +143,9 @@ namespace Vercel
                 "AiGatewayTranscriptsManager" => UpdateTeamMemberRequestTeamPermission.AiGatewayTranscriptsManager,
                 "AiGatewayTranscriptsViewer" => UpdateTeamMemberRequestTeamPermission.AiGatewayTranscriptsViewer,
                 "AiGatewayUser" => UpdateTeamMemberRequestTeamPermission.AiGatewayUser,
+                "AiTranscriptsFromTeamViewer" => UpdateTeamMemberRequestTeamPermission.AiTranscriptsFromTeamViewer,
                 "ConnectorManager" => UpdateTeamMemberRequestTeamPermission.ConnectorManager,
+                "ConnectorProjectDeveloper" => UpdateTeamMemberRequestTeamPermission.ConnectorProjectDeveloper,
                 "CreateProject" => UpdateTeamMemberRequestTeamPermission.CreateProject,
                 "EnvVariableManager" => UpdateTeamMemberRequestTeamPermission.EnvVariableManager,
                 "EnvironmentManager" => UpdateTeamMemberRequestTeamPermission.EnvironmentManager,

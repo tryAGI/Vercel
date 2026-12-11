@@ -65,7 +65,7 @@ namespace Vercel
         public global::System.Collections.Generic.IList<global::Vercel.CreateProjectRequestEnvironmentVariable>? EnvironmentVariables { get; set; }
 
         /// <summary>
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, Vercel detects the framework on the first deployment. If you send `null`, the project uses the \"Other\" preset and Vercel does not detect the framework.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("framework")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.CreateProjectRequestFrameworkJsonConverter))]
@@ -199,7 +199,7 @@ namespace Vercel
         /// Collection of ENV Variables the Project will use
         /// </param>
         /// <param name="framework">
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, Vercel detects the framework on the first deployment. If you send `null`, the project uses the \"Other\" preset and Vercel does not detect the framework.
         /// </param>
         /// <param name="gitRepository">
         /// The Git Repository that will be connected to the project. When this is defined, any pushes to the specified connected Git Repository will be automatically deployed

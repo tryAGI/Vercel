@@ -16,6 +16,12 @@ namespace Vercel
         public required string Drive { get; set; }
 
         /// <summary>
+        /// Named snapshot from the drive to mount as read-only.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("snapshot")]
+        public string? Snapshot { get; set; }
+
+        /// <summary>
         /// Mount the drive as read-write, or as a read-only snapshot. One writer is permitted at a time.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("mode")]
@@ -34,6 +40,9 @@ namespace Vercel
         /// <param name="drive">
         /// Name of the drive to mount. The drive must already exist.
         /// </param>
+        /// <param name="snapshot">
+        /// Named snapshot from the drive to mount as read-only.
+        /// </param>
         /// <param name="mode">
         /// Mount the drive as read-write, or as a read-only snapshot. One writer is permitted at a time.
         /// </param>
@@ -42,9 +51,11 @@ namespace Vercel
 #endif
         public UpdateSandboxRequestMounts2(
             string drive,
+            string? snapshot,
             global::Vercel.UpdateSandboxRequestMountsMode? mode)
         {
             this.Drive = drive ?? throw new global::System.ArgumentNullException(nameof(drive));
+            this.Snapshot = snapshot;
             this.Mode = mode;
         }
 

@@ -8,7 +8,9 @@ namespace Vercel
         /// Get log lines for a specific job run attempt<br/>
         /// Get Job Run Logs
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="jobDefinitionId"></param>
         /// <param name="runAttempt"></param>
@@ -42,7 +44,9 @@ namespace Vercel
         /// Get log lines for a specific job run attempt<br/>
         /// Get Job Run Logs
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="jobDefinitionId"></param>
         /// <param name="runAttempt"></param>

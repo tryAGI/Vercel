@@ -57,34 +57,41 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.GlobalConfigItemValueJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.VcrImageLayerJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared133a7ec19e4ac4f6JsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared2899f8f1b76807edJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared2a792fc701a6e66dJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared30685e6067cce163JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared43b4aa57cd7998fdJsonConverter());
-            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared5461df8584cbc999JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared58ffef5c4d095b17JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared6120795acc1bdfb3JsonConverter());
-            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dJsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared6dbbbce20b1ee8d7JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared78353984d471628dJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared78fcc629ea8987edJsonConverter());
-            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared7ff9e6410c724535JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared82df63ae69e9ea93JsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared8c0c70819b1ba4d0JsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared9296e9c5692fbba2JsonConverter());
-            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShared9d9b15d71f2603e1JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShareda0db2c4b058f2749JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShareda2a71ce8831cd3f8JsonConverter());
-            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKShareda7f579f4cee9d4f4JsonConverter());
-            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedb3e24a966396db5bJsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedb289ce28323d8ec7JsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedbd3f01cc8f6abd3dJsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291JsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedc69f968a8731aab2JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedcac2d258b36c4083JsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedceccd47983fcf9deJsonConverter());
-            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dJsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharede68d1538d48d5cc1JsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedea673b94227226faJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedef431bb3026a2de5JsonConverter());
-            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68JsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedfaf92fa84e99abddJsonConverter());
             options.Converters.Add(new global::Vercel.JsonConverters.AutoSDKSharedfb6f42506e3e02aeJsonConverter());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.PerimeterDefaultRouteVariant1, global::Vercel.PerimeterDefaultRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.PerimeterPolicyVariant1, global::Vercel.PerimeterPolicyVariant2, global::Vercel.PerimeterPolicyVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.PerimeterRouteVariant1, global::Vercel.PerimeterRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.PerimeterRouteVariant2RouteVariant1, global::Vercel.PerimeterRouteVariant2RouteVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AiGatewayVirtualModelConfigModelVariant2, global::Vercel.AiGatewayVirtualModelConfigModelVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.ConnectConnectorCreatedByVariant1, global::Vercel.ConnectConnectorCreatedByVariant2, global::Vercel.ConnectConnectorCreatedByVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.ConnectConnectorCreatedByVariant3Environment?>());
@@ -118,9 +125,8 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.AllOfJsonConverter<global::Vercel.VercelBaseError, global::Vercel.VercelNotFoundErrorError>());
             options.Converters.Add(new global::Vercel.JsonConverters.AllOfJsonConverter<global::Vercel.VercelBaseError, global::Vercel.VercelBadRequestErrorError>());
             options.Converters.Add(new global::Vercel.JsonConverters.AllOfJsonConverter<global::Vercel.VercelBaseError, global::Vercel.VercelRateLimitErrorError>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1, global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1, global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1, global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared03d33be0e43013fdLogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared0603220ab3785539UiDescription>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0603220ab3785539UiDisabledEnum, bool?, global::Vercel.AutoSDKShared0603220ab3785539UiDisabledEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0603220ab3785539UiHiddenEnum, bool?, global::Vercel.AutoSDKShared0603220ab3785539UiHiddenEnum2?>());
@@ -130,22 +136,31 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant3DisabledEnum, bool?, global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant3DisabledEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant3HiddenEnum, bool?, global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant3HiddenEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0603220ab3785539UiReadOnlyEnum, bool?, global::Vercel.AutoSDKShared0603220ab3785539UiReadOnlyEnum2?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant1, global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant3, global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant4, bool?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant3ItemVariant1, global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant3ItemVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant1, global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2, global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3, global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant4>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, global::Vercel.AutoSDKShared0c7df64a7057fe00MaxDuration?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant1, global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant2, global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant3, global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant4>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant1, global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant2, global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant3, global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant4>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleConditionLhsVariant1, global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleConditionLhsVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleConditionRhsVariant3, global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleConditionRhsVariant4, bool?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleConditionRhsVariant3ItemVariant1, global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleConditionRhsVariant3ItemVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleOutcomeVariant1, global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleOutcomeVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, global::Vercel.AutoSDKShared1259979f4c2f3d9bMaxDuration?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1, global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Secret>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1, global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Secret>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1, global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1, global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant2, global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1, global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant1, global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2, global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared2208dea57c17c8daSourceVariant1, global::Vercel.AutoSDKShared2208dea57c17c8daSourceVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared248d74bb1449b75fGitSourcesVariant1Item>, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKShared248d74bb1449b75fGitSourcesVariant1ItemEnvironmentVariant1, global::Vercel.AutoSDKShared248d74bb1449b75fGitSourcesVariant1ItemEnvironmentVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKShared248d74bb1449b75fGitSourcesVariant1ItemSourceVariant1, global::Vercel.AutoSDKShared248d74bb1449b75fGitSourcesVariant1ItemSourceVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared248d74bb1449b75fDeploymentSourcesVariant1Item>, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKShared248d74bb1449b75fDeploymentSourcesVariant1ItemEnvironmentVariant1, global::Vercel.AutoSDKShared248d74bb1449b75fDeploymentSourcesVariant1ItemEnvironmentVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared25e1e81cf9eecd30LogHeaders?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsLogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared2586402c61a23706LogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared288a9d17673d8a52Item2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared2899f8f1b76807edVariant1ViaVariant1, global::Vercel.AutoSDKShared2899f8f1b76807edVariant1ViaVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared2c06e7f88512c8b8UiDescription>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared2c06e7f88512c8b8UiDisabledEnum, bool?, global::Vercel.AutoSDKShared2c06e7f88512c8b8UiDisabledEnum2?>());
@@ -157,32 +172,27 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared2c06e7f88512c8b8UiOptionVariant3HiddenEnum, bool?, global::Vercel.AutoSDKShared2c06e7f88512c8b8UiOptionVariant3HiddenEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared2c06e7f88512c8b8UiReadOnlyEnum, bool?, global::Vercel.AutoSDKShared2c06e7f88512c8b8UiReadOnlyEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared2e531c6dd7d2b280LastEditedByPrincipalVariant1, global::Vercel.AutoSDKShared2e531c6dd7d2b280LastEditedByPrincipalVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, object, global::System.Collections.Generic.IList<object>, bool?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared31ad55d5a9d0e802ItemFromVariant1, global::Vercel.AutoSDKShared31ad55d5a9d0e802ItemFromVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared31ad55d5a9d0e802ItemToVariant1, global::Vercel.AutoSDKShared31ad55d5a9d0e802ItemToVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, global::Vercel.AutoSDKShared3aee88dc9f99cb9bMaxDuration?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant1, global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant2, global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant3, global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant4>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared44c5e53073934a2bActionMitigateLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKShared4594da7a6f5004ecSourceVariant1, global::Vercel.AutoSDKShared4594da7a6f5004ecSourceVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared470bc56668090392TargetItem>, global::Vercel.AutoSDKShared470bc56668090392Target?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared4c958b4a81a75558LogHeaders?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsLogHeaders?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, object, global::System.Collections.Generic.IList<object>, bool?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared5461df8584cbc999Variant2LogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared57a368271f301217SourceVariant1, global::Vercel.AutoSDKShared57a368271f301217SourceVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1, global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant2, global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared58ffef5c4d095b17Variant1ViaVariant1, global::Vercel.AutoSDKShared58ffef5c4d095b17Variant1ViaVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant1, global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant2, global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared6bbdd9b0474e1d24TopicsVariant2Item>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared6ed60ada20c5170aLogHeaders?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant1, global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2, global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3, global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant4>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared803d328dcef47295DeploymentSourceEnvironmentVariant1, global::Vercel.AutoSDKShared803d328dcef47295DeploymentSourceEnvironmentVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared803d328dcef47295GitSourceEnvironmentVariant1, global::Vercel.AutoSDKShared803d328dcef47295GitSourceEnvironmentVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared803d328dcef47295GitSourceSourceVariant1, global::Vercel.AutoSDKShared803d328dcef47295GitSourceSourceVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKShared81b28f40f77f376cLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared82154186cc88506cDestination>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared82154186cc88506cHaVariant1, global::Vercel.AutoSDKShared82154186cc88506cHaVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared82154186cc88506cHaVariant1Value>());
@@ -195,6 +205,11 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared82154186cc88506cMissingItemVariant2Value>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, global::Vercel.AutoSDKShared93d8c65bf1270716MaxDuration?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared947f69fa305d000eDestination>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared947f69fa305d000eHaVariant1, global::Vercel.AutoSDKShared947f69fa305d000eHaVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared947f69fa305d000eHaVariant1Value>());
@@ -221,7 +236,7 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared9554e4a81de92250MissingItemVariant2Value>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKShared9695014f26667713SourceVariant1, global::Vercel.AutoSDKShared9695014f26667713SourceVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant1, global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant2, global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKShareda4dd3b1b30ff7300ConditionLhsVariant1, global::Vercel.AutoSDKShareda4dd3b1b30ff7300ConditionLhsVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKShareda4dd3b1b30ff7300ConditionRhsVariant1, global::Vercel.AutoSDKShareda4dd3b1b30ff7300ConditionRhsVariant2, string, double?, bool?>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKShareda4dd3b1b30ff7300ConditionRhsVariant1ItemVariant1, global::Vercel.AutoSDKShareda4dd3b1b30ff7300ConditionRhsVariant1ItemVariant2>());
@@ -232,8 +247,6 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedab64e9622c80dc17ResponseHaValue>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedab64e9622c80dc17ResponseMissingItemValue>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedab64e9622c80dc17Src>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1, global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1, global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedada259eacea6cff6Destination>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedada259eacea6cff6HaVariant1, global::Vercel.AutoSDKSharedada259eacea6cff6HaVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedada259eacea6cff6HaVariant1Value>());
@@ -255,29 +268,20 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedaf3e034232cd964aUiOptionDisabledEnum, bool?, global::Vercel.AutoSDKSharedaf3e034232cd964aUiOptionDisabledEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedaf3e034232cd964aUiOptionHiddenEnum, bool?, global::Vercel.AutoSDKSharedaf3e034232cd964aUiOptionHiddenEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedaf3e034232cd964aUiReadOnlyEnum, bool?, global::Vercel.AutoSDKSharedaf3e034232cd964aUiReadOnlyEnum2?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, global::Vercel.AutoSDKSharedafa4bcd6bd044b8bMaxDuration?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedb38a5d43be350768ActionMitigateLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedb4cb9cbf2561e851LogHeaders?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant1, global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant2, global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant3, global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant4>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1AuthVariant1, global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1AuthVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant2AuthVariant1, global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant2AuthVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, bool?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedc30663411f76e3c9ExpirationVariant1, global::Vercel.AutoSDKSharedc30663411f76e3c9ExpirationVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant1, global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1, global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedc734cd9afdf7614aConnectConfigurationEnvId?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::Vercel.AutoSDKSharedc734cd9afdf7614aDismissedToastValue, bool?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedc734cd9afdf7614aExpirationVariant1, global::Vercel.AutoSDKSharedc734cd9afdf7614aExpirationVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant1, global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1, global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant1, global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1, global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedc5fab1e14b9d66f1LogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedcd253ea16218d670TopicsVariant2Item>>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant1, global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3, global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant4, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3ItemVariant1, global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3ItemVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant1, global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2, global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedceccd47983fcf9deVariant1UiDescription>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedceccd47983fcf9deVariant1UiDisabledEnum, bool?, global::Vercel.AutoSDKSharedceccd47983fcf9deVariant1UiDisabledEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedceccd47983fcf9deVariant1UiHiddenEnum, bool?, global::Vercel.AutoSDKSharedceccd47983fcf9deVariant1UiHiddenEnum2?>());
@@ -314,16 +318,27 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedceccd47983fcf9deVariant12UiDisabledEnum, bool?, global::Vercel.AutoSDKSharedceccd47983fcf9deVariant12UiDisabledEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedceccd47983fcf9deVariant12UiHiddenEnum, bool?, global::Vercel.AutoSDKSharedceccd47983fcf9deVariant12UiHiddenEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedceccd47983fcf9deVariant12UiReadOnlyEnum, bool?, global::Vercel.AutoSDKSharedceccd47983fcf9deVariant12UiReadOnlyEnum2?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedd7a4595290a1a84dLogHeaders?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedd7f67a0f833193eaConnectConfigurationEnvId?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::Vercel.AutoSDKSharedd7f67a0f833193eaDismissedToastValue, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedd7f67a0f833193eaExpirationVariant1, global::Vercel.AutoSDKSharedd7f67a0f833193eaExpirationVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant1, global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1, global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant1, global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant2, global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1, global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShareddb8a6ccf5b64d660SourceVariant1, global::Vercel.AutoSDKShareddb8a6ccf5b64d660SourceVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharede10df3c22a339c10ActionMitigateLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant1, global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant2, global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant3, global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant4, global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant5>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant5SelectionVariant1, global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant5SelectionVariant2, global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant5SelectionVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKSharede7fa7575dde4720dConditionLhsVariant1, global::Vercel.AutoSDKSharede7fa7575dde4720dConditionLhsVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKSharede7fa7575dde4720dConditionRhsVariant1, global::Vercel.AutoSDKSharede7fa7575dde4720dConditionRhsVariant2, string, double?, bool?>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.AutoSDKSharede7fa7575dde4720dConditionRhsVariant1ItemVariant1, global::Vercel.AutoSDKSharede7fa7575dde4720dConditionRhsVariant1ItemVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.AutoSDKSharedeb5fe0ead5db865cLogHeaders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedec1121c0746f62d9HaVariant1, global::Vercel.AutoSDKSharedec1121c0746f62d9HaVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedec1121c0746f62d9HaVariant1Value>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
@@ -334,8 +349,9 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedec1121c0746f62d9MissingItemVariant2Value>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Secret>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Secret>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedf9b8a32b928ca3f1ExpirationVariant1, global::Vercel.AutoSDKSharedf9b8a32b928ca3f1ExpirationVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant1, global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1, global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiDescription>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiDisabledEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiDisabledEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiHiddenEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiHiddenEnum2?>());
@@ -345,6 +361,13 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3DisabledEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3DisabledEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiReadOnlyEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiReadOnlyEnum2?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreatePerimeterRequestDefaultRouteVariant1, global::Vercel.CreatePerimeterRequestDefaultRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreatePerimeterRequestRouteRouteVariant1, global::Vercel.CreatePerimeterRequestRouteRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.PutPerimeterRequestDefaultRouteVariant1, global::Vercel.PutPerimeterRequestDefaultRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.PutPerimeterRequestRouteRouteVariant1, global::Vercel.PutPerimeterRequestRouteRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum?, global::Vercel.CreateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum?, global::Vercel.UpdateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestProviderTimeoutsEnum?, global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestProviderTimeoutsEnum2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateProjectCheckRequestSourceVariant1, global::Vercel.CreateProjectCheckRequestSourceVariant2, global::Vercel.CreateProjectCheckRequestSourceVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.GetConnectorTokenRequestSubjectTypeApp, global::Vercel.GetConnectorTokenRequestSubjectTypeUser, global::Vercel.GetConnectorTokenRequestSubjectTypeJwtBearer, global::Vercel.GetConnectorTokenRequestSubjectTypeToken, global::Vercel.GetConnectorTokenRequestSubjectTypeOther>());
@@ -352,21 +375,18 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateIntegrationDeploymentActionRequestOutcomeVariant1, global::Vercel.UpdateIntegrationDeploymentActionRequestOutcomeVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateDeploymentRequestFileInlinedFile, global::Vercel.CreateDeploymentRequestFileUploadedFile>());
-            options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.CreateDeploymentRequestGitSourceVariant1, global::Vercel.CreateDeploymentRequestGitSourceVariant2, global::Vercel.CreateDeploymentRequestGitSourceVariant3, global::Vercel.CreateDeploymentRequestGitSourceVariant4, global::Vercel.CreateDeploymentRequestGitSourceVariant5, global::Vercel.CreateDeploymentRequestGitSourceVariant6, global::Vercel.CreateDeploymentRequestGitSourceVariant7, global::Vercel.CreateDeploymentRequestGitSourceVariant8, global::Vercel.CreateDeploymentRequestGitSourceVariant9>());
+            options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.CreateDeploymentRequestGitSourceVariant1, global::Vercel.CreateDeploymentRequestGitSourceVariant2, global::Vercel.CreateDeploymentRequestGitSourceVariant3, global::Vercel.CreateDeploymentRequestGitSourceVariant4, global::Vercel.CreateDeploymentRequestGitSourceVariant5, global::Vercel.CreateDeploymentRequestGitSourceVariant6, global::Vercel.CreateDeploymentRequestGitSourceVariant7, global::Vercel.CreateDeploymentRequestGitSourceVariant8, global::Vercel.CreateDeploymentRequestGitSourceVariant9, global::Vercel.CreateDeploymentRequestGitSourceVariant10>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.PatchDomainRequestVariant1, global::Vercel.PatchDomainRequestVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateDrainRequestFilterFilterVariant1, global::Vercel.CreateDrainRequestFilterFilterVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateDrainRequestDeliveryVariant1, global::Vercel.CreateDrainRequestDeliveryVariant2, global::Vercel.CreateDrainRequestDeliveryVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateDrainRequestFilterFilterVariant1, global::Vercel.CreateDrainRequestFilterFilterVariant2, global::Vercel.CreateDrainRequestFilterFilterVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.OneOf<global::Vercel.CreateDrainRequestSourceVariant1, global::Vercel.CreateDrainRequestSourceVariant2, global::Vercel.CreateDrainRequestSourceVariant3>?, global::Vercel.CreateDrainRequestSource2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateDrainRequestSourceVariant1, global::Vercel.CreateDrainRequestSourceVariant2, global::Vercel.CreateDrainRequestSourceVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.UpdateDrainRequestFilter>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateDrainRequestFilterFilterVariant1, global::Vercel.UpdateDrainRequestFilterFilterVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateDrainRequestDeliveryVariant1, global::Vercel.UpdateDrainRequestDeliveryVariant2, global::Vercel.UpdateDrainRequestDeliveryVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateDrainRequestFilterFilterVariant1, global::Vercel.UpdateDrainRequestFilterFilterVariant2, global::Vercel.UpdateDrainRequestFilterFilterVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.TestDrainRequestDeliveryVariant1, global::Vercel.TestDrainRequestDeliveryVariant2, global::Vercel.TestDrainRequestDeliveryVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>, string>());
@@ -418,7 +438,7 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<string>, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateFirewallConfigRequestVariant1, global::Vercel.UpdateFirewallConfigRequestVariant2, global::Vercel.UpdateFirewallConfigRequestVariant3, global::Vercel.UpdateFirewallConfigRequestVariant4, global::Vercel.UpdateFirewallConfigRequestVariant5, global::Vercel.UpdateFirewallConfigRequestVariant6, global::Vercel.UpdateFirewallConfigRequestVariant7, global::Vercel.UpdateFirewallConfigRequestVariant8, global::Vercel.UpdateFirewallConfigRequestVariant9, global::Vercel.UpdateFirewallConfigRequestVariant10, global::Vercel.UpdateFirewallConfigRequestVariant11, global::Vercel.UpdateFirewallConfigRequestVariant12, global::Vercel.UpdateFirewallConfigRequestVariant13, global::Vercel.UpdateFirewallConfigRequestVariant14, global::Vercel.UpdateFirewallConfigRequestVariant15, global::Vercel.UpdateFirewallConfigRequestVariant16, global::Vercel.UpdateFirewallConfigRequestVariant17, global::Vercel.UpdateFirewallConfigRequestVariant18, global::Vercel.UpdateFirewallConfigRequestVariant19, global::Vercel.UpdateFirewallConfigRequestVariant20, global::Vercel.UpdateFirewallConfigRequestVariant21, global::Vercel.UpdateFirewallConfigRequestVariant22, global::Vercel.UpdateFirewallConfigRequestVariant23>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateFirewallConfigRequestVariant1, global::Vercel.UpdateFirewallConfigRequestVariant2, global::Vercel.UpdateFirewallConfigRequestVariant3, global::Vercel.UpdateFirewallConfigRequestVariant4, global::Vercel.UpdateFirewallConfigRequestVariant5, global::Vercel.UpdateFirewallConfigRequestVariant6, global::Vercel.UpdateFirewallConfigRequestVariant7, global::Vercel.UpdateFirewallConfigRequestVariant8, global::Vercel.UpdateFirewallConfigRequestVariant9, global::Vercel.UpdateFirewallConfigRequestVariant10, global::Vercel.UpdateFirewallConfigRequestVariant11, global::Vercel.UpdateFirewallConfigRequestVariant12, global::Vercel.UpdateFirewallConfigRequestVariant13, global::Vercel.UpdateFirewallConfigRequestVariant14, global::Vercel.UpdateFirewallConfigRequestVariant15, global::Vercel.UpdateFirewallConfigRequestVariant16, global::Vercel.UpdateFirewallConfigRequestVariant17, global::Vercel.UpdateFirewallConfigRequestVariant18, global::Vercel.UpdateFirewallConfigRequestVariant19, global::Vercel.UpdateFirewallConfigRequestVariant20, global::Vercel.UpdateFirewallConfigRequestVariant21, global::Vercel.UpdateFirewallConfigRequestVariant22, global::Vercel.UpdateFirewallConfigRequestVariant23, global::Vercel.UpdateFirewallConfigRequestVariant24, global::Vercel.UpdateFirewallConfigRequestVariant25, global::Vercel.UpdateFirewallConfigRequestVariant26>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<string>, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>, double?>());
@@ -440,8 +460,6 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<string>, string>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>, string>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3, global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<double>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.PatchTeamRequestSamlRolesEnum?, global::Vercel.PatchTeamRequestSamlRolesEnum2>());
@@ -485,15 +503,13 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, global::System.Collections.Generic.Dictionary<string, double>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, global::System.Collections.Generic.Dictionary<string, double>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectBoxesResponseDaemonScopeVariant1, global::Vercel.GetProjectBoxesResponseDaemonScopeVariant2, global::Vercel.GetProjectBoxesResponseDaemonScopeVariant3>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetDeploymentEventsResponseItemVariant1, global::Vercel.GetDeploymentEventsResponseItemVariant2, global::Vercel.AutoSDKSharedbd3f01cc8f6abd3d?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetDeploymentEventsResponseVariant1, global::Vercel.GetDeploymentEventsResponseVariant2, global::Vercel.AutoSDKSharedbd3f01cc8f6abd3d?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfa14d5567a1f8352, global::Vercel.GetDeploymentResponseVariant2, global::Vercel.GetDeploymentResponseVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared6150004703e5eef8, global::Vercel.GetDeploymentResponseVariant2, global::Vercel.GetDeploymentResponseVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, bool?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetDeploymentResponseVariant2AtprotoVariant1, global::Vercel.GetDeploymentResponseVariant2AtprotoVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetDeploymentResponseVariant2Flags, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfa14d5567a1f8352, global::Vercel.CreateDeploymentResponse2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared6150004703e5eef8, global::Vercel.CreateDeploymentResponse2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, bool?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateDeploymentResponseAtprotoVariant1, global::Vercel.CreateDeploymentResponseAtprotoVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
@@ -544,7 +560,7 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.GetOrderResponseErrorVariant1, global::Vercel.GetOrderResponseErrorVariant2, global::Vercel.GetOrderResponseErrorVariant3, global::Vercel.GetOrderResponseErrorVariant4, global::Vercel.GetOrderResponseErrorVariant5, global::Vercel.GetOrderResponseErrorVariant6>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.NotAuthorizedForScope, global::Vercel.Forbidden>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.PatchDomainResponseVariant1, global::Vercel.PatchDomainResponseVariant2, global::Vercel.PatchDomainResponseVariant3>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKShared2dc033c510212a71>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.TestDrainResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetEdgeConfigBackupResponseVariant1, global::Vercel.GetEdgeConfigBackupResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.CreateSharedEnvVariableResponseFailedItemErrorTargetItem>, global::Vercel.CreateSharedEnvVariableResponseFailedItemErrorTarget?>());
@@ -559,10 +575,13 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.ListTeamFlagSettingsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.Flag, global::Vercel.MarketplaceFlag>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedd2d51fdc45c5e627, global::Vercel.Segment>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<object>, object, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<object>, object, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.GetDeploymentFeatureFlagsResponseFlagOrigin>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.GetFlagsProjectConnectionsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.SearchRepoResponseVariant2, global::Vercel.SearchRepoResponseVariant3, global::Vercel.SearchRepoResponseVariant4>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.SearchRepoResponseVariant2, global::Vercel.SearchRepoResponseVariant3, global::Vercel.SearchRepoResponseVariant4, global::Vercel.SearchRepoResponseVariant5, global::Vercel.SearchRepoResponseVariant6>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
@@ -574,9 +593,18 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.ExchangeSsoTokenResponseVariant1, global::Vercel.ExchangeSsoTokenResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateKmsIssuerPolicyResponseVariant1, global::Vercel.CreateKmsIssuerPolicyResponseVariant2, global::Vercel.CreateKmsIssuerPolicyResponseVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateKmsIssuerPolicyResponseVariant1, global::Vercel.UpdateKmsIssuerPolicyResponseVariant2, global::Vercel.UpdateKmsIssuerPolicyResponseVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvId?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::Vercel.GetMicrofrontendsInGroupResponseProjectDismissedToastValue, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetMicrofrontendsInGroupResponseProjectExpirationVariant1, global::Vercel.GetMicrofrontendsInGroupResponseProjectExpirationVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant1, global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1, global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant1, global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant2, global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1, global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.GetProjectMembersResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.GetRoutesResponseVariant2, global::Vercel.GetRoutesResponseVariant3, global::Vercel.GetRoutesResponseVariant4>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedf9b8a32b928ca3f1>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectsResponseVariant2Pagination, global::Vercel.Pagination>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectsResponseVariant3Pagination, global::Vercel.Pagination>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.GetProjectResponseConnectConfigurationEnvId?>());
@@ -587,7 +615,7 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectResponseExpirationVariant1, global::Vercel.GetProjectResponseExpirationVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectResponseInternalRouteVariant1, global::Vercel.GetProjectResponseInternalRouteVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectResponseInternalRouteVariant2HaVariant1, global::Vercel.GetProjectResponseInternalRouteVariant2HaVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectResponseProtectionBypassVariant1, global::Vercel.GetProjectResponseProtectionBypassVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectResponseProtectionBypassVariant1, global::Vercel.GetProjectResponseProtectionBypassVariant2, global::Vercel.GetProjectResponseProtectionBypassVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectResponseTrustedIpsVariant1, global::Vercel.GetProjectResponseTrustedIpsVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.UpdateProjectResponseConnectConfigurationEnvId?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::Vercel.UpdateProjectResponseDismissedToastValue, bool?>());
@@ -597,12 +625,12 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateProjectResponseExpirationVariant1, global::Vercel.UpdateProjectResponseExpirationVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateProjectResponseInternalRouteVariant1, global::Vercel.UpdateProjectResponseInternalRouteVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateProjectResponseInternalRouteVariant2HaVariant1, global::Vercel.UpdateProjectResponseInternalRouteVariant2HaVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateProjectResponseProtectionBypassVariant1, global::Vercel.UpdateProjectResponseProtectionBypassVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateProjectResponseProtectionBypassVariant1, global::Vercel.UpdateProjectResponseProtectionBypassVariant2, global::Vercel.UpdateProjectResponseProtectionBypassVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateProjectResponseTrustedIpsVariant1, global::Vercel.UpdateProjectResponseTrustedIpsVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.UpdateStaticIpsResponseItemEnvId?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetProjectDomainsResponseVariant1, global::Vercel.GetProjectDomainsResponseVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.FilterProjectEnvsResponseVariant1, global::Vercel.FilterProjectEnvsResponseVariant2, global::Vercel.FilterProjectEnvsResponseVariant3>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.FilterProjectEnvsResponseVariant1TargetItem>, global::Vercel.FilterProjectEnvsResponseVariant1Target?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.FilterProjectEnvsResponseVariant1Item>, global::Vercel.FilterProjectEnvsResponseVariant2, global::Vercel.FilterProjectEnvsResponseVariant3>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.FilterProjectEnvsResponseVariant1ItemTargetItem>, global::Vercel.FilterProjectEnvsResponseVariant1ItemTarget?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.FilterProjectEnvsResponseVariant2EnvTargetItem>, global::Vercel.FilterProjectEnvsResponseVariant2EnvTarget?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.FilterProjectEnvsResponseVariant3EnvTargetItem>, global::Vercel.FilterProjectEnvsResponseVariant3EnvTarget?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateProjectEnvResponseCreated, global::System.Collections.Generic.IList<global::Vercel.CreateProjectEnvResponseCreatedItem>>());
@@ -621,21 +649,16 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.EditProjectEnvResponseTargetItem>, global::Vercel.EditProjectEnvResponseTarget?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetRollingReleaseBillingStatusResponseVariant1, global::Vercel.GetRollingReleaseBillingStatusResponseVariant2, global::Vercel.GetRollingReleaseBillingStatusResponseVariant3, global::Vercel.GetRollingReleaseBillingStatusResponseVariant4>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateRollingReleaseConfigResponseVariant1, global::Vercel.UpdateRollingReleaseConfigResponseVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant1, global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant1, global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant2, global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.ListPromoteAliasesResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.ListSessionSnapshotsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.ListSessionsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateSandboxResponseVariant1, global::Vercel.UpdateSandboxResponseVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.RunSessionCommandResponseVariant1, global::Vercel.RunSessionCommandResponseVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.RunSessionCommandResponseVariant1, global::Vercel.RunSessionCommandResponseVariant2, global::Vercel.RunSessionCommandResponseVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetSessionCommandLogsResponseVariant1, global::Vercel.GetSessionCommandLogsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.StopSessionResponseVariant1, global::Vercel.StopSessionResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.GetActiveAttackStatusResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AddBypassIpResponseVariant1, global::Vercel.AddBypassIpResponseVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetConditionalBypassResponseVariant1, global::Vercel.GetConditionalBypassResponseVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.GetStorageStoresByIdResponseStoreProjectFilterGitProvider>, global::Vercel.GetStorageStoresByIdResponseStoreProjectFilterGitProviders?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.CreateStorageStoresBlobResponseStoreProjectFilterGitProvider>, global::Vercel.CreateStorageStoresBlobResponseStoreProjectFilterGitProviders?>());
@@ -647,6 +670,7 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetTeamsResponseVariant1, global::Vercel.GetTeamsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.Team, global::Vercel.TeamLimited>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UploadFileResponseVariant1, object>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.ListAuthTokensResponseVariant1, global::Vercel.ListAuthTokensResponseVariant2>());
@@ -666,11 +690,16 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AggregateEventsResponseQueryGroupByItem?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CountPageviewsResponseDataVariant1, global::Vercel.CountPageviewsResponseDataVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CountEventsResponseDataVariant1, global::Vercel.CountEventsResponseDataVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.GetWebhooksResponseVariant1Item>, global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedb83631959dd7e56b>>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.GetWebhooksResponseVariant1Item>, global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared8ae5aeb9eda1cb9e>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.ListDeploymentAliasesResponseAliaseProtectionBypassVariant1, global::Vercel.ListDeploymentAliasesResponseAliaseProtectionBypassVariant2, global::Vercel.ListDeploymentAliasesResponseAliaseProtectionBypassVariant3, global::Vercel.ListDeploymentAliasesResponseAliaseProtectionBypassVariant4>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.ListAliasesResponseAliaseProtectionBypassVariant1, global::Vercel.ListAliasesResponseAliaseProtectionBypassVariant2, global::Vercel.ListAliasesResponseAliaseProtectionBypassVariant3, global::Vercel.ListAliasesResponseAliaseProtectionBypassVariant4>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetAliasResponseProtectionBypassVariant1, global::Vercel.GetAliasResponseProtectionBypassVariant2, global::Vercel.GetAliasResponseProtectionBypassVariant3, global::Vercel.GetAliasResponseProtectionBypassVariant4>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<double?, bool?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant1, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant2, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant3, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant4, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant5, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant6, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant7, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant8, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant9, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant10, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant11, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant12, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant13, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant14, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant15, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant16, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant17, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant18, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant19, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant20, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant21>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Vercel.JsonConverters.UnixTimestampJsonConverter());
@@ -695,7 +724,15 @@ namespace Vercel
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigCaching)
+                    typeToConvert == typeof(global::Vercel.PerimeterAuthorizedWorkloadWorkloadType)
+
+                    || typeToConvert == typeof(global::Vercel.PerimeterAuthorizedWorkloadWorkloadType?)
+
+                    || typeToConvert == typeof(global::Vercel.PerimeterVersionOperation)
+
+                    || typeToConvert == typeof(global::Vercel.PerimeterVersionOperation?)
+
+                    || typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigCaching)
 
                     || typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigCaching?)
 
@@ -710,6 +747,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigInferenceRegionScope)
 
                     || typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigInferenceRegionScope?)
+
+                    || typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigModelVariant2Effort)
+
+                    || typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigModelVariant2Effort?)
 
                     || typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigSelector)
 
@@ -746,6 +787,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AiGatewayBudgetSource)
 
                     || typeToConvert == typeof(global::Vercel.AiGatewayBudgetSource?)
+
+                    || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem)
+
+                    || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem?)
 
                     || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultRefreshPeriod)
 
@@ -1151,6 +1196,10 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemDsyncMode?)
 
+                    || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState)
+
+                    || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState?)
+
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSsoMode)
 
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSsoMode?)
@@ -1166,6 +1215,18 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamSsoMode)
 
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamSsoMode?)
+
+                    || typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsOrganizationPermission)
+
+                    || typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsOrganizationPermission?)
+
+                    || typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsTeamRole)
+
+                    || typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsTeamRole?)
+
+                    || typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsTeamsTeamRole)
+
+                    || typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsTeamsTeamRole?)
 
                     || typeToConvert == typeof(global::Vercel.NamedSandboxArchitecture)
 
@@ -1202,6 +1263,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.SessionStatus)
 
                     || typeToConvert == typeof(global::Vercel.SessionStatus?)
+
+                    || typeToConvert == typeof(global::Vercel.SessionStopReason)
+
+                    || typeToConvert == typeof(global::Vercel.SessionStopReason?)
 
                     || typeToConvert == typeof(global::Vercel.SessionWorkloadType)
 
@@ -1371,6 +1436,10 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.TeamLimitedSamlDirectorySyncState?)
 
+                    || typeToConvert == typeof(global::Vercel.AuthTokenKind)
+
+                    || typeToConvert == typeof(global::Vercel.AuthTokenKind?)
+
                     || typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant1Origin)
 
                     || typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant1Origin?)
@@ -1483,77 +1552,49 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.FileTreeType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDisabledReason)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdLogHeaders)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDisabledReason?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdLogHeaders?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSamplingItemEnv)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesAiBotsAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSamplingItemEnv?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesAiBotsAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSamplingItemType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesBotFilterAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSamplingItemType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesBotFilterAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1DefaultFor)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesOwaspAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1DefaultFor?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesOwaspAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1Kind)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesTrafficSourcesAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1Kind?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesTrafficSourcesAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant2Kind)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesVercelRulesetAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant2Kind?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesVercelRulesetAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eStatus)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eStatus?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDeliveryStatsState)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsLogHeaders)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDeliveryStatsState?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsLogHeaders?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDeliveryStatsWindow)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDeliveryStatsWindow?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1DeploymentEnvironment)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAlgo)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1DeploymentEnvironment?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAlgo?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1LogSource)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0565d0da91a72d29)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1LogSource?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2Version)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2Version?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1Access)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1Access?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1ManagedBy)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1ManagedBy?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2Access)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2Access?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2ManagedBy)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2ManagedBy?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0565d0da91a72d29?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared0603220ab3785539Type)
 
@@ -1599,49 +1640,61 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared08ccbffba83732e3NodeVersion?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionCmp)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90ReadyState)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionCmp?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90ReadyState?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant1Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90Source)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant1Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90Source?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant2Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90Target)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant2Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90Target?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant3Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00AffinityMode)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant3Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00AffinityMode?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant4Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00Architecture)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant4Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00Architecture?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant1Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00MaxDuration)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant1Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00MaxDuration?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2BaseType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant1Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2BaseType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant1Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant2Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant2Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3BaseType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant3Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3BaseType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant3Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant4Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant4Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant4Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant1Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant4Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant3Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant3Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant4Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant4Type?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleConditionCmp)
 
@@ -1674,6 +1727,242 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleOutcomeVariant2Type)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleOutcomeVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bAffinityMode)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bAffinityMode?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bArchitecture)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bArchitecture?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bMaxDuration)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bMaxDuration?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9ReadyState)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9ReadyState?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9Source)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9Source?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9Target)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9Target?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1Mode)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1Mode?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2Mode)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2Mode?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Compression)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Compression?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Encoding)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Encoding?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1SecretKind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1SecretKind?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1Mode)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1Mode?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2Mode)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2Mode?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Encoding)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Encoding?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2SecretKind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2SecretKind?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant3Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant3Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Compression)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Compression?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Encoding)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Encoding?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4FileStructure)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4FileStructure?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4ObjectAcl)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4ObjectAcl?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4ServerSideEncryption)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4ServerSideEncryption?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant5Target)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant5Target?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant5Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant5Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DisabledReason)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DisabledReason?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SamplingItemEnv)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SamplingItemEnv?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SamplingItemType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SamplingItemType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1DefaultFor)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1DefaultFor?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1Kind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1Kind?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant2Kind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant2Kind?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42Status)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42Status?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DeliveryStatsState)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DeliveryStatsState?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DeliveryStatsWindow)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DeliveryStatsWindow?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1DeploymentEnvironment)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1DeploymentEnvironment?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1LogSource)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1LogSource?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant3Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant3Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2Version)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2Version?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1Access)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1Access?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1ManagedBy)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1ManagedBy?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2Access)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2Access?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2ManagedBy)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2ManagedBy?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2BaseType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2BaseType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3BaseType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3BaseType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aPausedOutcomeType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aPausedOutcomeType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fBindingFormat)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fBindingFormat?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fBindingType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fBindingType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fLivenessProbeHttpGetScheme)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fLivenessProbeHttpGetScheme?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fResourcesRequestsMemory)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fResourcesRequestsMemory?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared2208dea57c17c8daCreatedFrom)
 
@@ -1743,45 +2032,49 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared248d74bb1449b75fDeploymentSourcesVariant1ItemSource?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30LogHeaders)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706BotIdRouteMethod)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30LogHeaders?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706BotIdRouteMethod?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesAiBotsAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ChangeCreatorType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesAiBotsAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ChangeCreatorType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesBotFilterAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionOp)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesBotFilterAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionOp?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesOwaspAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesOwaspAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesTrafficSourcesAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706IpAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesTrafficSourcesAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706IpAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesVercelRulesetAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706LogHeaders)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesVercelRulesetAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706LogHeaders?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesAiBotsAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesAiBotsAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsLogHeaders)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesBotProtectionAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsLogHeaders?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesBotProtectionAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesOwaspAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesOwaspAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAlgo)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesTrafficSourcesAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAlgo?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesTrafficSourcesAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesVercelRulesetAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesVercelRulesetAction?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared2899f8f1b76807edVariant1Type)
 
@@ -1879,18 +2172,6 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared2e531c6dd7d2b280Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24Kind)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24Kind?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24State)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24State?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24TypeName)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24TypeName?)
-
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared31ad55d5a9d0e802ItemFromVariant1Preset)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared31ad55d5a9d0e802ItemFromVariant1Preset?)
@@ -1907,53 +2188,49 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared31ad55d5a9d0e802ItemToVariant2Preset?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655BindingFormat)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineElasticReason)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655BindingFormat?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineElasticReason?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655BindingType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineElasticTransitionDirection)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655BindingType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineElasticTransitionDirection?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655LivenessProbeHttpGetScheme)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineSelection)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655LivenessProbeHttpGetScheme?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineSelection?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655ResourcesRequestsMemory)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildQueueConfiguration)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655ResourcesRequestsMemory?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildQueueConfiguration?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant1Label)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant1Label?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant2Label)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant2Label?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant3Label)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant3Label?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant4Label)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant4Label?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9FunctionDefaultMemoryType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9FunctionDefaultMemoryType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineType?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared38e9af03824d67bcStatus)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared38e9af03824d67bcStatus?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bAffinityMode)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bAffinityMode?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bArchitecture)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bArchitecture?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bMaxDuration)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bMaxDuration?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared3ee0b14b2005812dEchMode)
 
@@ -2011,121 +2288,17 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared470bc56668090392Visibility?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558LogHeaders)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdKind)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558LogHeaders?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdKind?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesAiBotsAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdState)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesAiBotsAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdState?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesBotFilterAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdTypeName)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesBotFilterAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesOwaspAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesOwaspAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesTrafficSourcesAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesTrafficSourcesAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesVercelRulesetAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesVercelRulesetAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsLogHeaders)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsLogHeaders?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAlgo)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAlgo?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant3Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant3Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant5Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant5Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant6Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant6Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant7Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant7Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant8Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant8Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant9Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant9Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant10Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant10Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant11Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant11Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant12Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant12Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant13Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant13Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant14Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant14Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant15Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant15Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant16Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant16Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant17Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant17Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant18Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant18Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant19Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant19Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdTypeName?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared4f336dbaf7392e8fMode)
 
@@ -2146,6 +2319,66 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2RateLimitAlgo)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2RateLimitAlgo?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DisabledReason)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DisabledReason?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SamplingItemEnv)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SamplingItemEnv?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SamplingItemType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SamplingItemType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant1DefaultFor)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant1DefaultFor?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant1Kind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant1Kind?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant2Kind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant2Kind?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217Status)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217Status?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DeliveryStatsState)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DeliveryStatsState?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DeliveryStatsWindow)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DeliveryStatsWindow?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1DeploymentEnvironment)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1DeploymentEnvironment?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1LogSource)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1LogSource?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant3Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant3Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2Version)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2Version?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared58ffef5c4d095b17Variant1Type)
 
@@ -2174,6 +2407,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared58ffef5c4d095b17Variant5Type)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared58ffef5c4d095b17Variant5Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5e2786f806cdc61bMiddlewareRuntime)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared5e2786f806cdc61bMiddlewareRuntime?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared6120795acc1bdfb3Variant1MachineSelectionType)
 
@@ -2207,197 +2444,37 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared6120795acc1bdfb3Variant2SelectionSource?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3Algorithm)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6150004703e5eef8ReadyState)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3Algorithm?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6150004703e5eef8ReadyState?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3DiscoveryLayout)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6150004703e5eef8Target)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3DiscoveryLayout?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6150004703e5eef8Target?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3Origin)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant1Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3Origin?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant1Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant1Kind)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant2Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant1Kind?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant2Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant2Kind)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant3Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant2Kind?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant3Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant3Kind)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472AdvancementType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant3Kind?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472AdvancementType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24EnvType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472State)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24EnvType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472State?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24RoutePrefixSource)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472Substate)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24RoutePrefixSource?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Schema)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Schema?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Trigger)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Trigger?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsGenAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsGenAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsJavaAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsJavaAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsLfiAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsLfiAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsMaAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsMaAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsPhpAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsPhpAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsRceAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsRceAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsRfiAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsRfiAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSdAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSdAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSfAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSfAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSqliAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSqliAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsXssAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsXssAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aIpAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aIpAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aLogHeaders)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aLogHeaders?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesAiBotsAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesAiBotsAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesBotProtectionAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesBotProtectionAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesOwaspAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesOwaspAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesTrafficSourcesAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesTrafficSourcesAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesVercelRulesetAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesVercelRulesetAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant1OwnerType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant1OwnerType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant2OwnerType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant2OwnerType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant3OwnerType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant3OwnerType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant3Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant3Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant4OwnerType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant4OwnerType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant5OwnerType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant5OwnerType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant5Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant5Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2BaseType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2BaseType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3BaseType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3BaseType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47PausedOutcomeType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47PausedOutcomeType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472Substate?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared7d4f4f5cff68219aBranchMatcherType)
 
@@ -2442,6 +2519,94 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared803d328dcef47295GitSourceSourceVariant2Provider)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared803d328dcef47295GitSourceSourceVariant2Provider?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cBotIdRouteMethod)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cBotIdRouteMethod?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cChangeCreatorType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cChangeCreatorType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionOp)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionOp?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsGenAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsGenAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsJavaAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsJavaAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsLfiAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsLfiAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsMaAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsMaAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsPhpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsPhpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsRceAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsRceAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsRfiAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsRfiAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSdAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSdAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSfAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSfAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSqliAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSqliAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsXssAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsXssAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cIpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cIpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cLogHeaders)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cLogHeaders?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesAiBotsAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesAiBotsAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesBotProtectionAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesBotProtectionAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesOwaspAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesOwaspAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesTrafficSourcesAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesTrafficSourcesAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesVercelRulesetAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesVercelRulesetAction?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared82154186cc88506cDestinationType)
 
@@ -2498,6 +2663,102 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared8422af433e1bf486Type)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared8422af433e1bf486Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant3Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant3Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant4Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant4Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant5Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant5Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant6Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant6Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant7Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant7Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant8Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant8Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant9Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant9Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant10Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant10Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant11Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant11Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant12Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant12Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant13Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant13Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant14Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant14Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant15Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant15Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant16Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant16Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant17Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant17Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant18Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant18Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant19Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant19Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant20Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant20Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant21Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant21Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716AffinityMode)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716AffinityMode?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716Architecture)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716Architecture?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716MaxDuration)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716MaxDuration?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShared947f69fa305d000eDestinationType)
 
@@ -2583,6 +2844,30 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShareda15210bade0a7c46PricingSource?)
 
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacAlgorithm)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacAlgorithm?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacDiscoveryLayout)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacDiscoveryLayout?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacOrigin)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacOrigin?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant1Kind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant1Kind?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant2Kind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant2Kind?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant3Kind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant3Kind?)
+
                     || typeToConvert == typeof(global::Vercel.AutoSDKShareda2a71ce8831cd3f8Variant2Handle)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShareda2a71ce8831cd3f8Variant2Handle?)
@@ -2646,62 +2931,6 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedab64e9622c80dc17TransformType)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedab64e9622c80dc17TransformType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDisabledReason)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDisabledReason?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSamplingItemEnv)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSamplingItemEnv?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSamplingItemType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSamplingItemType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1DefaultFor)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1DefaultFor?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1Kind)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1Kind?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant2Kind)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant2Kind?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fStatus)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fStatus?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDeliveryStatsState)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDeliveryStatsState?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDeliveryStatsWindow)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDeliveryStatsWindow?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1DeploymentEnvironment)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1DeploymentEnvironment?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1LogSource)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1LogSource?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2Version)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2Version?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedada259eacea6cff6DestinationType)
 
@@ -2775,18 +3004,6 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedaf3e034232cd964aUiReadOnlyEnum2?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bAffinityMode)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bAffinityMode?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bArchitecture)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bArchitecture?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bMaxDuration)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bMaxDuration?)
-
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedb2aa6c85fab0cd65Version)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedb2aa6c85fab0cd65Version?)
@@ -2823,125 +3040,37 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedb49e2a5785c6f473SrcSyntax?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionOp)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1Compression)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionOp?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1Compression?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1Encoding)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1Encoding?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsGenAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant2Encoding)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsGenAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant2Encoding?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsJavaAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3Encoding)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsJavaAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3Encoding?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsLfiAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3Compression)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsLfiAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3Compression?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsMaAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3FileStructure)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsMaAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3FileStructure?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsPhpAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3ServerSideEncryption)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsPhpAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3ServerSideEncryption?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsRceAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3ObjectAcl)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsRceAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsRfiAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsRfiAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSdAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSdAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSfAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSfAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSqliAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSqliAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsXssAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsXssAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851IpAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851IpAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851LogHeaders)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851LogHeaders?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesAiBotsAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesAiBotsAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesBotProtectionAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesBotProtectionAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesOwaspAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesOwaspAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesTrafficSourcesAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesTrafficSourcesAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesVercelRulesetAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesVercelRulesetAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticReason)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticReason?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticTransitionDirection)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticTransitionDirection?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineSelection)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineSelection?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildQueueConfiguration)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildQueueConfiguration?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724FunctionDefaultMemoryType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724FunctionDefaultMemoryType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant1Label)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant1Label?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant2Label)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant2Label?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant3Label)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant3Label?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant4Label)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant4Label?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3ObjectAcl?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedbca3e7a986162538BranchMatcherType)
 
@@ -2999,177 +3128,153 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedc12640b06f1c9105CreateDeployments?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9Framework)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant1OwnerType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9Framework?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant1OwnerType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1Key)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant1Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1Key?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant1Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant2OwnerType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant2OwnerType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant2Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant2Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant2Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant2Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2MitigateAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant3OwnerType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2MitigateAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant3OwnerType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9NodeVersion)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant3Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9NodeVersion?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant3Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9OidcTokenConfigIssuerMode)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant4OwnerType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9OidcTokenConfigIssuerMode?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant4OwnerType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9PassportDeploymentType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant4Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9PassportDeploymentType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant4Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionApril2026SecurityIncidentMigrationAppliedFrom)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant5OwnerType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant5OwnerType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionCve55182MigrationAppliedFrom)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant5Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionCve55182MigrationAppliedFrom?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant5Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionDeploymentType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant6OwnerType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionDeploymentType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant6OwnerType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9Tier)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant6Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9Tier?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant6Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aConnectConfigurationEnvId)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1LogHeaders)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aConnectConfigurationEnvId?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1LogHeaders?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aCronsDefinitionSource)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesAiBotsAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aCronsDefinitionSource?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesAiBotsAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aDismissedToastAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesBotFilterAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aDismissedToastAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesBotFilterAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aFramework)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesOwaspAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aFramework?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesOwaspAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1Key)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesTrafficSourcesAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1Key?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesTrafficSourcesAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesVercelRulesetAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesVercelRulesetAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant2Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant2Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2MitigateAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsLogHeaders)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2MitigateAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsLogHeaders?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aLastAliasRequestJobStatus)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aLastAliasRequestJobStatus?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aLastAliasRequestType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAlgo)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aLastAliasRequestType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAlgo?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aNodeVersion)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670EnvType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aNodeVersion?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670EnvType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aOidcTokenConfigIssuerMode)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670RoutePrefixSource)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aOidcTokenConfigIssuerMode?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670RoutePrefixSource?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aPassportDeploymentType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Schema)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aPassportDeploymentType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Schema?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aPasswordProtectionDeploymentType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Trigger)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aPasswordProtectionDeploymentType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Trigger?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant1Scope)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant1Scope?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant2Scope)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionCmp)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant2Scope?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionCmp?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSandboxFailoverRegion)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant1Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSandboxFailoverRegion?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant1Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSandboxRegion)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant2Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSandboxRegion?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant2Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aServiceFramework)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aServiceFramework?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aServiceServiceType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant4Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aServiceServiceType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant4Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant1Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant1Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionCve55182MigrationAppliedFrom)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2BaseType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionCve55182MigrationAppliedFrom?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2BaseType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionDeploymentType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionDeploymentType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTier)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3BaseType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTier?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3BaseType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleDestination)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleDestination?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleEnv)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleEnv?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1DeploymentType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1DeploymentType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1ProtectionMode)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1ProtectionMode?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant2DeploymentType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant2DeploymentType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aUsageStatusKind)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aUsageStatusKind?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcdaac4bd3d3c6643MiddlewareRuntime)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcdaac4bd3d3c6643MiddlewareRuntime?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3Type?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedceccd47983fcf9deVariant1Type)
 
@@ -3355,9 +3460,257 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedceccd47983fcf9deVariant12UiReadOnlyEnum2?)
 
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1PayloadProxyVercelCache)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1PayloadProxyVercelCache?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1PayloadProxyWafAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1PayloadProxyWafAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant2Level)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant2Level?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant2Type?)
+
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedd2d51fdc45c5e627TypeName)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedd2d51fdc45c5e627TypeName?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adJoinedFromOrigin)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adJoinedFromOrigin?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adRole)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adRole?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adTeamPermission)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adTeamPermission?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adTeamRole)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adTeamRole?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dBotIdRouteMethod)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dBotIdRouteMethod?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dChangeCreatorType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dChangeCreatorType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionOp)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionOp?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsGenAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsGenAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsJavaAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsJavaAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsLfiAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsLfiAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsMaAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsMaAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsPhpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsPhpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsRceAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsRceAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsRfiAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsRfiAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSdAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSdAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSfAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSfAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSqliAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSqliAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsXssAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsXssAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dIpAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dIpAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dLogHeaders)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dLogHeaders?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesAiBotsAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesAiBotsAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesBotProtectionAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesBotProtectionAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesOwaspAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesOwaspAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesTrafficSourcesAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesTrafficSourcesAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesVercelRulesetAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesVercelRulesetAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaConnectConfigurationEnvId)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaConnectConfigurationEnvId?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaCronsDefinitionSource)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaCronsDefinitionSource?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaDismissedToastAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaDismissedToastAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaFramework)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaFramework?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1Key)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1Key?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2MitigateAction)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2MitigateAction?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaLastAliasRequestJobStatus)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaLastAliasRequestJobStatus?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaLastAliasRequestType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaLastAliasRequestType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaNodeVersion)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaNodeVersion?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaOidcTokenConfigIssuerMode)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaOidcTokenConfigIssuerMode?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaPassportDeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaPassportDeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaPasswordProtectionDeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaPasswordProtectionDeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant1Scope)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant1Scope?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant2Scope)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant2Scope?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant3Scope)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant3Scope?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSandboxFailoverRegion)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSandboxFailoverRegion?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSandboxRegion)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSandboxRegion?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaServiceFramework)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaServiceFramework?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaServiceServiceType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaServiceServiceType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionCve55182MigrationAppliedFrom)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionCve55182MigrationAppliedFrom?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionDeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionDeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTier)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTier?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleDestination)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleDestination?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleEnv)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleEnv?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1DeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1DeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1ProtectionMode)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1ProtectionMode?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant2DeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant2DeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaUsageStatusKind)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaUsageStatusKind?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKShareddb8a6ccf5b64d660Blocks)
 
@@ -3398,38 +3751,6 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede064e44b973b9ad0Type)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede064e44b973b9ad0Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant3Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant3Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant5Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant5Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant6Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant6Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant7Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant7Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant8Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant8Type?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItemConditionOp)
 
@@ -3519,6 +3840,18 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede3c00aaf9d3a15beSourceVariant5SubKind?)
 
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fBindingFormat)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fBindingFormat?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fBindingType)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fBindingType?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fSchema)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fSchema?)
+
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede7fa7575dde4720dConditionCmp)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede7fa7575dde4720dConditionCmp?)
@@ -3526,42 +3859,6 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede7fa7575dde4720dConditionRhsVariant1Type)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharede7fa7575dde4720dConditionRhsVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cIpAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cIpAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cLogHeaders)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cLogHeaders?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesAiBotsAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesAiBotsAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesBotProtectionAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesBotProtectionAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesOwaspAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesOwaspAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesTrafficSourcesAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesTrafficSourcesAction?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesVercelRulesetAction)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesVercelRulesetAction?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedec1121c0746f62d9HaVariant1Type)
 
@@ -3578,10 +3875,6 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedec1121c0746f62d9MissingItemVariant2Type)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedec1121c0746f62d9MissingItemVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf010caf53b41f392)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf010caf53b41f392?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedf05f436e77310b1fGenAction)
 
@@ -3627,125 +3920,93 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedf05f436e77310b1fXssAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf29c7949a8a48e4aAction)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant1Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf29c7949a8a48e4aAction?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant1Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf29c7949a8a48e4aCheckType)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant2Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf29c7949a8a48e4aCheckType?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant3Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant3Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant4Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant4Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant5Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant5Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant6Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant6Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant7Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant7Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant8Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant8Type?)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant9Type)
+
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant9Type?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b373cd1ded5c73Type)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b373cd1ded5c73Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa14d5567a1f8352ReadyState)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1Framework)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa14d5567a1f8352ReadyState?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1Framework?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa14d5567a1f8352Target)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1Key)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa14d5567a1f8352Target?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1Key?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Compression)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Compression?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Encoding)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant2Type)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Encoding?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant2Type?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1SecretKind)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2MitigateAction)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1SecretKind?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2MitigateAction?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1NodeVersion)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1NodeVersion?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Encoding)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1OidcTokenConfigIssuerMode)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Encoding?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1OidcTokenConfigIssuerMode?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2SecretKind)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1PassportDeploymentType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2SecretKind?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1PassportDeploymentType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionApril2026SecurityIncidentMigrationAppliedFrom)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant3Type)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionCve55182MigrationAppliedFrom)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant3Type?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionCve55182MigrationAppliedFrom?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Compression)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionDeploymentType)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Compression?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionDeploymentType?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Encoding)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1Tier)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4FileStructure)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4FileStructure?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4ObjectAcl)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4ObjectAcl?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4ServerSideEncryption)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4ServerSideEncryption?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant5Target)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant5Target?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant5Type)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant5Type?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aAdvancementType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aAdvancementType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentReadyState)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentReadyState?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentSource)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentSource?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentTarget)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentTarget?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentReadyState)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentReadyState?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentSource)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentSource?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentTarget)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentTarget?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aState)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aState?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aSubstate)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aSubstate?)
+                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1Tier?)
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedfaf92fa84e99abddVariant2Handle)
 
@@ -3831,18 +4092,6 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiReadOnlyEnum2?)
 
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77BindingFormat)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77BindingFormat?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77BindingType)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77BindingType?)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77Schema)
-
-                    || typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77Schema?)
-
                     || typeToConvert == typeof(global::Vercel.UpdateAccessGroupRequestProjectRole)
 
                     || typeToConvert == typeof(global::Vercel.UpdateAccessGroupRequestProjectRole?)
@@ -3859,6 +4108,106 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.UpdateAccessGroupProjectRequestRole?)
 
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestInferenceRegionScope)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestInferenceRegionScope?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScope)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScope?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestSort)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestSort?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestHa)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestHa?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestCaching)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestCaching?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestServiceTier)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestServiceTier?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestSpeed)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestSpeed?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionScope)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionScope?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScope)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScope?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestSort)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestSort?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestHa)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestHa?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestCaching)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestCaching?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestServiceTier)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestServiceTier?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestSpeed)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestSpeed?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionScope)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionScope?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionProvidersScope)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionProvidersScope?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestSort)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestSort?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestHa)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestHa?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestCaching)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestCaching?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestServiceTier)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestServiceTier?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestProviderTimeoutsEnum)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestProviderTimeoutsEnum?)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestSpeed)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestSpeed?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayRuleRequestType)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayRuleRequestType?)
+
                     || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetRequestScopeType)
 
                     || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetRequestScopeType?)
@@ -3874,6 +4223,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestRefreshPeriod)
 
                     || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestRefreshPeriod?)
+
+                    || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem)
+
+                    || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem?)
 
                     || typeToConvert == typeof(global::Vercel.RecordEventsRequestItemSource)
 
@@ -4031,6 +4384,10 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.CreateDeploymentRequestGitSourceVariant9Type?)
 
+                    || typeToConvert == typeof(global::Vercel.CreateDeploymentRequestGitSourceVariant10Type)
+
+                    || typeToConvert == typeof(global::Vercel.CreateDeploymentRequestGitSourceVariant10Type?)
+
                     || typeToConvert == typeof(global::Vercel.CreateDeploymentRequestProjectSettingsFramework)
 
                     || typeToConvert == typeof(global::Vercel.CreateDeploymentRequestProjectSettingsFramework?)
@@ -4115,38 +4472,6 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.CreateDrainRequestFilterFilterVariant1DeploymentEnvironment?)
 
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant1Compression)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant1Compression?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant1Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant1Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant2Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant2Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3Compression)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3Compression?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3FileStructure)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3FileStructure?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3ServerSideEncryption)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3ServerSideEncryption?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3ObjectAcl)
-
-                    || typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3ObjectAcl?)
-
                     || typeToConvert == typeof(global::Vercel.CreateDrainRequestSamplingItemEnv)
 
                     || typeToConvert == typeof(global::Vercel.CreateDrainRequestSamplingItemEnv?)
@@ -4163,38 +4488,6 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.UpdateDrainRequestFilterFilterVariant1DeploymentEnvironment?)
 
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant1Compression)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant1Compression?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant1Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant1Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant2Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant2Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3Compression)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3Compression?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3FileStructure)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3FileStructure?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3ServerSideEncryption)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3ServerSideEncryption?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3ObjectAcl)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3ObjectAcl?)
-
                     || typeToConvert == typeof(global::Vercel.UpdateDrainRequestSamplingItemEnv)
 
                     || typeToConvert == typeof(global::Vercel.UpdateDrainRequestSamplingItemEnv?)
@@ -4202,38 +4495,6 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.UpdateDrainRequestStatus)
 
                     || typeToConvert == typeof(global::Vercel.UpdateDrainRequestStatus?)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant1Compression)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant1Compression?)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant1Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant1Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant2Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant2Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3Encoding)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3Encoding?)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3Compression)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3Compression?)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3FileStructure)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3FileStructure?)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3ServerSideEncryption)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3ServerSideEncryption?)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3ObjectAcl)
-
-                    || typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3ObjectAcl?)
 
                     || typeToConvert == typeof(global::Vercel.GetOrCreateDriveV1RequestRegion)
 
@@ -4462,6 +4723,22 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AddOrganizationTeamRequestVariant3Mode)
 
                     || typeToConvert == typeof(global::Vercel.AddOrganizationTeamRequestVariant3Mode?)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode?)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsOrganizationPermission)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsOrganizationPermission?)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsTeamRole)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsTeamRole?)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsTeamsTeamRole)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsTeamsTeamRole?)
 
                     || typeToConvert == typeof(global::Vercel.AddProjectMemberRequestRole)
 
@@ -5055,77 +5332,13 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant21ValueAction?)
 
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type)
+                    || typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant23ValueMethod)
 
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type?)
+                    || typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant23ValueMethod?)
 
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op)
+                    || typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant24ValueMethod)
 
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op?)
+                    || typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant24ValueMethod?)
 
                     || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobRequestRegion)
 
@@ -5311,6 +5524,14 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.ListDrivesV1SortOrder?)
 
+                    || typeToConvert == typeof(global::Vercel.ListDriveSnapshotsSortBy)
+
+                    || typeToConvert == typeof(global::Vercel.ListDriveSnapshotsSortBy?)
+
+                    || typeToConvert == typeof(global::Vercel.ListDriveSnapshotsSortOrder)
+
+                    || typeToConvert == typeof(global::Vercel.ListDriveSnapshotsSortOrder?)
+
                     || typeToConvert == typeof(global::Vercel.ListFlagsV2State)
 
                     || typeToConvert == typeof(global::Vercel.ListFlagsV2State?)
@@ -5366,6 +5587,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.DeleteKmsIssuerPolicyKind)
 
                     || typeToConvert == typeof(global::Vercel.DeleteKmsIssuerPolicyKind?)
+
+                    || typeToConvert == typeof(global::Vercel.ListOrganizationTeamsBillingPlan)
+
+                    || typeToConvert == typeof(global::Vercel.ListOrganizationTeamsBillingPlan?)
 
                     || typeToConvert == typeof(global::Vercel.GetRoutesFilter)
 
@@ -5482,6 +5707,14 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.GetTeamMembersRole)
 
                     || typeToConvert == typeof(global::Vercel.GetTeamMembersRole?)
+
+                    || typeToConvert == typeof(global::Vercel.ListAuthTokensKind)
+
+                    || typeToConvert == typeof(global::Vercel.ListAuthTokensKind?)
+
+                    || typeToConvert == typeof(global::Vercel.ListAuthTokensStatus)
+
+                    || typeToConvert == typeof(global::Vercel.ListAuthTokensStatus?)
 
                     || typeToConvert == typeof(global::Vercel.DeleteAuthTokenReason)
 
@@ -5607,6 +5840,18 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseChargeCategory?)
 
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseChargeClass)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseChargeClass?)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseHostProviderName)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseHostProviderName?)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseInvoiceIssuerName)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseInvoiceIssuerName?)
+
                     || typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePricingCategory)
 
                     || typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePricingCategory?)
@@ -5614,6 +5859,14 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePricingCurrency)
 
                     || typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePricingCurrency?)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseProviderName)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseProviderName?)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePublisherName)
+
+                    || typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePublisherName?)
 
                     || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseServiceCategory)
 
@@ -5626,10 +5879,6 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseXCostAttribution)
 
                     || typeToConvert == typeof(global::Vercel.ListBillingChargesResponseXCostAttribution?)
-
-                    || typeToConvert == typeof(global::Vercel.ListContractCommitmentsResponseContractCommitmentCategory)
-
-                    || typeToConvert == typeof(global::Vercel.ListContractCommitmentsResponseContractCommitmentCategory?)
 
                     || typeToConvert == typeof(global::Vercel.BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant1OptionsCurrency)
 
@@ -5990,46 +6239,6 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.GetProjectBoxesResponseDaemonStatus)
 
                     || typeToConvert == typeof(global::Vercel.GetProjectBoxesResponseDaemonStatus?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1PayloadProxyVercelCache)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1PayloadProxyVercelCache?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1PayloadProxyWafAction)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1PayloadProxyWafAction?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant2Level)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant2Level?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant2Type?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1PayloadProxyVercelCache)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1PayloadProxyVercelCache?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1PayloadProxyWafAction)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1PayloadProxyWafAction?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1Type)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1Type?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant2Level)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant2Level?)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant2Type)
-
-                    || typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant2Type?)
 
                     || typeToConvert == typeof(global::Vercel.GetDeploymentResponseVariant2AtprotoVariant2SubscriptionKind)
 
@@ -6639,17 +6848,33 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant3RepoProvider?)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider?)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode?)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType?)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider?)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider?)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType?)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider?)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider?)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType?)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider?)
 
                     || typeToConvert == typeof(global::Vercel.GetBillingPlansResponsePlanScope)
 
@@ -6678,6 +6903,14 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.GetIntegrationResourcesResponseResourceStatus)
 
                     || typeToConvert == typeof(global::Vercel.GetIntegrationResourcesResponseResourceStatus?)
+
+                    || typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseCredentialType)
+
+                    || typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseCredentialType?)
+
+                    || typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseCredentialTypesSource)
+
+                    || typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseCredentialTypesSource?)
 
                     || typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseNotificationLevel)
 
@@ -6891,6 +7124,134 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?)
 
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvId)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvId?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectCronsDefinitionSource)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectCronsDefinitionSource?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectDismissedToastAction)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectDismissedToastAction?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectFramework)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectFramework?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1Key)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1Key?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2MitigateAction)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2MitigateAction?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectLastAliasRequestJobStatus)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectLastAliasRequestJobStatus?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectLastAliasRequestType)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectLastAliasRequestType?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectNodeVersion)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectNodeVersion?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectOidcTokenConfigIssuerMode)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectOidcTokenConfigIssuerMode?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectPassportDeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectPassportDeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectPasswordProtectionDeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectPasswordProtectionDeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant1Scope)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant1Scope?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant2Scope)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant2Scope?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant3Scope)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant3Scope?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSandboxFailoverRegion)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSandboxFailoverRegion?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSandboxRegion)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSandboxRegion?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectServiceFramework)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectServiceFramework?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectServiceServiceType)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectServiceServiceType?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionCve55182MigrationAppliedFrom)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionCve55182MigrationAppliedFrom?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionDeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionDeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTier)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTier?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleDestination)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleDestination?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleEnv)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleEnv?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1DeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1DeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1ProtectionMode)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1ProtectionMode?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant2DeploymentType)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant2DeploymentType?)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectUsageStatusKind)
+
+                    || typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectUsageStatusKind?)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode?)
+
                     || typeToConvert == typeof(global::Vercel.GetProjectMembersResponseVariant2MemberComputedProjectRole)
 
                     || typeToConvert == typeof(global::Vercel.GetProjectMembersResponseVariant2MemberComputedProjectRole?)
@@ -7010,6 +7371,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.GetProjectResponseProtectionBypassVariant2Scope)
 
                     || typeToConvert == typeof(global::Vercel.GetProjectResponseProtectionBypassVariant2Scope?)
+
+                    || typeToConvert == typeof(global::Vercel.GetProjectResponseProtectionBypassVariant3Scope)
+
+                    || typeToConvert == typeof(global::Vercel.GetProjectResponseProtectionBypassVariant3Scope?)
 
                     || typeToConvert == typeof(global::Vercel.GetProjectResponseSandboxFailoverRegion)
 
@@ -7147,6 +7512,10 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.UpdateProjectResponseProtectionBypassVariant2Scope?)
 
+                    || typeToConvert == typeof(global::Vercel.UpdateProjectResponseProtectionBypassVariant3Scope)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateProjectResponseProtectionBypassVariant3Scope?)
+
                     || typeToConvert == typeof(global::Vercel.UpdateProjectResponseSandboxFailoverRegion)
 
                     || typeToConvert == typeof(global::Vercel.UpdateProjectResponseSandboxFailoverRegion?)
@@ -7215,25 +7584,25 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.GetProjectsByIdOrNameCustomEnvironmentsResponseEnvironmentType?)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1SecurityIssue)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemSecurityIssue)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1SecurityIssue?)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemSecurityIssue?)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1TargetItem)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemTargetItem)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1TargetItem?)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemTargetItem?)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Target)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemTarget)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Target?)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemTarget?)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Type)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemType)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Type?)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemType?)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Visibility)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemVisibility)
 
-                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Visibility?)
+                    || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemVisibility?)
 
                     || typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant2EnvSecurityIssue)
 
@@ -7483,25 +7852,29 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant2Scope?)
 
+                    || typeToConvert == typeof(global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant3Scope)
+
+                    || typeToConvert == typeof(global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant3Scope?)
+
                     || typeToConvert == typeof(global::Vercel.ListPromoteAliasesResponseVariant2AliaseStatus)
 
                     || typeToConvert == typeof(global::Vercel.ListPromoteAliasesResponseVariant2AliaseStatus?)
 
-                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode)
+                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode)
 
-                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode?)
+                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode?)
 
-                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage)
+                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage)
 
-                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage?)
+                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage?)
 
-                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode)
+                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode)
 
-                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode?)
+                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode?)
 
-                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage)
+                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage)
 
-                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage?)
+                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage?)
 
                     || typeToConvert == typeof(global::Vercel.DeleteSecurityFirewallConfigByConfigVersionResponse)
 
@@ -7514,42 +7887,6 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction)
 
                     || typeToConvert == typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction?)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp?)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType)
-
-                    || typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType?)
-
-                    || typeToConvert == typeof(global::Vercel.DeleteConditionalBypassResponse)
-
-                    || typeToConvert == typeof(global::Vercel.DeleteConditionalBypassResponse?)
 
                     || typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreProjectFilterGitProvider)
 
@@ -7619,6 +7956,10 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreBillingPlanType?)
 
+                    || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesAvailableCredentialType)
+
+                    || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesAvailableCredentialType?)
+
                     || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesCredentialTypesTransitionItem)
 
                     || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesCredentialTypesTransitionItem?)
@@ -7650,6 +7991,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductTag)
 
                     || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductTag?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductGuideCredentialTypeItem)
+
+                    || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductGuideCredentialTypeItem?)
 
                     || typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductGuideStepActionType)
 
@@ -7819,6 +8164,90 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentCreatorType?)
 
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant1Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant1Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant2Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant2Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant3Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant3Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant4Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant4Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant5Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant5Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant6Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant6Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant7Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant7Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant8Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant8Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant9Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant9Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant10Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant10Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant11Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant11Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant12Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant12Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant13Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant13Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant14Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant14Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant15Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant15Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant16Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant16Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant17Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant17Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant18Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant18Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant19Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant19Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant20Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant20Type?)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant21Type)
+
+                    || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant21Type?)
+
                     || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentManualProvisioningState)
 
                     || typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentManualProvisioningState?)
@@ -7880,6 +8309,26 @@ namespace Vercel
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::Vercel.PerimeterAuthorizedWorkloadWorkloadType))
+                {
+                    return new global::Vercel.JsonConverters.PerimeterAuthorizedWorkloadWorkloadTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PerimeterAuthorizedWorkloadWorkloadType?))
+                {
+                    return new global::Vercel.JsonConverters.PerimeterAuthorizedWorkloadWorkloadTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PerimeterVersionOperation))
+                {
+                    return new global::Vercel.JsonConverters.PerimeterVersionOperationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PerimeterVersionOperation?))
+                {
+                    return new global::Vercel.JsonConverters.PerimeterVersionOperationNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigCaching))
                 {
                     return new global::Vercel.JsonConverters.AiGatewayVirtualModelConfigCachingJsonConverter();
@@ -7918,6 +8367,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigInferenceRegionScope?))
                 {
                     return new global::Vercel.JsonConverters.AiGatewayVirtualModelConfigInferenceRegionScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigModelVariant2Effort))
+                {
+                    return new global::Vercel.JsonConverters.AiGatewayVirtualModelConfigModelVariant2EffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigModelVariant2Effort?))
+                {
+                    return new global::Vercel.JsonConverters.AiGatewayVirtualModelConfigModelVariant2EffortNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AiGatewayVirtualModelConfigSelector))
@@ -8008,6 +8467,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AiGatewayBudgetSource?))
                 {
                     return new global::Vercel.JsonConverters.AiGatewayBudgetSourceNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem))
+                {
+                    return new global::Vercel.JsonConverters.AiGatewayBudgetDefaultAppliesToItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem?))
+                {
+                    return new global::Vercel.JsonConverters.AiGatewayBudgetDefaultAppliesToItemNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultRefreshPeriod))
@@ -9020,6 +9489,16 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.OrganizationTeamListItemDsyncModeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationTeamListItemSamlDirectorySyncStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState?))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationTeamListItemSamlDirectorySyncStateNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSsoMode))
                 {
                     return new global::Vercel.JsonConverters.OrganizationTeamListItemSsoModeJsonConverter();
@@ -9058,6 +9537,36 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.OrganizationTeamSsoMode?))
                 {
                     return new global::Vercel.JsonConverters.OrganizationTeamSsoModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsOrganizationPermission))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationDirectorySyncGroupAssignmentsOrganizationPermissionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsOrganizationPermission?))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationDirectorySyncGroupAssignmentsOrganizationPermissionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsTeamRole))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationDirectorySyncGroupAssignmentsTeamRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsTeamRole?))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationDirectorySyncGroupAssignmentsTeamRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsTeamsTeamRole))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationDirectorySyncGroupAssignmentsTeamsTeamRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationDirectorySyncGroupAssignmentsTeamsTeamRole?))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationDirectorySyncGroupAssignmentsTeamsTeamRoleNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.NamedSandboxArchitecture))
@@ -9148,6 +9657,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.SessionStatus?))
                 {
                     return new global::Vercel.JsonConverters.SessionStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SessionStopReason))
+                {
+                    return new global::Vercel.JsonConverters.SessionStopReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SessionStopReason?))
+                {
+                    return new global::Vercel.JsonConverters.SessionStopReasonNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.SessionWorkloadType))
@@ -9570,6 +10089,16 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.TeamLimitedSamlDirectorySyncStateNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.AuthTokenKind))
+                {
+                    return new global::Vercel.JsonConverters.AuthTokenKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AuthTokenKind?))
+                {
+                    return new global::Vercel.JsonConverters.AuthTokenKindNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant1Origin))
                 {
                     return new global::Vercel.JsonConverters.AuthTokenScopeVariant1OriginJsonConverter();
@@ -9850,184 +10379,114 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.FileTreeTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDisabledReason))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdLogHeaders))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eDisabledReasonJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdLogHeadersJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDisabledReason?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdLogHeaders?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eDisabledReasonNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdLogHeadersNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSamplingItemEnv))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesAiBotsAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSamplingItemEnvJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesAiBotsActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSamplingItemEnv?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesAiBotsAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSamplingItemEnvNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesAiBotsActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSamplingItemType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesBotFilterAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSamplingItemTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesBotFilterActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSamplingItemType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesBotFilterAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSamplingItemTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesBotFilterActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1DefaultFor))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesOwaspAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSourceVariant1DefaultForJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesOwaspActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1DefaultFor?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesOwaspAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSourceVariant1DefaultForNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesOwaspActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1Kind))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesTrafficSourcesAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSourceVariant1KindJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesTrafficSourcesActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant1Kind?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesTrafficSourcesAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSourceVariant1KindNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesTrafficSourcesActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant2Kind))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesVercelRulesetAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSourceVariant2KindJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesVercelRulesetActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eSourceVariant2Kind?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdManagedRulesVercelRulesetAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eSourceVariant2KindNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdManagedRulesVercelRulesetActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eStatus))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eStatusJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdRulesetsActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eStatus?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eStatusNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdRulesetsActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDeliveryStatsState))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsLogHeaders))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eDeliveryStatsStateJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdRulesetsLogHeadersJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDeliveryStatsState?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsLogHeaders?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eDeliveryStatsStateNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdRulesetsLogHeadersNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDeliveryStatsWindow))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eDeliveryStatsWindowJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdRulesetsRateLimitActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eDeliveryStatsWindow?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eDeliveryStatsWindowNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdRulesetsRateLimitActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1DeploymentEnvironment))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAlgo))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1DeploymentEnvironmentJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAlgoJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1DeploymentEnvironment?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAlgo?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1DeploymentEnvironmentNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared03d33be0e43013fdRulesetsRateLimitAlgoNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1LogSource))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0565d0da91a72d29))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1LogSourceJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0565d0da91a72d29JsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1LogSource?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0565d0da91a72d29?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1LogSourceNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2FilterVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2Version))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2VersionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eFilterV2Version?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eFilterV2VersionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1Access))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eProjectAccessVariant1AccessJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1Access?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eProjectAccessVariant1AccessNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1ManagedBy))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eProjectAccessVariant1ManagedByJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant1ManagedBy?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eProjectAccessVariant1ManagedByNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2Access))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eProjectAccessVariant2AccessJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2Access?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eProjectAccessVariant2AccessNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2ManagedBy))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eProjectAccessVariant2ManagedByJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0001bb8e789a120eProjectAccessVariant2ManagedBy?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0001bb8e789a120eProjectAccessVariant2ManagedByNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0565d0da91a72d29NullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared0603220ab3785539Type))
@@ -10140,114 +10599,144 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKShared08ccbffba83732e3NodeVersionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionCmp))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90ReadyState))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionCmpJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0b8c91e844246e90ReadyStateJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionCmp?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90ReadyState?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionCmpNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0b8c91e844246e90ReadyStateNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant1Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90Source))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionLhsVariant1TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0b8c91e844246e90SourceJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant1Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90Source?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionLhsVariant1TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0b8c91e844246e90SourceNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant2Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90Target))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionLhsVariant2TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0b8c91e844246e90TargetJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionLhsVariant2Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0b8c91e844246e90Target?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionLhsVariant2TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0b8c91e844246e90TargetNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant3Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00AffinityMode))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionRhsVariant3TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00AffinityModeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant3Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00AffinityMode?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionRhsVariant3TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00AffinityModeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant4Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00Architecture))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionRhsVariant4TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ArchitectureJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14ConditionRhsVariant4Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00Architecture?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14ConditionRhsVariant4TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ArchitectureNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant1Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00MaxDuration))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant1TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00MaxDurationJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant1Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00MaxDuration?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant1TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00MaxDurationNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2BaseType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant1Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant2BaseTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant1TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2BaseType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant1Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant2BaseTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant1TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant2Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant2TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant2TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant2Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant2Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant2TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant2TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3BaseType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant3Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant3BaseTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant3TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3BaseType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant3Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant3BaseTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant3TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant4Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant3TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant4TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant3Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant4Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant3TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00ExperimentalTriggerVariant4TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant4Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant1Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant4TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00TriggerVariant1TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f45691814810f14OutcomeVariant4Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant1Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared0f45691814810f14OutcomeVariant4TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00TriggerVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00TriggerVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00TriggerVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant3Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00TriggerVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant3Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00TriggerVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant4Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00TriggerVariant4TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared0c7df64a7057fe00TriggerVariant4Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared0c7df64a7057fe00TriggerVariant4TypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleConditionCmp))
@@ -10328,6 +10817,596 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared0f637bb8b5caf2d6RuleOutcomeVariant2Type?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShared0f637bb8b5caf2d6RuleOutcomeVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bAffinityMode))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1259979f4c2f3d9bAffinityModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bAffinityMode?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1259979f4c2f3d9bAffinityModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bArchitecture))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1259979f4c2f3d9bArchitectureJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bArchitecture?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1259979f4c2f3d9bArchitectureNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bMaxDuration))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1259979f4c2f3d9bMaxDurationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1259979f4c2f3d9bMaxDuration?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1259979f4c2f3d9bMaxDurationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9ReadyState))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a1b16a44c4066c9ReadyStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9ReadyState?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a1b16a44c4066c9ReadyStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9Source))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a1b16a44c4066c9SourceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9Source?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a1b16a44c4066c9SourceNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9Target))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a1b16a44c4066c9TargetJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a1b16a44c4066c9Target?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a1b16a44c4066c9TargetNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1Mode))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1ModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1Mode?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1ModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2Mode))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2ModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2Mode?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2ModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1AuthVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Compression))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1CompressionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Compression?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1CompressionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Encoding))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1EncodingJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Encoding?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1EncodingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1SecretKind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1SecretKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1SecretKind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1SecretKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1Mode))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1ModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1Mode?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1ModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2Mode))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2ModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2Mode?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2ModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2AuthVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Encoding))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2EncodingJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Encoding?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2EncodingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2SecretKind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2SecretKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2SecretKind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2SecretKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant3Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant3Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Compression))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4CompressionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Compression?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4CompressionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Encoding))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4EncodingJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Encoding?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4EncodingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4FileStructure))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4FileStructureJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4FileStructure?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4FileStructureNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4ObjectAcl))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4ObjectAclJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4ObjectAcl?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4ObjectAclNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4ServerSideEncryption))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4ServerSideEncryptionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4ServerSideEncryption?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4ServerSideEncryptionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant4Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant4TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant5Target))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant5TargetJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant5Target?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant5TargetNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant5Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant5TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1a7462ddf91cc5e8Variant5Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1a7462ddf91cc5e8Variant5TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DisabledReason))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42DisabledReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DisabledReason?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42DisabledReasonNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SamplingItemEnv))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SamplingItemEnvJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SamplingItemEnv?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SamplingItemEnvNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SamplingItemType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SamplingItemTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SamplingItemType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SamplingItemTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1DefaultFor))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SourceVariant1DefaultForJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1DefaultFor?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SourceVariant1DefaultForNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1Kind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SourceVariant1KindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant1Kind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SourceVariant1KindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant2Kind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SourceVariant2KindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42SourceVariant2Kind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42SourceVariant2KindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42Status))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42StatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42Status?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42StatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DeliveryStatsState))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42DeliveryStatsStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DeliveryStatsState?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42DeliveryStatsStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DeliveryStatsWindow))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42DeliveryStatsWindowJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42DeliveryStatsWindow?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42DeliveryStatsWindowNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1DeploymentEnvironment))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1DeploymentEnvironmentJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1DeploymentEnvironment?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1DeploymentEnvironmentNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1LogSource))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1LogSourceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1LogSource?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1LogSourceNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant3Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant3Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2FilterVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2Version))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2VersionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42FilterV2Version?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42FilterV2VersionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1Access))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1AccessJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1Access?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1AccessNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1ManagedBy))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1ManagedByJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1ManagedBy?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant1ManagedByNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2Access))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2AccessJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2Access?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2AccessNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2ManagedBy))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2ManagedByJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2ManagedBy?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1be57e82fc20ba42ProjectAccessVariant2ManagedByNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2BaseType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2BaseTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2BaseType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2BaseTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3BaseType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3BaseTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3BaseType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3BaseTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aFallthroughVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aPausedOutcomeType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aPausedOutcomeTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared1e1af2b60dfcf13aPausedOutcomeType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared1e1af2b60dfcf13aPausedOutcomeTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fBindingFormat))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared20e1917afdeedd3fBindingFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fBindingFormat?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared20e1917afdeedd3fBindingFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fBindingType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared20e1917afdeedd3fBindingTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fBindingType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared20e1917afdeedd3fBindingTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fLivenessProbeHttpGetScheme))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared20e1917afdeedd3fLivenessProbeHttpGetSchemeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fLivenessProbeHttpGetScheme?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared20e1917afdeedd3fLivenessProbeHttpGetSchemeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fResourcesRequestsMemory))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared20e1917afdeedd3fResourcesRequestsMemoryJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared20e1917afdeedd3fResourcesRequestsMemory?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared20e1917afdeedd3fResourcesRequestsMemoryNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared2208dea57c17c8daCreatedFrom))
@@ -10500,104 +11579,114 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKShared248d74bb1449b75fDeploymentSourcesVariant1ItemSourceNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30LogHeaders))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706BotIdRouteMethod))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30LogHeadersJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706BotIdRouteMethodJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30LogHeaders?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706BotIdRouteMethod?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30LogHeadersNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706BotIdRouteMethodNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesAiBotsAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ChangeCreatorType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesAiBotsActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ChangeCreatorTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesAiBotsAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ChangeCreatorType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesAiBotsActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ChangeCreatorTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesBotFilterAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionOp))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesBotFilterActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionOpJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesBotFilterAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionOp?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesBotFilterActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionOpNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesOwaspAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesOwaspActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesOwaspAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesOwaspActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ConditionConditionGroupItemConditionTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesTrafficSourcesAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706IpAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesTrafficSourcesActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706IpActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesTrafficSourcesAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706IpAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesTrafficSourcesActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706IpActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesVercelRulesetAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706LogHeaders))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesVercelRulesetActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706LogHeadersJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30ManagedRulesVercelRulesetAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706LogHeaders?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30ManagedRulesVercelRulesetActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706LogHeadersNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesAiBotsAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30RulesetsActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesAiBotsActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesAiBotsAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30RulesetsActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesAiBotsActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsLogHeaders))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesBotProtectionAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30RulesetsLogHeadersJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesBotProtectionActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsLogHeaders?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesBotProtectionAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30RulesetsLogHeadersNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesBotProtectionActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesOwaspAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesOwaspActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesOwaspAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesOwaspActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAlgo))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesTrafficSourcesAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAlgoJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesTrafficSourcesActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAlgo?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesTrafficSourcesAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared25e1e81cf9eecd30RulesetsRateLimitAlgoNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesTrafficSourcesActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesVercelRulesetAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesVercelRulesetActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2586402c61a23706ManagedRulesVercelRulesetAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared2586402c61a23706ManagedRulesVercelRulesetActionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared2899f8f1b76807edVariant1Type))
@@ -10840,36 +11929,6 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKShared2e531c6dd7d2b280TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24Kind))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared2f24cdccbdde3d24KindJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24Kind?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared2f24cdccbdde3d24KindNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24State))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared2f24cdccbdde3d24StateJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24State?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared2f24cdccbdde3d24StateNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24TypeName))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared2f24cdccbdde3d24TypeNameJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared2f24cdccbdde3d24TypeName?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared2f24cdccbdde3d24TypeNameNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared31ad55d5a9d0e802ItemFromVariant1Preset))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShared31ad55d5a9d0e802ItemFromVariant1PresetJsonConverter();
@@ -10910,44 +11969,104 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKShared31ad55d5a9d0e802ItemToVariant2PresetNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655BindingFormat))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineElasticReason))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared37c775f169729655BindingFormatJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildMachineElasticReasonJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655BindingFormat?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineElasticReason?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared37c775f169729655BindingFormatNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildMachineElasticReasonNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655BindingType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineElasticTransitionDirection))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared37c775f169729655BindingTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildMachineElasticTransitionDirectionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655BindingType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineElasticTransitionDirection?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared37c775f169729655BindingTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildMachineElasticTransitionDirectionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655LivenessProbeHttpGetScheme))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineSelection))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared37c775f169729655LivenessProbeHttpGetSchemeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildMachineSelectionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655LivenessProbeHttpGetScheme?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineSelection?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared37c775f169729655LivenessProbeHttpGetSchemeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildMachineSelectionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655ResourcesRequestsMemory))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildQueueConfiguration))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared37c775f169729655ResourcesRequestsMemoryJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildQueueConfigurationJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared37c775f169729655ResourcesRequestsMemory?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildQueueConfiguration?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared37c775f169729655ResourcesRequestsMemoryNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildQueueConfigurationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant1Label))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant1LabelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant1Label?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant1LabelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant2Label))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant2LabelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant2Label?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant2LabelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant3Label))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant3LabelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant3Label?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant3LabelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant4Label))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant4LabelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant4Label?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9ElasticBuildMachineVariant4LabelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9FunctionDefaultMemoryType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9FunctionDefaultMemoryTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9FunctionDefaultMemoryType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9FunctionDefaultMemoryTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildMachineTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3701cf58b57d35b9BuildMachineType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared3701cf58b57d35b9BuildMachineTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared38e9af03824d67bcStatus))
@@ -10958,76 +12077,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared38e9af03824d67bcStatus?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShared38e9af03824d67bcStatusNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66JoinedFromOriginJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66JoinedFromOrigin?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66JoinedFromOriginNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66RoleJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66Role?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66RoleNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66TeamPermissionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamPermission?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66TeamPermissionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66TeamRoleJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared39b84c098d962a66TeamRole?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared39b84c098d962a66TeamRoleNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bAffinityMode))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared3aee88dc9f99cb9bAffinityModeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bAffinityMode?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared3aee88dc9f99cb9bAffinityModeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bArchitecture))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared3aee88dc9f99cb9bArchitectureJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bArchitecture?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared3aee88dc9f99cb9bArchitectureNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bMaxDuration))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared3aee88dc9f99cb9bMaxDurationJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared3aee88dc9f99cb9bMaxDuration?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared3aee88dc9f99cb9bMaxDurationNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared3ee0b14b2005812dEchMode))
@@ -11170,294 +12219,34 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKShared470bc56668090392VisibilityNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558LogHeaders))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdKind))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558LogHeadersJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared477368a6d087a9cdKindJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558LogHeaders?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdKind?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558LogHeadersNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared477368a6d087a9cdKindNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesAiBotsAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdState))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesAiBotsActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared477368a6d087a9cdStateJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesAiBotsAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdState?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesAiBotsActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared477368a6d087a9cdStateNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesBotFilterAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdTypeName))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesBotFilterActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared477368a6d087a9cdTypeNameJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesBotFilterAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared477368a6d087a9cdTypeName?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesBotFilterActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesOwaspAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesOwaspActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesOwaspAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesOwaspActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesTrafficSourcesAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesTrafficSourcesActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesTrafficSourcesAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesTrafficSourcesActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesVercelRulesetAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesVercelRulesetActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558ManagedRulesVercelRulesetAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558ManagedRulesVercelRulesetActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558RulesetsActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558RulesetsActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsLogHeaders))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558RulesetsLogHeadersJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsLogHeaders?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558RulesetsLogHeadersNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558RulesetsRateLimitActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558RulesetsRateLimitActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAlgo))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAlgoJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAlgo?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4c958b4a81a75558RulesetsRateLimitAlgoNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant3Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant3TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant3Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant3TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant4Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant5Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant5TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant5Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant5TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant6Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant6TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant6Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant6TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant7Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant7TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant7Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant7TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant8Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant8TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant8Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant8TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant9Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant9TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant9Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant9TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant10Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant10TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant10Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant10TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant11Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant11TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant11Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant11TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant12Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant12TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant12Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant12TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant13Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant13TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant13Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant13TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant14Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant14TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant14Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant14TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant15Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant15TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant15Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant15TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant16Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant16TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant16Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant16TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant17Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant17TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant17Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant17TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant18Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant18TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant18Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant18TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant19Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant19TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared4cd5b795d6ac66fcVariant19Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcVariant19TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared477368a6d087a9cdTypeNameNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared4f336dbaf7392e8fMode))
@@ -11508,6 +12297,156 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared5461df8584cbc999Variant2RateLimitAlgo?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShared5461df8584cbc999Variant2RateLimitAlgoNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DisabledReason))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217DisabledReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DisabledReason?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217DisabledReasonNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SamplingItemEnv))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SamplingItemEnvJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SamplingItemEnv?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SamplingItemEnvNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SamplingItemType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SamplingItemTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SamplingItemType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SamplingItemTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant1DefaultFor))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SourceVariant1DefaultForJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant1DefaultFor?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SourceVariant1DefaultForNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant1Kind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SourceVariant1KindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant1Kind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SourceVariant1KindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant2Kind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SourceVariant2KindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217SourceVariant2Kind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217SourceVariant2KindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217Status))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217StatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217Status?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217StatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DeliveryStatsState))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217DeliveryStatsStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DeliveryStatsState?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217DeliveryStatsStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DeliveryStatsWindow))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217DeliveryStatsWindowJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217DeliveryStatsWindow?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217DeliveryStatsWindowNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1DeploymentEnvironment))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant1DeploymentEnvironmentJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1DeploymentEnvironment?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant1DeploymentEnvironmentNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1LogSource))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant1LogSourceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1LogSource?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant1LogSourceNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant3Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2FilterVariant3Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2FilterVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2Version))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2VersionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared57a368271f301217FilterV2Version?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared57a368271f301217FilterV2VersionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared58ffef5c4d095b17Variant1Type))
@@ -11578,6 +12517,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared58ffef5c4d095b17Variant5Type?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShared58ffef5c4d095b17Variant5TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5e2786f806cdc61bMiddlewareRuntime))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared5e2786f806cdc61bMiddlewareRuntimeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared5e2786f806cdc61bMiddlewareRuntime?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared5e2786f806cdc61bMiddlewareRuntimeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared6120795acc1bdfb3Variant1MachineSelectionType))
@@ -11660,484 +12609,84 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKShared6120795acc1bdfb3Variant2SelectionSourceNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3Algorithm))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6150004703e5eef8ReadyState))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3AlgorithmJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6150004703e5eef8ReadyStateJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3Algorithm?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6150004703e5eef8ReadyState?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3AlgorithmNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6150004703e5eef8ReadyStateNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3DiscoveryLayout))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6150004703e5eef8Target))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3DiscoveryLayoutJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6150004703e5eef8TargetJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3DiscoveryLayout?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6150004703e5eef8Target?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3DiscoveryLayoutNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6150004703e5eef8TargetNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3Origin))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant1Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3OriginJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6dbbbce20b1ee8d7Variant1TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3Origin?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant1Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3OriginNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6dbbbce20b1ee8d7Variant1TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant1Kind))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant2Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3PolicieVariant1KindJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6dbbbce20b1ee8d7Variant2TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant1Kind?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant2Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3PolicieVariant1KindNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6dbbbce20b1ee8d7Variant2TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant2Kind))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant3Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3PolicieVariant2KindJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6dbbbce20b1ee8d7Variant3TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant2Kind?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6dbbbce20b1ee8d7Variant3Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3PolicieVariant2KindNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared6dbbbce20b1ee8d7Variant3TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant3Kind))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472AdvancementType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3PolicieVariant3KindJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared75645b8f1d04c472AdvancementTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bb335e8fa392fa3PolicieVariant3Kind?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472AdvancementType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bb335e8fa392fa3PolicieVariant3KindNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared75645b8f1d04c472AdvancementTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24EnvType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472State))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24EnvTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared75645b8f1d04c472StateJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24EnvType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472State?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24EnvTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared75645b8f1d04c472StateNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24RoutePrefixSource))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472Substate))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24RoutePrefixSourceJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared75645b8f1d04c472SubstateJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24RoutePrefixSource?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared75645b8f1d04c472Substate?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24RoutePrefixSourceNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Schema))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24SchemaJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Schema?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24SchemaNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Trigger))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24TriggerJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Trigger?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24TriggerNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6bbdd9b0474e1d24Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6bbdd9b0474e1d24TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aConditionConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsGenAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsGenActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsGenAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsGenActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsJavaAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsJavaActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsJavaAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsJavaActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsLfiAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsLfiActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsLfiAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsLfiActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsMaAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsMaActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsMaAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsMaActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsPhpAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsPhpActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsPhpAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsPhpActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsRceAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsRceActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsRceAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsRceActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsRfiAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsRfiActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsRfiAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsRfiActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSdAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsSdActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSdAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsSdActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSfAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsSfActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSfAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsSfActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSqliAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsSqliActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsSqliAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsSqliActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsXssAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsXssActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aCrsXssAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aCrsXssActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aIpAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aIpActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aIpAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aIpActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aLogHeaders))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aLogHeadersJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aLogHeaders?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aLogHeadersNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesAiBotsAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesAiBotsActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesAiBotsAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesAiBotsActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesBotProtectionAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesBotProtectionActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesBotProtectionAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesBotProtectionActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesOwaspAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesOwaspActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesOwaspAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesOwaspActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesTrafficSourcesAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesTrafficSourcesActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesTrafficSourcesAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesTrafficSourcesActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesVercelRulesetAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesVercelRulesetActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed60ada20c5170aManagedRulesVercelRulesetAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed60ada20c5170aManagedRulesVercelRulesetActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant1OwnerType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant1OwnerTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant1OwnerType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant1OwnerTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant2OwnerType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant2OwnerTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant2OwnerType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant2OwnerTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant3OwnerType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant3OwnerTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant3OwnerType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant3OwnerTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant3Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant3TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant3Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant3TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant4OwnerType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant4OwnerTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant4OwnerType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant4OwnerTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant4Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant5OwnerType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant5OwnerTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant5OwnerType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant5OwnerTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant5Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant5TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared6ed7be4e006b051dVariant5Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared6ed7be4e006b051dVariant5TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2BaseType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2BaseTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2BaseType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2BaseTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3BaseType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3BaseTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3BaseType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3BaseTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant3TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant4Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47FallthroughVariant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47PausedOutcomeType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47PausedOutcomeTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKShared76d2d4f0d6cc3e47PausedOutcomeType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKShared76d2d4f0d6cc3e47PausedOutcomeTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKShared75645b8f1d04c472SubstateNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared7d4f4f5cff68219aBranchMatcherType))
@@ -12248,6 +12797,226 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared803d328dcef47295GitSourceSourceVariant2Provider?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShared803d328dcef47295GitSourceSourceVariant2ProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cBotIdRouteMethod))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cBotIdRouteMethodJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cBotIdRouteMethod?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cBotIdRouteMethodNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cChangeCreatorType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cChangeCreatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cChangeCreatorType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cChangeCreatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionOp))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionOpJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionOp?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionOpNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cConditionConditionGroupItemConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsGenAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsGenActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsGenAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsGenActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsJavaAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsJavaActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsJavaAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsJavaActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsLfiAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsLfiActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsLfiAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsLfiActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsMaAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsMaActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsMaAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsMaActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsPhpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsPhpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsPhpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsPhpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsRceAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsRceActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsRceAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsRceActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsRfiAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsRfiActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsRfiAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsRfiActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSdAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsSdActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSdAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsSdActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSfAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsSfActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSfAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsSfActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSqliAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsSqliActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsSqliAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsSqliActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsXssAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsXssActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cCrsXssAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cCrsXssActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cIpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cIpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cIpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cIpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cLogHeaders))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cLogHeadersJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cLogHeaders?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cLogHeadersNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesAiBotsAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesAiBotsActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesAiBotsAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesAiBotsActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesBotProtectionAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesBotProtectionActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesBotProtectionAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesBotProtectionActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesOwaspAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesOwaspActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesOwaspAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesOwaspActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesTrafficSourcesAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesTrafficSourcesActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesTrafficSourcesAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesTrafficSourcesActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesVercelRulesetAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesVercelRulesetActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared81b28f40f77f376cManagedRulesVercelRulesetAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared81b28f40f77f376cManagedRulesVercelRulesetActionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared82154186cc88506cDestinationType))
@@ -12388,6 +13157,246 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared8422af433e1bf486Type?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShared8422af433e1bf486TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant3Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant3Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant4Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant4TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant4Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant4TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant5Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant5TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant5Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant5TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant6Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant6TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant6Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant6TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant7Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant7TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant7Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant7TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant8Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant8TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant8Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant8TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant9Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant9TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant9Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant9TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant10Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant10TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant10Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant10TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant11Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant11TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant11Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant11TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant12Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant12TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant12Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant12TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant13Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant13TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant13Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant13TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant14Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant14TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant14Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant14TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant15Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant15TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant15Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant15TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant16Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant16TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant16Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant16TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant17Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant17TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant17Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant17TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant18Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant18TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant18Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant18TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant19Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant19TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant19Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant19TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant20Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant20TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant20Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant20TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant21Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant21TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared8e0c6598fa572badVariant21Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badVariant21TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716AffinityMode))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared93d8c65bf1270716AffinityModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716AffinityMode?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared93d8c65bf1270716AffinityModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716Architecture))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared93d8c65bf1270716ArchitectureJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716Architecture?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared93d8c65bf1270716ArchitectureNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716MaxDuration))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared93d8c65bf1270716MaxDurationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShared93d8c65bf1270716MaxDuration?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShared93d8c65bf1270716MaxDurationNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShared947f69fa305d000eDestinationType))
@@ -12600,6 +13609,66 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKShareda15210bade0a7c46PricingSourceNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacAlgorithm))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacAlgorithmJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacAlgorithm?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacAlgorithmNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacDiscoveryLayout))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacDiscoveryLayoutJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacDiscoveryLayout?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacDiscoveryLayoutNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacOrigin))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacOriginJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacOrigin?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacOriginNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant1Kind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacPolicieVariant1KindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant1Kind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacPolicieVariant1KindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant2Kind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacPolicieVariant2KindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant2Kind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacPolicieVariant2KindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant3Kind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacPolicieVariant3KindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKShareda1ea6871f65f1aacPolicieVariant3Kind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKShareda1ea6871f65f1aacPolicieVariant3KindNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShareda2a71ce8831cd3f8Variant2Handle))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKShareda2a71ce8831cd3f8Variant2HandleJsonConverter();
@@ -12758,146 +13827,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab64e9622c80dc17TransformType?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharedab64e9622c80dc17TransformTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDisabledReason))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fDisabledReasonJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDisabledReason?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fDisabledReasonNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSamplingItemEnv))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSamplingItemEnvJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSamplingItemEnv?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSamplingItemEnvNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSamplingItemType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSamplingItemTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSamplingItemType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSamplingItemTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1DefaultFor))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSourceVariant1DefaultForJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1DefaultFor?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSourceVariant1DefaultForNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1Kind))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSourceVariant1KindJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant1Kind?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSourceVariant1KindNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant2Kind))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSourceVariant2KindJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fSourceVariant2Kind?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fSourceVariant2KindNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fStatus))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fStatusJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fStatus?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fStatusNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDeliveryStatsState))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fDeliveryStatsStateJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDeliveryStatsState?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fDeliveryStatsStateNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDeliveryStatsWindow))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fDeliveryStatsWindowJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fDeliveryStatsWindow?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fDeliveryStatsWindowNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1DeploymentEnvironment))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1DeploymentEnvironmentJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1DeploymentEnvironment?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1DeploymentEnvironmentNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1LogSource))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1LogSourceJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1LogSource?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1LogSourceNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2FilterVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2Version))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2VersionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedab96da75e8212e8fFilterV2Version?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedab96da75e8212e8fFilterV2VersionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedada259eacea6cff6DestinationType))
@@ -13080,36 +14009,6 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKSharedaf3e034232cd964aUiReadOnlyEnum2NullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bAffinityMode))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedafa4bcd6bd044b8bAffinityModeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bAffinityMode?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedafa4bcd6bd044b8bAffinityModeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bArchitecture))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedafa4bcd6bd044b8bArchitectureJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bArchitecture?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedafa4bcd6bd044b8bArchitectureNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bMaxDuration))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedafa4bcd6bd044b8bMaxDurationJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedafa4bcd6bd044b8bMaxDuration?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedafa4bcd6bd044b8bMaxDurationNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb2aa6c85fab0cd65Version))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharedb2aa6c85fab0cd65VersionJsonConverter();
@@ -13200,304 +14099,84 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKSharedb49e2a5785c6f473SrcSyntaxNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionOp))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1Compression))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionOpJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant1CompressionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionOp?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1Compression?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionOpNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant1CompressionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1Encoding))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant1EncodingJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant1Encoding?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ConditionConditionGroupItemConditionTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant1EncodingNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsGenAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant2Encoding))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsGenActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant2EncodingJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsGenAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant2Encoding?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsGenActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant2EncodingNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsJavaAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3Encoding))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsJavaActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3EncodingJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsJavaAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3Encoding?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsJavaActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3EncodingNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsLfiAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3Compression))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsLfiActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3CompressionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsLfiAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3Compression?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsLfiActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3CompressionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsMaAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3FileStructure))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsMaActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3FileStructureJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsMaAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3FileStructure?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsMaActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3FileStructureNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsPhpAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3ServerSideEncryption))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsPhpActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3ServerSideEncryptionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsPhpAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3ServerSideEncryption?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsPhpActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3ServerSideEncryptionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsRceAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3ObjectAcl))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsRceActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3ObjectAclJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsRceAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb752ff3299ecdcf8Variant3ObjectAcl?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsRceActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsRfiAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsRfiActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsRfiAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsRfiActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSdAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsSdActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSdAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsSdActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSfAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsSfActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSfAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsSfActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSqliAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsSqliActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsSqliAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsSqliActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsXssAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsXssActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851CrsXssAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851CrsXssActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851IpAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851IpActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851IpAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851IpActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851LogHeaders))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851LogHeadersJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851LogHeaders?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851LogHeadersNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesAiBotsAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesAiBotsActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesAiBotsAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesAiBotsActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesBotProtectionAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesBotProtectionActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesBotProtectionAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesBotProtectionActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesOwaspAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesOwaspActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesOwaspAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesOwaspActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesTrafficSourcesAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesTrafficSourcesActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesTrafficSourcesAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesTrafficSourcesActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesVercelRulesetAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesVercelRulesetActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedb4cb9cbf2561e851ManagedRulesVercelRulesetAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedb4cb9cbf2561e851ManagedRulesVercelRulesetActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticReason))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticReasonJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticReason?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticReasonNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticTransitionDirection))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticTransitionDirectionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticTransitionDirection?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildMachineElasticTransitionDirectionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineSelection))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildMachineSelectionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineSelection?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildMachineSelectionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildMachineTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildMachineType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildMachineTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildQueueConfiguration))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildQueueConfigurationJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724BuildQueueConfiguration?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724BuildQueueConfigurationNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724FunctionDefaultMemoryType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724FunctionDefaultMemoryTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724FunctionDefaultMemoryType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724FunctionDefaultMemoryTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant1Label))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant1LabelJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant1Label?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant1LabelNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant2Label))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant2LabelJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant2Label?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant2LabelNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant3Label))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant3LabelJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant3Label?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant3LabelNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant4Label))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant4LabelJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant4Label?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedbbf450e6ecd4e724ElasticBuildMachineVariant4LabelNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8Variant3ObjectAclNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedbca3e7a986162538BranchMatcherType))
@@ -13640,434 +14319,374 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKSharedc12640b06f1c9105CreateDeploymentsNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9Framework))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant1OwnerType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9FrameworkJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant1OwnerTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9Framework?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant1OwnerType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9FrameworkNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant1OwnerTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1Key))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant1Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1KeyJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant1TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1Key?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant1Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1KeyNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant1TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant2OwnerType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant2OwnerTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant2OwnerType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant1TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant2OwnerTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant2Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant2Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant2TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant2TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant2Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant2Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2HaVariant2TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant2TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2MitigateAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant3OwnerType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2MitigateActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant3OwnerTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2MitigateAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant3OwnerType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9InternalRouteVariant2MitigateActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant3OwnerTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9NodeVersion))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant3Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9NodeVersionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant3TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9NodeVersion?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant3Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9NodeVersionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant3TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9OidcTokenConfigIssuerMode))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant4OwnerType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9OidcTokenConfigIssuerModeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant4OwnerTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9OidcTokenConfigIssuerMode?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant4OwnerType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9OidcTokenConfigIssuerModeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant4OwnerTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9PassportDeploymentType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant4Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9PassportDeploymentTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant4TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9PassportDeploymentType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant4Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9PassportDeploymentTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant4TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionApril2026SecurityIncidentMigrationAppliedFrom))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant5OwnerType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9SsoProtectionApril2026SecurityIncidentMigrationAppliedFromJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant5OwnerTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant5OwnerType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9SsoProtectionApril2026SecurityIncidentMigrationAppliedFromNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant5OwnerTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionCve55182MigrationAppliedFrom))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant5Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9SsoProtectionCve55182MigrationAppliedFromJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant5TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionCve55182MigrationAppliedFrom?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant5Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9SsoProtectionCve55182MigrationAppliedFromNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant5TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionDeploymentType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant6OwnerType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9SsoProtectionDeploymentTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant6OwnerTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9SsoProtectionDeploymentType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant6OwnerType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9SsoProtectionDeploymentTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant6OwnerTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9Tier))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant6Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9TierJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant6TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc30663411f76e3c9Tier?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5e9e47c6ed00291Variant6Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc30663411f76e3c9TierNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5e9e47c6ed00291Variant6TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aConnectConfigurationEnvId))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1LogHeaders))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aConnectConfigurationEnvIdJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1LogHeadersJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aConnectConfigurationEnvId?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1LogHeaders?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aConnectConfigurationEnvIdNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1LogHeadersNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aCronsDefinitionSource))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesAiBotsAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aCronsDefinitionSourceJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesAiBotsActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aCronsDefinitionSource?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesAiBotsAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aCronsDefinitionSourceNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesAiBotsActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aDismissedToastAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesBotFilterAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aDismissedToastActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesBotFilterActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aDismissedToastAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesBotFilterAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aDismissedToastActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesBotFilterActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aFramework))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesOwaspAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aFrameworkJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesOwaspActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aFramework?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesOwaspAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aFrameworkNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesOwaspActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1Key))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesTrafficSourcesAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1KeyJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesTrafficSourcesActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1Key?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesTrafficSourcesAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1KeyNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesTrafficSourcesActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesVercelRulesetAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesVercelRulesetActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesVercelRulesetAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant1TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1ManagedRulesVercelRulesetActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant2Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant2TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1RulesetsActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant2Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2HaVariant2TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1RulesetsActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2MitigateAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsLogHeaders))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2MitigateActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1RulesetsLogHeadersJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2MitigateAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsLogHeaders?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aInternalRouteVariant2MitigateActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1RulesetsLogHeadersNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aLastAliasRequestJobStatus))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aLastAliasRequestJobStatusJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aLastAliasRequestJobStatus?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aLastAliasRequestJobStatusNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aLastAliasRequestType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAlgo))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aLastAliasRequestTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAlgoJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aLastAliasRequestType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAlgo?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aLastAliasRequestTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedc5fab1e14b9d66f1RulesetsRateLimitAlgoNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aNodeVersion))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670EnvType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aNodeVersionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670EnvTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aNodeVersion?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670EnvType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aNodeVersionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670EnvTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aOidcTokenConfigIssuerMode))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670RoutePrefixSource))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aOidcTokenConfigIssuerModeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670RoutePrefixSourceJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aOidcTokenConfigIssuerMode?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670RoutePrefixSource?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aOidcTokenConfigIssuerModeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670RoutePrefixSourceNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aPassportDeploymentType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Schema))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aPassportDeploymentTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670SchemaJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aPassportDeploymentType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Schema?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aPassportDeploymentTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670SchemaNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aPasswordProtectionDeploymentType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Trigger))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aPasswordProtectionDeploymentTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670TriggerJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aPasswordProtectionDeploymentType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Trigger?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aPasswordProtectionDeploymentTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670TriggerNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant1Scope))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant1ScopeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant1Scope?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcd253ea16218d670Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant1ScopeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcd253ea16218d670TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant2Scope))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionCmp))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant2ScopeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionCmpJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant2Scope?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionCmp?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aProtectionBypassVariant2ScopeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionCmpNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSandboxFailoverRegion))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant1Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSandboxFailoverRegionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionLhsVariant1TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSandboxFailoverRegion?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant1Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSandboxFailoverRegionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionLhsVariant1TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSandboxRegion))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant2Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSandboxRegionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionLhsVariant2TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSandboxRegion?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionLhsVariant2Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSandboxRegionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionLhsVariant2TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aServiceFramework))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aServiceFrameworkJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aServiceFramework?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aServiceFrameworkNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionRhsVariant3TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aServiceServiceType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant4Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aServiceServiceTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionRhsVariant4TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aServiceServiceType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7ConditionRhsVariant4Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aServiceServiceTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7ConditionRhsVariant4TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant1Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSsoProtectionApril2026SecurityIncidentMigrationAppliedFromJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant1TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant1Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSsoProtectionApril2026SecurityIncidentMigrationAppliedFromNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant1TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionCve55182MigrationAppliedFrom))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2BaseType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSsoProtectionCve55182MigrationAppliedFromJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant2BaseTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionCve55182MigrationAppliedFrom?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2BaseType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSsoProtectionCve55182MigrationAppliedFromNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant2BaseTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionDeploymentType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSsoProtectionDeploymentTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant2TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aSsoProtectionDeploymentType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant2Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aSsoProtectionDeploymentTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant2TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTier))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3BaseType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTierJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant3BaseTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTier?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3BaseType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTierNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant3BaseTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleDestination))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleDestinationJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant3TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleDestination?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedce53ae034203eae7OutcomeVariant3Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleDestinationNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleEnv))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleEnvJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleEnv?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTracingSamplingRuleEnvNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1DeploymentType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1DeploymentTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1DeploymentType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1DeploymentTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1ProtectionMode))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1ProtectionModeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1ProtectionMode?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant1ProtectionModeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant2DeploymentType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant2DeploymentTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant2DeploymentType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aTrustedIpsVariant2DeploymentTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aUsageStatusKind))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aUsageStatusKindJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedc734cd9afdf7614aUsageStatusKind?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedc734cd9afdf7614aUsageStatusKindNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcdaac4bd3d3c6643MiddlewareRuntime))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedcdaac4bd3d3c6643MiddlewareRuntimeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcdaac4bd3d3c6643MiddlewareRuntime?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedcdaac4bd3d3c6643MiddlewareRuntimeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedce53ae034203eae7OutcomeVariant3TypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedceccd47983fcf9deVariant1Type))
@@ -14530,6 +15149,56 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKSharedceccd47983fcf9deVariant12UiReadOnlyEnum2NullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1PayloadProxyVercelCache))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant1PayloadProxyVercelCacheJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1PayloadProxyVercelCache?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant1PayloadProxyVercelCacheNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1PayloadProxyWafAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant1PayloadProxyWafActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1PayloadProxyWafAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant1PayloadProxyWafActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant2Level))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant2LevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant2Level?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant2LevelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedcf426121243a64beVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedcf426121243a64beVariant2TypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd2d51fdc45c5e627TypeName))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharedd2d51fdc45c5e627TypeNameJsonConverter();
@@ -14538,6 +15207,576 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd2d51fdc45c5e627TypeName?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharedd2d51fdc45c5e627TypeNameNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adJoinedFromOrigin))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd30ba693eff004adJoinedFromOriginJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adJoinedFromOrigin?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd30ba693eff004adJoinedFromOriginNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adRole))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd30ba693eff004adRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adRole?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd30ba693eff004adRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adTeamPermission))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd30ba693eff004adTeamPermissionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adTeamPermission?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd30ba693eff004adTeamPermissionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adTeamRole))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd30ba693eff004adTeamRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd30ba693eff004adTeamRole?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd30ba693eff004adTeamRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dBotIdRouteMethod))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dBotIdRouteMethodJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dBotIdRouteMethod?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dBotIdRouteMethodNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dChangeCreatorType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dChangeCreatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dChangeCreatorType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dChangeCreatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionOp))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionOpJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionOp?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionOpNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dConditionConditionGroupItemConditionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsGenAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsGenActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsGenAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsGenActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsJavaAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsJavaActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsJavaAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsJavaActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsLfiAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsLfiActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsLfiAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsLfiActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsMaAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsMaActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsMaAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsMaActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsPhpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsPhpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsPhpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsPhpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsRceAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsRceActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsRceAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsRceActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsRfiAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsRfiActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsRfiAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsRfiActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSdAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsSdActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSdAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsSdActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSfAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsSfActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSfAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsSfActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSqliAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsSqliActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsSqliAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsSqliActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsXssAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsXssActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dCrsXssAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dCrsXssActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dIpAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dIpActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dIpAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dIpActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dLogHeaders))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dLogHeadersJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dLogHeaders?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dLogHeadersNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesAiBotsAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesAiBotsActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesAiBotsAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesAiBotsActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesBotProtectionAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesBotProtectionActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesBotProtectionAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesBotProtectionActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesOwaspAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesOwaspActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesOwaspAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesOwaspActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesTrafficSourcesAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesTrafficSourcesActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesTrafficSourcesAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesTrafficSourcesActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesVercelRulesetAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesVercelRulesetActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7a4595290a1a84dManagedRulesVercelRulesetAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7a4595290a1a84dManagedRulesVercelRulesetActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaConnectConfigurationEnvId))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaConnectConfigurationEnvIdJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaConnectConfigurationEnvId?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaConnectConfigurationEnvIdNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaCronsDefinitionSource))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaCronsDefinitionSourceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaCronsDefinitionSource?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaCronsDefinitionSourceNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaDismissedToastAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaDismissedToastActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaDismissedToastAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaDismissedToastActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaFramework))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaFrameworkJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaFramework?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaFrameworkNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1Key))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1KeyJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1Key?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1KeyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2HaVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2MitigateAction))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2MitigateActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2MitigateAction?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaInternalRouteVariant2MitigateActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaLastAliasRequestJobStatus))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaLastAliasRequestJobStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaLastAliasRequestJobStatus?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaLastAliasRequestJobStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaLastAliasRequestType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaLastAliasRequestTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaLastAliasRequestType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaLastAliasRequestTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaNodeVersion))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaNodeVersionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaNodeVersion?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaNodeVersionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaOidcTokenConfigIssuerMode))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaOidcTokenConfigIssuerModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaOidcTokenConfigIssuerMode?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaOidcTokenConfigIssuerModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaPassportDeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaPassportDeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaPassportDeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaPassportDeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaPasswordProtectionDeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaPasswordProtectionDeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaPasswordProtectionDeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaPasswordProtectionDeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant1Scope))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant1ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant1Scope?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant1ScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant2Scope))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant2ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant2Scope?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant2ScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant3Scope))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant3ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant3Scope?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaProtectionBypassVariant3ScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSandboxFailoverRegion))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSandboxFailoverRegionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSandboxFailoverRegion?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSandboxFailoverRegionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSandboxRegion))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSandboxRegionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSandboxRegion?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSandboxRegionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaServiceFramework))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaServiceFrameworkJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaServiceFramework?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaServiceFrameworkNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaServiceServiceType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaServiceServiceTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaServiceServiceType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaServiceServiceTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSsoProtectionApril2026SecurityIncidentMigrationAppliedFromJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSsoProtectionApril2026SecurityIncidentMigrationAppliedFromNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionCve55182MigrationAppliedFrom))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSsoProtectionCve55182MigrationAppliedFromJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionCve55182MigrationAppliedFrom?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSsoProtectionCve55182MigrationAppliedFromNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionDeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSsoProtectionDeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaSsoProtectionDeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaSsoProtectionDeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTier))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTierJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTier?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTierNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleDestination))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleDestinationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleDestination?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleDestinationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleEnv))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleEnvJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleEnv?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTracingSamplingRuleEnvNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1DeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1DeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1DeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1DeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1ProtectionMode))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1ProtectionModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1ProtectionMode?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant1ProtectionModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant2DeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant2DeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant2DeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaTrustedIpsVariant2DeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaUsageStatusKind))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaUsageStatusKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedd7f67a0f833193eaUsageStatusKind?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedd7f67a0f833193eaUsageStatusKindNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKShareddb8a6ccf5b64d660Blocks))
@@ -14638,86 +15877,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharede064e44b973b9ad0Type?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharede064e44b973b9ad0TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant3Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant3TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant3Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant3TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant4Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant5Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant5TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant5Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant5TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant6Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant6TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant6Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant6TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant7Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant7TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant7Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant7TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant8Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant8TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede0f9d68fc63cf31dVariant8Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dVariant8TypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharede10df3c22a339c10ConditionGroupItemConditionOp))
@@ -14940,6 +16099,36 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKSharede3c00aaf9d3a15beSourceVariant5SubKindNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fBindingFormat))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharede7d33d701f02471fBindingFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fBindingFormat?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharede7d33d701f02471fBindingFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fBindingType))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharede7d33d701f02471fBindingTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fBindingType?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharede7d33d701f02471fBindingTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fSchema))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharede7d33d701f02471fSchemaJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharede7d33d701f02471fSchema?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharede7d33d701f02471fSchemaNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharede7fa7575dde4720dConditionCmp))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharede7fa7575dde4720dConditionCmpJsonConverter();
@@ -14958,96 +16147,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharede7fa7575dde4720dConditionRhsVariant1Type?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharede7fa7575dde4720dConditionRhsVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cConditionConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cIpAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cIpActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cIpAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cIpActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cLogHeaders))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cLogHeadersJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cLogHeaders?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cLogHeadersNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesAiBotsAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesAiBotsActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesAiBotsAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesAiBotsActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesBotProtectionAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesBotProtectionActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesBotProtectionAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesBotProtectionActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesOwaspAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesOwaspActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesOwaspAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesOwaspActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesTrafficSourcesAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesTrafficSourcesActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesTrafficSourcesAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesTrafficSourcesActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesVercelRulesetAction))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesVercelRulesetActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedeb5fe0ead5db865cManagedRulesVercelRulesetAction?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedeb5fe0ead5db865cManagedRulesVercelRulesetActionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedec1121c0746f62d9HaVariant1Type))
@@ -15088,16 +16187,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedec1121c0746f62d9MissingItemVariant2Type?))
                 {
                     return new global::Vercel.JsonConverters.AutoSDKSharedec1121c0746f62d9MissingItemVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf010caf53b41f392))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedf010caf53b41f392JsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf010caf53b41f392?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedf010caf53b41f392NullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf05f436e77310b1fGenAction))
@@ -15210,24 +16299,94 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKSharedf05f436e77310b1fXssActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf29c7949a8a48e4aAction))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant1Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedf29c7949a8a48e4aActionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant1TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf29c7949a8a48e4aAction?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant1Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedf29c7949a8a48e4aActionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant1TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf29c7949a8a48e4aCheckType))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant2Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedf29c7949a8a48e4aCheckTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant2TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf29c7949a8a48e4aCheckType?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant2Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedf29c7949a8a48e4aCheckTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant3Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant3Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant4Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant4TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant4Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant4TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant5Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant5TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant5Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant5TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant6Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant6TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant6Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant6TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant7Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant7TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant7Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant7TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant8Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant8TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant8Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant8TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant9Type))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant9TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf5e90e9e158b0eadVariant9Type?))
+                {
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadVariant9TypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b373cd1ded5c73Type))
@@ -15240,274 +16399,124 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKSharedf9b373cd1ded5c73TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa14d5567a1f8352ReadyState))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1Framework))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa14d5567a1f8352ReadyStateJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1FrameworkJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa14d5567a1f8352ReadyState?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1Framework?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa14d5567a1f8352ReadyStateNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1FrameworkNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa14d5567a1f8352Target))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1Key))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa14d5567a1f8352TargetJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1KeyJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa14d5567a1f8352Target?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1Key?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa14d5567a1f8352TargetNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1KeyNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Compression))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant1CompressionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Compression?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant1CompressionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant1TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Encoding))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant2Type))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant1EncodingJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant2TypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Encoding?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant2Type?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant1EncodingNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2HaVariant2TypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1SecretKind))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2MitigateAction))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant1SecretKindJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2MitigateActionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1SecretKind?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2MitigateAction?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant1SecretKindNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1InternalRouteVariant2MitigateActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1NodeVersion))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant1TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1NodeVersionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant1Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1NodeVersion?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant1TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1NodeVersionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Encoding))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1OidcTokenConfigIssuerMode))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant2EncodingJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1OidcTokenConfigIssuerModeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Encoding?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1OidcTokenConfigIssuerMode?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant2EncodingNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1OidcTokenConfigIssuerModeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2SecretKind))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1PassportDeploymentType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant2SecretKindJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1PassportDeploymentTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2SecretKind?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1PassportDeploymentType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant2SecretKindNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1PassportDeploymentTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionApril2026SecurityIncidentMigrationAppliedFrom))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant2TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionApril2026SecurityIncidentMigrationAppliedFromJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant2Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant2TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionApril2026SecurityIncidentMigrationAppliedFromNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant3Type))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionCve55182MigrationAppliedFrom))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant3TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionCve55182MigrationAppliedFromJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant3Type?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionCve55182MigrationAppliedFrom?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant3TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionCve55182MigrationAppliedFromNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Compression))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionDeploymentType))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4CompressionJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionDeploymentTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Compression?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionDeploymentType?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4CompressionNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1SsoProtectionDeploymentTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Encoding))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1Tier))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4EncodingJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1TierJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Encoding?))
+                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedf9b8a32b928ca3f1Tier?))
                 {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4FileStructure))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4FileStructureJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4FileStructure?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4FileStructureNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4ObjectAcl))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4ObjectAclJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4ObjectAcl?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4ObjectAclNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4ServerSideEncryption))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4ServerSideEncryptionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4ServerSideEncryption?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4ServerSideEncryptionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant5Target))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant5TargetJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant5Target?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant5TargetNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant5Type))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant5TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfa633702cac2aa68Variant5Type?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfa633702cac2aa68Variant5TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aAdvancementType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aAdvancementTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aAdvancementType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aAdvancementTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentReadyState))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCanaryDeploymentReadyStateJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentReadyState?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCanaryDeploymentReadyStateNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentSource))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCanaryDeploymentSourceJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentSource?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCanaryDeploymentSourceNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentTarget))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCanaryDeploymentTargetJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCanaryDeploymentTarget?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCanaryDeploymentTargetNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentReadyState))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCurrentDeploymentReadyStateJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentReadyState?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCurrentDeploymentReadyStateNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentSource))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCurrentDeploymentSourceJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentSource?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCurrentDeploymentSourceNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentTarget))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCurrentDeploymentTargetJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aCurrentDeploymentTarget?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aCurrentDeploymentTargetNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aState))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aStateJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aState?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aStateNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aSubstate))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aSubstateJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfabd867705b7541aSubstate?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfabd867705b7541aSubstateNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.AutoSDKSharedf9b8a32b928ca3f1TierNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfaf92fa84e99abddVariant2Handle))
@@ -15720,36 +16729,6 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AutoSDKSharedfc279ab2bedb9f61UiReadOnlyEnum2NullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77BindingFormat))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfeb17b1223c8bf77BindingFormatJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77BindingFormat?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfeb17b1223c8bf77BindingFormatNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77BindingType))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfeb17b1223c8bf77BindingTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77BindingType?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfeb17b1223c8bf77BindingTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77Schema))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfeb17b1223c8bf77SchemaJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.AutoSDKSharedfeb17b1223c8bf77Schema?))
-                {
-                    return new global::Vercel.JsonConverters.AutoSDKSharedfeb17b1223c8bf77SchemaNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Vercel.UpdateAccessGroupRequestProjectRole))
                 {
                     return new global::Vercel.JsonConverters.UpdateAccessGroupRequestProjectRoleJsonConverter();
@@ -15790,6 +16769,256 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.UpdateAccessGroupProjectRequestRoleNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestInferenceRegionScope))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestInferenceRegionScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestInferenceRegionScope?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestInferenceRegionScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScope))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScope?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestSort))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestSortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestSort?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestSortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestHa))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestHaJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestHa?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestHaNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestCaching))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestCachingJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestCaching?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestCachingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestServiceTier))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestServiceTierJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestServiceTier?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestServiceTierNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnumJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestSpeed))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestSpeedJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequestSpeed?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayVirtualModelConfigRequestSpeedNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionScope))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionScope?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScope))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScope?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestInferenceRegionProvidersScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestSort))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestSortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestSort?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestSortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestHa))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestHaJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestHa?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestHaNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestCaching))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestCachingJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestCaching?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestCachingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestServiceTier))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestServiceTierJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestServiceTier?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestServiceTierNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnumJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnum?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestProviderTimeoutsEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestSpeed))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestSpeedJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequestSpeed?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigRequestSpeedNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionScope))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionScope?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionProvidersScope))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionProvidersScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionProvidersScope?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestInferenceRegionProvidersScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestSort))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestSortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestSort?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestSortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestHa))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestHaJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestHa?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestHaNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestCaching))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestCachingJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestCaching?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestCachingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestServiceTier))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestServiceTierJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestServiceTier?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestServiceTierNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestProviderTimeoutsEnum))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestProviderTimeoutsEnumJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestProviderTimeoutsEnum?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestProviderTimeoutsEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestSpeed))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestSpeedJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequestSpeed?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateAiGatewayVirtualModelConfigBySlugRequestSpeedNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayRuleRequestType))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayRuleRequestTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayRuleRequestType?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayRuleRequestTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetRequestScopeType))
                 {
                     return new global::Vercel.JsonConverters.UpsertAiGatewayBudgetRequestScopeTypeJsonConverter();
@@ -15828,6 +17057,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestRefreshPeriod?))
                 {
                     return new global::Vercel.JsonConverters.UpsertAiGatewayBudgetDefaultRequestRefreshPeriodNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem))
+                {
+                    return new global::Vercel.JsonConverters.UpsertAiGatewayBudgetDefaultRequestAppliesToItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem?))
+                {
+                    return new global::Vercel.JsonConverters.UpsertAiGatewayBudgetDefaultRequestAppliesToItemNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.RecordEventsRequestItemSource))
@@ -16220,6 +17459,16 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.CreateDeploymentRequestGitSourceVariant9TypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.CreateDeploymentRequestGitSourceVariant10Type))
+                {
+                    return new global::Vercel.JsonConverters.CreateDeploymentRequestGitSourceVariant10TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateDeploymentRequestGitSourceVariant10Type?))
+                {
+                    return new global::Vercel.JsonConverters.CreateDeploymentRequestGitSourceVariant10TypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.CreateDeploymentRequestProjectSettingsFramework))
                 {
                     return new global::Vercel.JsonConverters.CreateDeploymentRequestProjectSettingsFrameworkJsonConverter();
@@ -16430,86 +17679,6 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.CreateDrainRequestFilterFilterVariant1DeploymentEnvironmentNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant1Compression))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant1CompressionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant1Compression?))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant1CompressionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant1Encoding))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant1EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant1Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant1EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant2Encoding))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant2EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant2Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant2EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3Encoding))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3Compression))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3CompressionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3Compression?))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3CompressionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3FileStructure))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3FileStructureJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3FileStructure?))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3FileStructureNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3ServerSideEncryption))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3ServerSideEncryptionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3ServerSideEncryption?))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3ServerSideEncryptionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3ObjectAcl))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3ObjectAclJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateDrainRequestDeliveryVariant3ObjectAcl?))
-                {
-                    return new global::Vercel.JsonConverters.CreateDrainRequestDeliveryVariant3ObjectAclNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Vercel.CreateDrainRequestSamplingItemEnv))
                 {
                     return new global::Vercel.JsonConverters.CreateDrainRequestSamplingItemEnvJsonConverter();
@@ -16550,86 +17719,6 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.UpdateDrainRequestFilterFilterVariant1DeploymentEnvironmentNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant1Compression))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant1CompressionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant1Compression?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant1CompressionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant1Encoding))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant1EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant1Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant1EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant2Encoding))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant2EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant2Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant2EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3Encoding))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3Compression))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3CompressionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3Compression?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3CompressionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3FileStructure))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3FileStructureJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3FileStructure?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3FileStructureNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3ServerSideEncryption))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3ServerSideEncryptionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3ServerSideEncryption?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3ServerSideEncryptionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3ObjectAcl))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3ObjectAclJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestDeliveryVariant3ObjectAcl?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateDrainRequestDeliveryVariant3ObjectAclNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestSamplingItemEnv))
                 {
                     return new global::Vercel.JsonConverters.UpdateDrainRequestSamplingItemEnvJsonConverter();
@@ -16648,86 +17737,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.UpdateDrainRequestStatus?))
                 {
                     return new global::Vercel.JsonConverters.UpdateDrainRequestStatusNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant1Compression))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant1CompressionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant1Compression?))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant1CompressionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant1Encoding))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant1EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant1Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant1EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant2Encoding))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant2EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant2Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant2EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3Encoding))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3EncodingJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3Encoding?))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3EncodingNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3Compression))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3CompressionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3Compression?))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3CompressionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3FileStructure))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3FileStructureJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3FileStructure?))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3FileStructureNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3ServerSideEncryption))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3ServerSideEncryptionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3ServerSideEncryption?))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3ServerSideEncryptionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3ObjectAcl))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3ObjectAclJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.TestDrainRequestDeliveryVariant3ObjectAcl?))
-                {
-                    return new global::Vercel.JsonConverters.TestDrainRequestDeliveryVariant3ObjectAclNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.GetOrCreateDriveV1RequestRegion))
@@ -17298,6 +18307,46 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AddOrganizationTeamRequestVariant3Mode?))
                 {
                     return new global::Vercel.JsonConverters.AddOrganizationTeamRequestVariant3ModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationTeamDsyncRequestDsyncModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode?))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationTeamDsyncRequestDsyncModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsOrganizationPermission))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationDsyncGroupRequestAssignmentsOrganizationPermissionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsOrganizationPermission?))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationDsyncGroupRequestAssignmentsOrganizationPermissionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsTeamRole))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationDsyncGroupRequestAssignmentsTeamRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsTeamRole?))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationDsyncGroupRequestAssignmentsTeamRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsTeamsTeamRole))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationDsyncGroupRequestAssignmentsTeamsTeamRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationDsyncGroupRequestAssignmentsTeamsTeamRole?))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationDsyncGroupRequestAssignmentsTeamsTeamRoleNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.AddProjectMemberRequestRole))
@@ -18780,184 +19829,24 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant21ValueActionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type))
+                if (typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant23ValueMethod))
                 {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant23ValueMethodJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Type?))
+                if (typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant23ValueMethod?))
                 {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant23ValueMethodNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op))
+                if (typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant24ValueMethod))
                 {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1OpJsonConverter();
+                    return new global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant24ValueMethodJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Op?))
+                if (typeToConvert == typeof(global::Vercel.UpdateFirewallConfigRequestVariant24ValueMethod?))
                 {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1KeyJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant1Key?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant1KeyNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant2OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant2Op?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant2OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant3TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Type?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant3TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant3OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant3Op?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant3OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant4OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassRequestConditionGroupItemConditionVariant4Op?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassRequestConditionGroupItemConditionVariant4OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Op?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1KeyJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1Key?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant1KeyNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2Op?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant2OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Type?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3Op?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant3OpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Type?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4OpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4Op?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassRequestConditionGroupItemConditionVariant4OpNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant24ValueMethodNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobRequestRegion))
@@ -19420,6 +20309,26 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.ListDrivesV1SortOrderNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.ListDriveSnapshotsSortBy))
+                {
+                    return new global::Vercel.JsonConverters.ListDriveSnapshotsSortByJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListDriveSnapshotsSortBy?))
+                {
+                    return new global::Vercel.JsonConverters.ListDriveSnapshotsSortByNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListDriveSnapshotsSortOrder))
+                {
+                    return new global::Vercel.JsonConverters.ListDriveSnapshotsSortOrderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListDriveSnapshotsSortOrder?))
+                {
+                    return new global::Vercel.JsonConverters.ListDriveSnapshotsSortOrderNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.ListFlagsV2State))
                 {
                     return new global::Vercel.JsonConverters.ListFlagsV2StateJsonConverter();
@@ -19558,6 +20467,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.DeleteKmsIssuerPolicyKind?))
                 {
                     return new global::Vercel.JsonConverters.DeleteKmsIssuerPolicyKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListOrganizationTeamsBillingPlan))
+                {
+                    return new global::Vercel.JsonConverters.ListOrganizationTeamsBillingPlanJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListOrganizationTeamsBillingPlan?))
+                {
+                    return new global::Vercel.JsonConverters.ListOrganizationTeamsBillingPlanNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.GetRoutesFilter))
@@ -19848,6 +20767,26 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.GetTeamMembersRole?))
                 {
                     return new global::Vercel.JsonConverters.GetTeamMembersRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListAuthTokensKind))
+                {
+                    return new global::Vercel.JsonConverters.ListAuthTokensKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListAuthTokensKind?))
+                {
+                    return new global::Vercel.JsonConverters.ListAuthTokensKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListAuthTokensStatus))
+                {
+                    return new global::Vercel.JsonConverters.ListAuthTokensStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListAuthTokensStatus?))
+                {
+                    return new global::Vercel.JsonConverters.ListAuthTokensStatusNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.DeleteAuthTokenReason))
@@ -20160,6 +21099,36 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.ListBillingChargesResponseChargeCategoryNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseChargeClass))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponseChargeClassJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseChargeClass?))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponseChargeClassNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseHostProviderName))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponseHostProviderNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseHostProviderName?))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponseHostProviderNameNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseInvoiceIssuerName))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponseInvoiceIssuerNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseInvoiceIssuerName?))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponseInvoiceIssuerNameNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePricingCategory))
                 {
                     return new global::Vercel.JsonConverters.ListBillingChargesResponsePricingCategoryJsonConverter();
@@ -20178,6 +21147,26 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePricingCurrency?))
                 {
                     return new global::Vercel.JsonConverters.ListBillingChargesResponsePricingCurrencyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseProviderName))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponseProviderNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseProviderName?))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponseProviderNameNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePublisherName))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponsePublisherNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponsePublisherName?))
+                {
+                    return new global::Vercel.JsonConverters.ListBillingChargesResponsePublisherNameNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseServiceCategory))
@@ -20208,16 +21197,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.ListBillingChargesResponseXCostAttribution?))
                 {
                     return new global::Vercel.JsonConverters.ListBillingChargesResponseXCostAttributionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.ListContractCommitmentsResponseContractCommitmentCategory))
-                {
-                    return new global::Vercel.JsonConverters.ListContractCommitmentsResponseContractCommitmentCategoryJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.ListContractCommitmentsResponseContractCommitmentCategory?))
-                {
-                    return new global::Vercel.JsonConverters.ListContractCommitmentsResponseContractCommitmentCategoryNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant1OptionsCurrency))
@@ -21118,106 +22097,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.GetProjectBoxesResponseDaemonStatus?))
                 {
                     return new global::Vercel.JsonConverters.GetProjectBoxesResponseDaemonStatusNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1PayloadProxyVercelCache))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant1PayloadProxyVercelCacheJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1PayloadProxyVercelCache?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant1PayloadProxyVercelCacheNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1PayloadProxyWafAction))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant1PayloadProxyWafActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1PayloadProxyWafAction?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant1PayloadProxyWafActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant2Level))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant2LevelJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant2Level?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant2LevelNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseItemVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseItemVariant2TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1PayloadProxyVercelCache))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant1PayloadProxyVercelCacheJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1PayloadProxyVercelCache?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant1PayloadProxyVercelCacheNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1PayloadProxyWafAction))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant1PayloadProxyWafActionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1PayloadProxyWafAction?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant1PayloadProxyWafActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1Type))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant1TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant1Type?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant1TypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant2Level))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant2LevelJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant2Level?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant2LevelNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant2Type))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant2TypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetDeploymentEventsResponseVariant2Type?))
-                {
-                    return new global::Vercel.JsonConverters.GetDeploymentEventsResponseVariant2TypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.GetDeploymentResponseVariant2AtprotoVariant2SubscriptionKind))
@@ -22740,34 +23619,74 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.SearchRepoResponseVariant3RepoProviderNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4GitAccountProviderJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4ErrorCodeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider?))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode?))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4GitAccountProviderNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4ErrorCodeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4RepoOwnerTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5GitAccountProviderJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType?))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider?))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4RepoOwnerTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5GitAccountProviderNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4RepoProviderJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5RepoOwnerTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider?))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType?))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4RepoProviderNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5RepoOwnerTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5RepoProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider?))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5RepoProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6GitAccountProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider?))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6GitAccountProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6RepoOwnerTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType?))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6RepoOwnerTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6RepoProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider?))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6RepoProviderNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.GetBillingPlansResponsePlanScope))
@@ -22838,6 +23757,26 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.GetIntegrationResourcesResponseResourceStatus?))
                 {
                     return new global::Vercel.JsonConverters.GetIntegrationResourcesResponseResourceStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseCredentialType))
+                {
+                    return new global::Vercel.JsonConverters.GetIntegrationResourceResponseCredentialTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseCredentialType?))
+                {
+                    return new global::Vercel.JsonConverters.GetIntegrationResourceResponseCredentialTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseCredentialTypesSource))
+                {
+                    return new global::Vercel.JsonConverters.GetIntegrationResourceResponseCredentialTypesSourceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseCredentialTypesSource?))
+                {
+                    return new global::Vercel.JsonConverters.GetIntegrationResourceResponseCredentialTypesSourceNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.GetIntegrationResourceResponseNotificationLevel))
@@ -23370,6 +24309,326 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurposeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvId))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvIdJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvId?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvIdNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectCronsDefinitionSource))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectCronsDefinitionSourceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectCronsDefinitionSource?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectCronsDefinitionSourceNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectDismissedToastAction))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectDismissedToastActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectDismissedToastAction?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectDismissedToastActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectFramework))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectFrameworkJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectFramework?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectFrameworkNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1Key))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1KeyJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1Key?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1KeyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2HaVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2MitigateAction))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2MitigateActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2MitigateAction?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectInternalRouteVariant2MitigateActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectLastAliasRequestJobStatus))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectLastAliasRequestJobStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectLastAliasRequestJobStatus?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectLastAliasRequestJobStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectLastAliasRequestType))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectLastAliasRequestTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectLastAliasRequestType?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectLastAliasRequestTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectNodeVersion))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectNodeVersionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectNodeVersion?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectNodeVersionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectOidcTokenConfigIssuerMode))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectOidcTokenConfigIssuerModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectOidcTokenConfigIssuerMode?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectOidcTokenConfigIssuerModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectPassportDeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectPassportDeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectPassportDeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectPassportDeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectPasswordProtectionDeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectPasswordProtectionDeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectPasswordProtectionDeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectPasswordProtectionDeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant1Scope))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant1ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant1Scope?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant1ScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant2Scope))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant2ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant2Scope?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant2ScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant3Scope))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant3ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant3Scope?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectProtectionBypassVariant3ScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSandboxFailoverRegion))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSandboxFailoverRegionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSandboxFailoverRegion?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSandboxFailoverRegionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSandboxRegion))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSandboxRegionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSandboxRegion?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSandboxRegionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectServiceFramework))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectServiceFrameworkJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectServiceFramework?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectServiceFrameworkNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectServiceServiceType))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectServiceServiceTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectServiceServiceType?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectServiceServiceTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSsoProtectionApril2026SecurityIncidentMigrationAppliedFromJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSsoProtectionApril2026SecurityIncidentMigrationAppliedFromNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionCve55182MigrationAppliedFrom))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSsoProtectionCve55182MigrationAppliedFromJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionCve55182MigrationAppliedFrom?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSsoProtectionCve55182MigrationAppliedFromNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionDeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSsoProtectionDeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectSsoProtectionDeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectSsoProtectionDeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTier))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTierJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTier?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTierNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleDestination))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleDestinationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleDestination?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleDestinationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleEnv))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleEnvJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleEnv?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTracingSamplingRuleEnvNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1DeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1DeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1DeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1DeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1ProtectionMode))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1ProtectionModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1ProtectionMode?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant1ProtectionModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant2DeploymentType))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant2DeploymentTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant2DeploymentType?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectTrustedIpsVariant2DeploymentTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectUsageStatusKind))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectUsageStatusKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetMicrofrontendsInGroupResponseProjectUsageStatusKind?))
+                {
+                    return new global::Vercel.JsonConverters.GetMicrofrontendsInGroupResponseProjectUsageStatusKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationTeamDsyncResponseDsyncModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode?))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationTeamDsyncResponseDsyncModeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.GetProjectMembersResponseVariant2MemberComputedProjectRole))
                 {
                     return new global::Vercel.JsonConverters.GetProjectMembersResponseVariant2MemberComputedProjectRoleJsonConverter();
@@ -23668,6 +24927,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.GetProjectResponseProtectionBypassVariant2Scope?))
                 {
                     return new global::Vercel.JsonConverters.GetProjectResponseProtectionBypassVariant2ScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetProjectResponseProtectionBypassVariant3Scope))
+                {
+                    return new global::Vercel.JsonConverters.GetProjectResponseProtectionBypassVariant3ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetProjectResponseProtectionBypassVariant3Scope?))
+                {
+                    return new global::Vercel.JsonConverters.GetProjectResponseProtectionBypassVariant3ScopeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.GetProjectResponseSandboxFailoverRegion))
@@ -24010,6 +25279,16 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.UpdateProjectResponseProtectionBypassVariant2ScopeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.UpdateProjectResponseProtectionBypassVariant3Scope))
+                {
+                    return new global::Vercel.JsonConverters.UpdateProjectResponseProtectionBypassVariant3ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateProjectResponseProtectionBypassVariant3Scope?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateProjectResponseProtectionBypassVariant3ScopeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.UpdateProjectResponseSandboxFailoverRegion))
                 {
                     return new global::Vercel.JsonConverters.UpdateProjectResponseSandboxFailoverRegionJsonConverter();
@@ -24180,54 +25459,54 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.GetProjectsByIdOrNameCustomEnvironmentsResponseEnvironmentTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1SecurityIssue))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemSecurityIssue))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1SecurityIssueJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemSecurityIssueJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1SecurityIssue?))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemSecurityIssue?))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1SecurityIssueNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemSecurityIssueNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1TargetItem))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemTargetItem))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1TargetItemJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemTargetItemJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1TargetItem?))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemTargetItem?))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1TargetItemNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemTargetItemNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Target))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemTarget))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1TargetJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemTargetJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Target?))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemTarget?))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1TargetNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemTargetNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Type))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemType))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1TypeJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Type?))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemType?))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1TypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Visibility))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemVisibility))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1VisibilityJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemVisibilityJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1Visibility?))
+                if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant1ItemVisibility?))
                 {
-                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1VisibilityNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.FilterProjectEnvsResponseVariant1ItemVisibilityNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.FilterProjectEnvsResponseVariant2EnvSecurityIssue))
@@ -24850,6 +26129,16 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.UpdateProjectProtectionBypassResponseProtectionBypassVariant2ScopeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant3Scope))
+                {
+                    return new global::Vercel.JsonConverters.UpdateProjectProtectionBypassResponseProtectionBypassVariant3ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpdateProjectProtectionBypassResponseProtectionBypassVariant3Scope?))
+                {
+                    return new global::Vercel.JsonConverters.UpdateProjectProtectionBypassResponseProtectionBypassVariant3ScopeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.ListPromoteAliasesResponseVariant2AliaseStatus))
                 {
                     return new global::Vercel.JsonConverters.ListPromoteAliasesResponseVariant2AliaseStatusJsonConverter();
@@ -24860,44 +26149,44 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.ListPromoteAliasesResponseVariant2AliaseStatusNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode))
+                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode))
                 {
-                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant1DataCodeJsonConverter();
+                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant3DataCodeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode?))
+                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode?))
                 {
-                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant1DataCodeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant3DataCodeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage))
+                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage))
                 {
-                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant1DataMessageJsonConverter();
+                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant3DataMessageJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage?))
+                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage?))
                 {
-                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant1DataMessageNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant3DataMessageNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode))
+                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode))
                 {
-                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant1DataCodeJsonConverter();
+                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant2DataCodeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode?))
+                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode?))
                 {
-                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant1DataCodeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant2DataCodeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage))
+                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage))
                 {
-                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant1DataMessageJsonConverter();
+                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant2DataMessageJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage?))
+                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage?))
                 {
-                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant1DataMessageNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant2DataMessageNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.DeleteSecurityFirewallConfigByConfigVersionResponse))
@@ -24928,96 +26217,6 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AddBypassIpResponseVariant2ResultItemAction?))
                 {
                     return new global::Vercel.JsonConverters.AddBypassIpResponseVariant2ResultItemActionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant1ConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant1ConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant1ConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant1ConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.GetConditionalBypassResponseVariant2RuleConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassResponseConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassResponseConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassResponseConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.CreateConditionalBypassResponseConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.CreateConditionalBypassResponseConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassResponseConditionGroupItemConditionOpJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionOp?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassResponseConditionGroupItemConditionOpNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassResponseConditionGroupItemConditionTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.UpdateConditionalBypassResponseConditionGroupItemConditionType?))
-                {
-                    return new global::Vercel.JsonConverters.UpdateConditionalBypassResponseConditionGroupItemConditionTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.DeleteConditionalBypassResponse))
-                {
-                    return new global::Vercel.JsonConverters.DeleteConditionalBypassResponseJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Vercel.DeleteConditionalBypassResponse?))
-                {
-                    return new global::Vercel.JsonConverters.DeleteConditionalBypassResponseNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreProjectFilterGitProvider))
@@ -25190,6 +26389,16 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.CreateIntegrationStoreDirectResponseStoreBillingPlanTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesAvailableCredentialType))
+                {
+                    return new global::Vercel.JsonConverters.CreateIntegrationStoreDirectResponseStoreCapabilitiesAvailableCredentialTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesAvailableCredentialType?))
+                {
+                    return new global::Vercel.JsonConverters.CreateIntegrationStoreDirectResponseStoreCapabilitiesAvailableCredentialTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesCredentialTypesTransitionItem))
                 {
                     return new global::Vercel.JsonConverters.CreateIntegrationStoreDirectResponseStoreCapabilitiesCredentialTypesTransitionItemJsonConverter();
@@ -25268,6 +26477,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductTag?))
                 {
                     return new global::Vercel.JsonConverters.CreateIntegrationStoreDirectResponseStoreProductTagNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductGuideCredentialTypeItem))
+                {
+                    return new global::Vercel.JsonConverters.CreateIntegrationStoreDirectResponseStoreProductGuideCredentialTypeItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductGuideCredentialTypeItem?))
+                {
+                    return new global::Vercel.JsonConverters.CreateIntegrationStoreDirectResponseStoreProductGuideCredentialTypeItemNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.CreateIntegrationStoreDirectResponseStoreProductGuideStepActionType))
@@ -25690,6 +26909,216 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentCreatorTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant1Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant1Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant2Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant2Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant3Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant3Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant4Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant4TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant4Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant4TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant5Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant5TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant5Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant5TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant6Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant6TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant6Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant6TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant7Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant7TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant7Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant7TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant8Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant8TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant8Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant8TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant9Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant9TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant9Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant9TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant10Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant10TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant10Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant10TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant11Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant11TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant11Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant11TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant12Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant12TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant12Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant12TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant13Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant13TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant13Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant13TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant14Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant14TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant14Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant14TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant15Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant15TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant15Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant15TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant16Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant16TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant16Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant16TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant17Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant17TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant17Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant17TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant18Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant18TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant18Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant18TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant19Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant19TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant19Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant19TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant20Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant20TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant20Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant20TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant21Type))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant21TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant21Type?))
+                {
+                    return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentGitSourceVariant21TypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.GetDeploymentsResponseDeploymentManualProvisioningState))
                 {
                     return new global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentManualProvisioningStateJsonConverter();
@@ -25836,7 +27265,7 @@ namespace Vercel
         private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver
         {
             private readonly object _gate = new();
-            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[45];
+            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[46];
 
             public global::System.Text.Json.Serialization.Metadata.JsonTypeInfo? GetTypeInfo(
                 global::System.Type type,
@@ -25936,31 +27365,33 @@ namespace Vercel
 
                     31 => global::Vercel.PartitionOrphan0SourceGenerationContext.TypeInfoResolver,
 
-                    32 => global::Vercel.ProjectMembersSourceGenerationContext.TypeInfoResolver,
+                    32 => global::Vercel.PerimetersSourceGenerationContext.TypeInfoResolver,
 
-                    33 => global::Vercel.ProjectRoutesSourceGenerationContext.TypeInfoResolver,
+                    33 => global::Vercel.ProjectMembersSourceGenerationContext.TypeInfoResolver,
 
-                    34 => global::Vercel.ProjectsSourceGenerationContext.TypeInfoResolver,
+                    34 => global::Vercel.ProjectRoutesSourceGenerationContext.TypeInfoResolver,
 
-                    35 => global::Vercel.RollingReleaseSourceGenerationContext.TypeInfoResolver,
+                    35 => global::Vercel.ProjectsSourceGenerationContext.TypeInfoResolver,
 
-                    36 => global::Vercel.SandboxesSourceGenerationContext.TypeInfoResolver,
+                    36 => global::Vercel.RollingReleaseSourceGenerationContext.TypeInfoResolver,
 
-                    37 => global::Vercel.SecuritySourceGenerationContext.TypeInfoResolver,
+                    37 => global::Vercel.SandboxesSourceGenerationContext.TypeInfoResolver,
 
-                    38 => global::Vercel.StorageSourceGenerationContext.TypeInfoResolver,
+                    38 => global::Vercel.SecuritySourceGenerationContext.TypeInfoResolver,
 
-                    39 => global::Vercel.TeamsSourceGenerationContext.TypeInfoResolver,
+                    39 => global::Vercel.StorageSourceGenerationContext.TypeInfoResolver,
 
-                    40 => global::Vercel.UserSourceGenerationContext.TypeInfoResolver,
+                    40 => global::Vercel.TeamsSourceGenerationContext.TypeInfoResolver,
 
-                    41 => global::Vercel.VcrSourceGenerationContext.TypeInfoResolver,
+                    41 => global::Vercel.UserSourceGenerationContext.TypeInfoResolver,
 
-                    42 => global::Vercel.VercelCiSourceGenerationContext.TypeInfoResolver,
+                    42 => global::Vercel.VcrSourceGenerationContext.TypeInfoResolver,
 
-                    43 => global::Vercel.WebAnalyticsSourceGenerationContext.TypeInfoResolver,
+                    43 => global::Vercel.VercelCiSourceGenerationContext.TypeInfoResolver,
 
-                    44 => global::Vercel.WebhooksSourceGenerationContext.TypeInfoResolver,
+                    44 => global::Vercel.WebAnalyticsSourceGenerationContext.TypeInfoResolver,
+
+                    45 => global::Vercel.WebhooksSourceGenerationContext.TypeInfoResolver,
                     _ => throw new global::System.ArgumentOutOfRangeException(nameof(index)),
                 };
             }

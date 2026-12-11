@@ -1,0 +1,98 @@
+#nullable enable
+
+namespace Vercel
+{
+    public partial interface IPerimetersClient
+    {
+        /// <summary>
+        /// Roll back a perimeter<br/>
+        /// Commits a new version with the configuration of an earlier version. This endpoint is in private beta. See the [Egress Firewall documentation](https://vercel.com/docs/vercel-firewall/egress-firewall) to learn more and request access.
+        /// </summary>
+        /// <param name="perimeterId">
+        /// The perimeter ID.
+        /// </param>
+        /// <param name="previousVersion">
+        /// The version that must still be current for this mutation.
+        /// </param>
+        /// <param name="teamId">
+        /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
+        /// </param>
+        /// <param name="slug">
+        /// Example: my-team-url-slug
+        /// </param>
+        /// <param name="request"></param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <exception cref="global::Vercel.ApiException"></exception>
+        global::System.Threading.Tasks.Task<global::Vercel.Perimeter> RollbackPerimeterAsync(
+            string perimeterId,
+            int previousVersion,
+
+            global::Vercel.RollbackPerimeterRequest request,
+            string? teamId = default,
+            string? slug = default,
+            global::Vercel.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Roll back a perimeter<br/>
+        /// Commits a new version with the configuration of an earlier version. This endpoint is in private beta. See the [Egress Firewall documentation](https://vercel.com/docs/vercel-firewall/egress-firewall) to learn more and request access.
+        /// </summary>
+        /// <param name="perimeterId">
+        /// The perimeter ID.
+        /// </param>
+        /// <param name="previousVersion">
+        /// The version that must still be current for this mutation.
+        /// </param>
+        /// <param name="teamId">
+        /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
+        /// </param>
+        /// <param name="slug">
+        /// Example: my-team-url-slug
+        /// </param>
+        /// <param name="request"></param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <exception cref="global::Vercel.ApiException"></exception>
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.Perimeter>> RollbackPerimeterAsResponseAsync(
+            string perimeterId,
+            int previousVersion,
+
+            global::Vercel.RollbackPerimeterRequest request,
+            string? teamId = default,
+            string? slug = default,
+            global::Vercel.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Roll back a perimeter<br/>
+        /// Commits a new version with the configuration of an earlier version. This endpoint is in private beta. See the [Egress Firewall documentation](https://vercel.com/docs/vercel-firewall/egress-firewall) to learn more and request access.
+        /// </summary>
+        /// <param name="perimeterId">
+        /// The perimeter ID.
+        /// </param>
+        /// <param name="previousVersion">
+        /// The version that must still be current for this mutation.
+        /// </param>
+        /// <param name="teamId">
+        /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
+        /// </param>
+        /// <param name="slug">
+        /// Example: my-team-url-slug
+        /// </param>
+        /// <param name="sourceVersion"></param>
+        /// <param name="description">
+        /// A description of the change.
+        /// </param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <exception cref="global::System.InvalidOperationException"></exception>
+        global::System.Threading.Tasks.Task<global::Vercel.Perimeter> RollbackPerimeterAsync(
+            string perimeterId,
+            int previousVersion,
+            int sourceVersion,
+            string? teamId = default,
+            string? slug = default,
+            string? description = default,
+            global::Vercel.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default);
+    }
+}

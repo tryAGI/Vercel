@@ -58,7 +58,6 @@ namespace Vercel
         /// </param>
         /// <param name="networkPolicy"></param>
         /// <param name="architecture">
-        /// CPU architecture. Inherits a snapshot or single image manifest when omitted. Image indexes default to amd64. Must match the source. ARM64 creation requires API v3 or v4 without runtime and team access.<br/>
         /// Example: arm64
         /// </param>
         /// <param name="resources">
@@ -66,6 +65,9 @@ namespace Vercel
         /// </param>
         /// <param name="source">
         /// The source from which to initialize the sandbox filesystem. Can be a Git repository, a tarball URL, or an existing snapshot.
+        /// </param>
+        /// <param name="credentials">
+        /// Managed credentials to provision for the sandbox.
         /// </param>
         /// <param name="projectId">
         /// The target project slug or ID in which the sandbox will be assigned to.<br/>
@@ -114,6 +116,10 @@ namespace Vercel
         /// Default snapshot expiration time in milliseconds. Defaults to 7 days. Set to 0 to disable expiration. When set, this value is used as the default expiration for all snapshots created for this sandbox.<br/>
         /// Example: 604800000
         /// </param>
+        /// <param name="expiryNotificationLeadTime">
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. It affects only that webhook. When a deadline is closer than the lead time, the webhook is sent right away: at the start of a session whose timeout is shorter, and after each extension that leaves the deadline within the lead time. Defaults to 1 minute. Takes effect from the next session.<br/>
+        /// Example: 300000
+        /// </param>
         /// <param name="keepLastSnapshots">
         /// Protect the N most recent snapshots with different expiration/deletion behavior. Persistent sandboxes default to keeping only the last snapshot (evicted snapshots are deleted). Set to null to disable the limit.
         /// </param>
@@ -131,6 +137,7 @@ namespace Vercel
             global::Vercel.CreateSandboxesV4RequestArchitecture? architecture = default,
             global::Vercel.CreateSandboxesV4RequestResources? resources = default,
             global::Vercel.OneOf<global::Vercel.CreateSandboxesV4RequestSourceVariant1, global::Vercel.CreateSandboxesV4RequestSourceVariant2, global::Vercel.CreateSandboxesV4RequestSourceVariant3>? source = default,
+            global::Vercel.CreateSandboxesV4RequestCredentials? credentials = default,
             string? projectId = default,
             global::System.Collections.Generic.IList<int>? ports = default,
             string? image = default,
@@ -143,6 +150,7 @@ namespace Vercel
             string? name = default,
             bool? persistent = default,
             global::Vercel.OneOf<object, int?>? snapshotExpiration = default,
+            int? expiryNotificationLeadTime = default,
             global::Vercel.OneOf<string, global::Vercel.CreateSandboxesV4RequestKeepLastSnapshots>? keepLastSnapshots = default,
             global::System.Collections.Generic.Dictionary<string, string>? tags = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,

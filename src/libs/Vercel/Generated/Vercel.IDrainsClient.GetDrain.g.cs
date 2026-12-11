@@ -6,9 +6,12 @@ namespace Vercel
     {
         /// <summary>
         /// Find a Drain by id<br/>
-        /// Get the information for a specific Drain by passing the drain id in the URL.
+        /// Get the information for a specific Drain by passing the drain id in the URL. Endpoint and header values of a drain connected to a Marketplace store are masked for every caller.
         /// </summary>
         /// <param name="id"></param>
+        /// <param name="includeMetadata">
+        /// Default Value: false
+        /// </param>
         /// <param name="includeDeliveryStats">
         /// Include `deliveryStats` with the delivery health of the drain over the last 24 hours. Ignored for teams without drain delivery metrics.<br/>
         /// Default Value: false
@@ -22,8 +25,9 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedab96da75e8212e8f> GetDrainAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShared57a368271f301217> GetDrainAsync(
             string id,
+            bool? includeMetadata = default,
             bool? includeDeliveryStats = default,
             string? teamId = default,
             string? slug = default,
@@ -31,9 +35,12 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Find a Drain by id<br/>
-        /// Get the information for a specific Drain by passing the drain id in the URL.
+        /// Get the information for a specific Drain by passing the drain id in the URL. Endpoint and header values of a drain connected to a Marketplace store are masked for every caller.
         /// </summary>
         /// <param name="id"></param>
+        /// <param name="includeMetadata">
+        /// Default Value: false
+        /// </param>
         /// <param name="includeDeliveryStats">
         /// Include `deliveryStats` with the delivery health of the drain over the last 24 hours. Ignored for teams without drain delivery metrics.<br/>
         /// Default Value: false
@@ -47,8 +54,9 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKSharedab96da75e8212e8f>> GetDrainAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShared57a368271f301217>> GetDrainAsResponseAsync(
             string id,
+            bool? includeMetadata = default,
             bool? includeDeliveryStats = default,
             string? teamId = default,
             string? slug = default,

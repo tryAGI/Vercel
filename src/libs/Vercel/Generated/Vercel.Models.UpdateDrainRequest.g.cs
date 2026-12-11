@@ -44,8 +44,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("delivery")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateDrainRequestDeliveryVariant1, global::Vercel.UpdateDrainRequestDeliveryVariant2, global::Vercel.UpdateDrainRequestDeliveryVariant3>))]
-        public global::Vercel.OneOf<global::Vercel.UpdateDrainRequestDeliveryVariant1, global::Vercel.UpdateDrainRequestDeliveryVariant2, global::Vercel.UpdateDrainRequestDeliveryVariant3>? Delivery { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKSharedb752ff3299ecdcf8JsonConverter))]
+        public global::Vercel.AutoSDKSharedb752ff3299ecdcf8? Delivery { get; set; }
 
         /// <summary>
         ///
@@ -74,6 +74,12 @@ namespace Vercel
         public global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>? Source { get; set; }
 
         /// <summary>
+        /// Whether Vercel may pause the drain when most of its deliveries keep failing for 3 days. Defaults to `true`. Failure emails are sent either way.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("enableAutoPause")]
+        public bool? EnableAutoPause { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -92,6 +98,9 @@ namespace Vercel
         /// <param name="transforms"></param>
         /// <param name="status"></param>
         /// <param name="source"></param>
+        /// <param name="enableAutoPause">
+        /// Whether Vercel may pause the drain when most of its deliveries keep failing for 3 days. Defaults to `true`. Failure emails are sent either way.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -101,11 +110,12 @@ namespace Vercel
             global::System.Collections.Generic.IList<string>? projectIds,
             global::Vercel.OneOf<string, global::Vercel.UpdateDrainRequestFilter>? filter,
             global::System.Collections.Generic.Dictionary<string, global::Vercel.UpdateDrainRequestSchemas2>? schemas,
-            global::Vercel.OneOf<global::Vercel.UpdateDrainRequestDeliveryVariant1, global::Vercel.UpdateDrainRequestDeliveryVariant2, global::Vercel.UpdateDrainRequestDeliveryVariant3>? delivery,
+            global::Vercel.AutoSDKSharedb752ff3299ecdcf8? delivery,
             global::System.Collections.Generic.IList<global::Vercel.UpdateDrainRequestSamplingItem>? sampling,
             global::System.Collections.Generic.IList<global::Vercel.UpdateDrainRequestTransform>? transforms,
             global::Vercel.UpdateDrainRequestStatus? status,
-            global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>? source)
+            global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>? source,
+            bool? enableAutoPause)
         {
             this.Name = name;
             this.Projects = projects;
@@ -117,6 +127,7 @@ namespace Vercel
             this.Transforms = transforms;
             this.Status = status;
             this.Source = source;
+            this.EnableAutoPause = enableAutoPause;
         }
 
         /// <summary>

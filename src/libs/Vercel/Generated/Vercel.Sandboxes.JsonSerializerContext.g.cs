@@ -29,6 +29,7 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionArchitecture), TypeInfoPropertyName = "SessionArchitecture2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionNetworkTransfer))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionStatus), TypeInfoPropertyName = "SessionStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionStopReason), TypeInfoPropertyName = "SessionStopReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionWorkloadType), TypeInfoPropertyName = "SessionWorkloadType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.Snapshot))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SnapshotArchitecture), TypeInfoPropertyName = "SnapshotArchitecture2")]
@@ -112,21 +113,22 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListSessionCommandsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.SessionCommand>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.RunSessionCommandResponseVariant1, global::Vercel.RunSessionCommandResponseVariant2>), TypeInfoPropertyName = "OneOfRunSessionCommandResponseVariant1RunSessionCommandResponseVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.RunSessionCommandResponseVariant1, global::Vercel.RunSessionCommandResponseVariant2, global::Vercel.RunSessionCommandResponseVariant3>), TypeInfoPropertyName = "OneOfRunSessionCommandResponseVariant1RunSessionCommandResponseVariant2RunSessionCommandResponseVariant32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant1Data))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode), TypeInfoPropertyName = "RunSessionCommandResponseVariant1DataCode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage), TypeInfoPropertyName = "RunSessionCommandResponseVariant1DataMessage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant3Data))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode), TypeInfoPropertyName = "RunSessionCommandResponseVariant3DataCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage), TypeInfoPropertyName = "RunSessionCommandResponseVariant3DataMessage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.KillSessionCommandResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.WriteSessionCommandStdinResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.GetSessionCommandLogsResponseVariant1, global::Vercel.GetSessionCommandLogsResponseVariant2>), TypeInfoPropertyName = "OneOfGetSessionCommandLogsResponseVariant1GetSessionCommandLogsResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant1Data))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode), TypeInfoPropertyName = "GetSessionCommandLogsResponseVariant1DataCode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage), TypeInfoPropertyName = "GetSessionCommandLogsResponseVariant1DataMessage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant2Data))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode), TypeInfoPropertyName = "GetSessionCommandLogsResponseVariant2DataCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage), TypeInfoPropertyName = "GetSessionCommandLogsResponseVariant2DataMessage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.StopSessionResponseVariant1, global::Vercel.StopSessionResponseVariant2>), TypeInfoPropertyName = "OneOfStopSessionResponseVariant1StopSessionResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.StopSessionResponseVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.StopSessionResponseVariant2))]
@@ -138,10 +140,13 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateSandboxesSessionsBySessionIdSnapshotV3Response))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateSandboxesByNameForkV3Response))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateSandboxesV4Response))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SandboxNetworkPolicyMode?), TypeInfoPropertyName = "NullableSandboxNetworkPolicyMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionArchitecture?), TypeInfoPropertyName = "NullableSessionArchitecture2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionStatus?), TypeInfoPropertyName = "NullableSessionStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionStopReason?), TypeInfoPropertyName = "NullableSessionStopReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SessionWorkloadType?), TypeInfoPropertyName = "NullableSessionWorkloadType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SnapshotArchitecture?), TypeInfoPropertyName = "NullableSnapshotArchitecture2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SnapshotCreationMethod?), TypeInfoPropertyName = "NullableSnapshotCreationMethod2")]
@@ -162,12 +167,12 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<object, global::Vercel.ListSessionSnapshotsResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfObjectListSessionSnapshotsResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<object, global::Vercel.ListSessionsResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfObjectListSessionsResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.UpdateSandboxResponseVariant1, global::Vercel.UpdateSandboxResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfUpdateSandboxResponseVariant1UpdateSandboxResponseVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.RunSessionCommandResponseVariant1, global::Vercel.RunSessionCommandResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfRunSessionCommandResponseVariant1RunSessionCommandResponseVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode?), TypeInfoPropertyName = "NullableRunSessionCommandResponseVariant1DataCode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage?), TypeInfoPropertyName = "NullableRunSessionCommandResponseVariant1DataMessage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.RunSessionCommandResponseVariant1, global::Vercel.RunSessionCommandResponseVariant2, global::Vercel.RunSessionCommandResponseVariant3>?), TypeInfoPropertyName = "NullableOneOfRunSessionCommandResponseVariant1RunSessionCommandResponseVariant2RunSessionCommandResponseVariant32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode?), TypeInfoPropertyName = "NullableRunSessionCommandResponseVariant3DataCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage?), TypeInfoPropertyName = "NullableRunSessionCommandResponseVariant3DataMessage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.GetSessionCommandLogsResponseVariant1, global::Vercel.GetSessionCommandLogsResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfGetSessionCommandLogsResponseVariant1GetSessionCommandLogsResponseVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode?), TypeInfoPropertyName = "NullableGetSessionCommandLogsResponseVariant1DataCode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage?), TypeInfoPropertyName = "NullableGetSessionCommandLogsResponseVariant1DataMessage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode?), TypeInfoPropertyName = "NullableGetSessionCommandLogsResponseVariant2DataCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage?), TypeInfoPropertyName = "NullableGetSessionCommandLogsResponseVariant2DataMessage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.StopSessionResponseVariant1, global::Vercel.StopSessionResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfStopSessionResponseVariant1StopSessionResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.SandboxForwardRule>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.SandboxInjectionRule>))]
@@ -235,7 +240,7 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.ListSessionSnapshotsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.ListSessionsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateSandboxResponseVariant1, global::Vercel.UpdateSandboxResponseVariant2>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.RunSessionCommandResponseVariant1, global::Vercel.RunSessionCommandResponseVariant2>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.RunSessionCommandResponseVariant1, global::Vercel.RunSessionCommandResponseVariant2, global::Vercel.RunSessionCommandResponseVariant3>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetSessionCommandLogsResponseVariant1, global::Vercel.GetSessionCommandLogsResponseVariant2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.StopSessionResponseVariant1, global::Vercel.StopSessionResponseVariant2>());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
@@ -270,6 +275,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.SessionStatus)
 
                     || typeToConvert == typeof(global::Vercel.SessionStatus?)
+
+                    || typeToConvert == typeof(global::Vercel.SessionStopReason)
+
+                    || typeToConvert == typeof(global::Vercel.SessionStopReason?)
 
                     || typeToConvert == typeof(global::Vercel.SessionWorkloadType)
 
@@ -331,21 +340,21 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.GetSessionCommandWait?)
 
-                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode)
+                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode)
 
-                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode?)
+                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode?)
 
-                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage)
+                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage)
 
-                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage?)
+                    || typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage?)
 
-                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode)
+                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode)
 
-                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode?)
+                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode?)
 
-                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage)
+                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage)
 
-                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage?);
+                    || typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -380,6 +389,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.SessionStatus?))
                 {
                     return new global::Vercel.JsonConverters.SessionStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SessionStopReason))
+                {
+                    return new global::Vercel.JsonConverters.SessionStopReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SessionStopReason?))
+                {
+                    return new global::Vercel.JsonConverters.SessionStopReasonNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.SessionWorkloadType))
@@ -532,44 +551,44 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.GetSessionCommandWaitNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode))
+                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode))
                 {
-                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant1DataCodeJsonConverter();
+                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant3DataCodeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataCode?))
+                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataCode?))
                 {
-                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant1DataCodeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant3DataCodeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage))
+                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage))
                 {
-                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant1DataMessageJsonConverter();
+                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant3DataMessageJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant1DataMessage?))
+                if (typeToConvert == typeof(global::Vercel.RunSessionCommandResponseVariant3DataMessage?))
                 {
-                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant1DataMessageNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.RunSessionCommandResponseVariant3DataMessageNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode))
+                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode))
                 {
-                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant1DataCodeJsonConverter();
+                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant2DataCodeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataCode?))
+                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataCode?))
                 {
-                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant1DataCodeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant2DataCodeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage))
+                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage))
                 {
-                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant1DataMessageJsonConverter();
+                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant2DataMessageJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant1DataMessage?))
+                if (typeToConvert == typeof(global::Vercel.GetSessionCommandLogsResponseVariant2DataMessage?))
                 {
-                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant1DataMessageNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.GetSessionCommandLogsResponseVariant2DataMessageNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
