@@ -198,6 +198,11 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        public PerimetersClient Perimeters { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
         public ProjectMembersClient ProjectMembers { get; }
 
         /// <summary>

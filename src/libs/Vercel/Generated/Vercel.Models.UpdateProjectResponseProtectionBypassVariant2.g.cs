@@ -4,10 +4,17 @@
 namespace Vercel
 {
     /// <summary>
-    ///
+    /// A bypass a first-party Vercel App holds for itself, when it acts as itself rather than for a user. Vercel Apps have no installation to key the bypass to, as integrations do, so the app is the owner.
     /// </summary>
     public sealed partial class UpdateProjectResponseProtectionBypassVariant2
     {
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("appId")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string AppId { get; set; }
+
         /// <summary>
         ///
         /// </summary>
@@ -21,18 +28,6 @@ namespace Vercel
         [global::System.Text.Json.Serialization.JsonPropertyName("createdBy")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string CreatedBy { get; set; }
-
-        /// <summary>
-        /// When there was only one bypass, it was automatically set as an env var on deployments. With multiple bypasses, there is always one bypass that is selected as the default, and gets set as an env var on deployments. As this is a new field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one must be the env var.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("isEnvVar")]
-        public bool? IsEnvVar { get; set; }
-
-        /// <summary>
-        /// Optional note about the bypass to be displayed in the UI
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("note")]
-        public string? Note { get; set; }
 
         /// <summary>
         ///
@@ -50,29 +45,22 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="UpdateProjectResponseProtectionBypassVariant2" /> class.
         /// </summary>
+        /// <param name="appId"></param>
         /// <param name="createdAt"></param>
         /// <param name="createdBy"></param>
-        /// <param name="isEnvVar">
-        /// When there was only one bypass, it was automatically set as an env var on deployments. With multiple bypasses, there is always one bypass that is selected as the default, and gets set as an env var on deployments. As this is a new field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one must be the env var.
-        /// </param>
-        /// <param name="note">
-        /// Optional note about the bypass to be displayed in the UI
-        /// </param>
         /// <param name="scope"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateProjectResponseProtectionBypassVariant2(
+            string appId,
             double createdAt,
             string createdBy,
-            bool? isEnvVar,
-            string? note,
             global::Vercel.UpdateProjectResponseProtectionBypassVariant2Scope scope)
         {
+            this.AppId = appId ?? throw new global::System.ArgumentNullException(nameof(appId));
             this.CreatedAt = createdAt;
             this.CreatedBy = createdBy ?? throw new global::System.ArgumentNullException(nameof(createdBy));
-            this.IsEnvVar = isEnvVar;
-            this.Note = note;
             this.Scope = scope;
         }
 

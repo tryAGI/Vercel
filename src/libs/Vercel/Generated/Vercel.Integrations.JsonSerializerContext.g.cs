@@ -26,6 +26,7 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant1HiddenEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant1HiddenEnum2?>), TypeInfoPropertyName = "AutoSDKSharedfc279ab2bedb9f61UiOptionVariant1HiddenEnum2_1278df6090077ba4")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3DisabledEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3DisabledEnum2?>), TypeInfoPropertyName = "AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3DisabledEnum2_f2795e77065ee99e")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum2?>), TypeInfoPropertyName = "AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum2_bc34efc0e21d0258")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<object, global::Vercel.SearchRepoResponseVariant2, global::Vercel.SearchRepoResponseVariant3, global::Vercel.SearchRepoResponseVariant4, global::Vercel.SearchRepoResponseVariant5, global::Vercel.SearchRepoResponseVariant6>), TypeInfoPropertyName = "SearchRepoResponseVariant6_f3f01e3942a41e15")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant1DisabledEnum, bool?, global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant1DisabledEnum2?>?), TypeInfoPropertyName = "AutoSDKShared0603220ab3785539UiOptionVariant1DisabledEnum2_8bc4ec3e37cef769")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant1HiddenEnum, bool?, global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant1HiddenEnum2?>?), TypeInfoPropertyName = "AutoSDKShared0603220ab3785539UiOptionVariant1HiddenEnum2_e31ac7abfc872de4")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant3DisabledEnum, bool?, global::Vercel.AutoSDKShared0603220ab3785539UiOptionVariant3DisabledEnum2?>?), TypeInfoPropertyName = "AutoSDKShared0603220ab3785539UiOptionVariant3DisabledEnum2_437bce1b9456c718")]
@@ -60,6 +61,7 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant1HiddenEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant1HiddenEnum2?>?), TypeInfoPropertyName = "AutoSDKSharedfc279ab2bedb9f61UiOptionVariant1HiddenEnum2_ec17421d8c230a2a")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3DisabledEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3DisabledEnum2?>?), TypeInfoPropertyName = "AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3DisabledEnum2_b15a4c0b93f89f0e")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum2?>?), TypeInfoPropertyName = "AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum2_f9b4828d946d8aa1")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<object, global::Vercel.SearchRepoResponseVariant2, global::Vercel.SearchRepoResponseVariant3, global::Vercel.SearchRepoResponseVariant4, global::Vercel.SearchRepoResponseVariant5, global::Vercel.SearchRepoResponseVariant6>?), TypeInfoPropertyName = "SearchRepoResponseVariant6_1d5971d0d6418ca8")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<object>), TypeInfoPropertyName = "SystemCollectionsGeneric_ObjectList")]
@@ -315,6 +317,7 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AnyOf<global::Vercel.EnvVarEnvironments?, string>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AnyOf<global::Vercel.EnvVarEnvironments?, string>), TypeInfoPropertyName = "AnyOfEnvVarEnvironmentsString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.EnvVarEnvironments), TypeInfoPropertyName = "EnvVarEnvironments2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ResolveConfigurationRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateIntegrationStoreDirectRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GitNamespacesProvider), TypeInfoPropertyName = "GitNamespacesProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoProvider), TypeInfoPropertyName = "SearchRepoProvider2")]
@@ -324,7 +327,6 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GitNamespacesResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GitNamespacesResponseItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GitNamespacesResponseItemViewer))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<object, global::Vercel.SearchRepoResponseVariant2, global::Vercel.SearchRepoResponseVariant3, global::Vercel.SearchRepoResponseVariant4>), TypeInfoPropertyName = "OneOfObjectSearchRepoResponseVariant2SearchRepoResponseVariant3SearchRepoResponseVariant42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant2Error))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant2ErrorCode), TypeInfoPropertyName = "SearchRepoResponseVariant2ErrorCode2")]
@@ -336,13 +338,24 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant3RepoOwnerType), TypeInfoPropertyName = "SearchRepoResponseVariant3RepoOwnerType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant3RepoProvider), TypeInfoPropertyName = "SearchRepoResponseVariant3RepoProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4GitAccount))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider), TypeInfoPropertyName = "SearchRepoResponseVariant4GitAccountProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.SearchRepoResponseVariant4Repo>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4Repo))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4RepoOwner))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType), TypeInfoPropertyName = "SearchRepoResponseVariant4RepoOwnerType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider), TypeInfoPropertyName = "SearchRepoResponseVariant4RepoProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4Error))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode), TypeInfoPropertyName = "SearchRepoResponseVariant4ErrorCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5GitAccount))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider), TypeInfoPropertyName = "SearchRepoResponseVariant5GitAccountProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.SearchRepoResponseVariant5Repo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5Repo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5RepoOwner))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType), TypeInfoPropertyName = "SearchRepoResponseVariant5RepoOwnerType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider), TypeInfoPropertyName = "SearchRepoResponseVariant5RepoProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6GitAccount))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider), TypeInfoPropertyName = "SearchRepoResponseVariant6GitAccountProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.SearchRepoResponseVariant6Repo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6Repo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6RepoOwner))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType), TypeInfoPropertyName = "SearchRepoResponseVariant6RepoOwnerType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider), TypeInfoPropertyName = "SearchRepoResponseVariant6RepoProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetBillingPlansResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.GetBillingPlansResponsePlan>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetBillingPlansResponsePlan))]
@@ -372,6 +385,7 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationsResponseVariant2ItemSource), TypeInfoPropertyName = "GetConfigurationsResponseVariant2ItemSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationsResponseVariant2ItemStatus), TypeInfoPropertyName = "GetConfigurationsResponseVariant2ItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationsResponseVariant2ItemType), TypeInfoPropertyName = "GetConfigurationsResponseVariant2ItemType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ResolveConfigurationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.GetConfigurationResponseVariant1, global::Vercel.GetConfigurationResponseVariant2>), TypeInfoPropertyName = "OneOfGetConfigurationResponseVariant1GetConfigurationResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationResponseVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationResponseVariant1DisabledReason), TypeInfoPropertyName = "GetConfigurationResponseVariant1DisabledReason2")]
@@ -390,6 +404,8 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationResponseVariant2Type), TypeInfoPropertyName = "GetConfigurationResponseVariant2Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationProductsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateIntegrationStoreDirectResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared0603220ab3785539Type?), TypeInfoPropertyName = "NullableAutoSDKShared0603220ab3785539Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared0603220ab3785539UiControl?), TypeInfoPropertyName = "NullableAutoSDKShared0603220ab3785539UiControl2")]
@@ -516,13 +532,16 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetBillingPlansSource?), TypeInfoPropertyName = "NullableGetBillingPlansSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationsView?), TypeInfoPropertyName = "NullableGetConfigurationsView2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetConfigurationsInstallationType?), TypeInfoPropertyName = "NullableGetConfigurationsInstallationType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<object, global::Vercel.SearchRepoResponseVariant2, global::Vercel.SearchRepoResponseVariant3, global::Vercel.SearchRepoResponseVariant4>?), TypeInfoPropertyName = "NullableOneOfObjectSearchRepoResponseVariant2SearchRepoResponseVariant3SearchRepoResponseVariant42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant2ErrorCode?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant2ErrorCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant3RepoOwnerType?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant3RepoOwnerType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant3RepoProvider?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant3RepoProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant4GitAccountProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant4RepoOwnerType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant4RepoProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant4ErrorCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant5GitAccountProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant5RepoOwnerType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant5RepoProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant6GitAccountProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant6RepoOwnerType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider?), TypeInfoPropertyName = "NullableSearchRepoResponseVariant6RepoProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetBillingPlansResponsePlanScope?), TypeInfoPropertyName = "NullableGetBillingPlansResponsePlanScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetBillingPlansResponsePlanType?), TypeInfoPropertyName = "NullableGetBillingPlansResponsePlanType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetConfigurationsResponseVariant1Item>, global::System.Collections.Generic.IList<global::Vercel.GetConfigurationsResponseVariant2Item>>?), TypeInfoPropertyName = "NullableOneOfIListGetConfigurationsResponseVariant1ItemIListGetConfigurationsResponseVariant2Item2")]
@@ -560,7 +579,8 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AnyOf<global::Vercel.EnvVarEnvironments?, string>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GitNamespacesResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.SearchRepoResponseVariant3Repo>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.SearchRepoResponseVariant4Repo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.SearchRepoResponseVariant5Repo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.SearchRepoResponseVariant6Repo>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetBillingPlansResponsePlan>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetBillingPlansResponsePlanDetail>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetBillingPlansResponsePlanHighlightedDetail>))]
@@ -688,7 +708,7 @@ namespace Vercel
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiOptionVariant3HiddenEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiReadOnlyEnum, bool?, global::Vercel.AutoSDKSharedfc279ab2bedb9f61UiReadOnlyEnum2?>());
             options.Converters.Add(new global::Vercel.JsonConverters.AnyOfJsonConverter<global::Vercel.EnvVarEnvironments?, string>());
-            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.SearchRepoResponseVariant2, global::Vercel.SearchRepoResponseVariant3, global::Vercel.SearchRepoResponseVariant4>());
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<object, global::Vercel.SearchRepoResponseVariant2, global::Vercel.SearchRepoResponseVariant3, global::Vercel.SearchRepoResponseVariant4, global::Vercel.SearchRepoResponseVariant5, global::Vercel.SearchRepoResponseVariant6>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.GetConfigurationsResponseVariant1Item>, global::System.Collections.Generic.IList<global::Vercel.GetConfigurationsResponseVariant2Item>>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetConfigurationResponseVariant1, global::Vercel.GetConfigurationResponseVariant2>());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
@@ -1076,17 +1096,33 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant3RepoProvider?)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider?)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode?)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType?)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider?)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType)
 
-                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider?)
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType?)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider?)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider?)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType?)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider)
+
+                    || typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider?)
 
                     || typeToConvert == typeof(global::Vercel.GetBillingPlansResponsePlanScope)
 
@@ -2103,34 +2139,74 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.SearchRepoResponseVariant3RepoProviderNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4GitAccountProviderJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4ErrorCodeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4GitAccountProvider?))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4ErrorCode?))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4GitAccountProviderNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4ErrorCodeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4RepoOwnerTypeJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5GitAccountProviderJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoOwnerType?))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5GitAccountProvider?))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4RepoOwnerTypeNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5GitAccountProviderNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4RepoProviderJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5RepoOwnerTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant4RepoProvider?))
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoOwnerType?))
                 {
-                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant4RepoProviderNullableJsonConverter();
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5RepoOwnerTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5RepoProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant5RepoProvider?))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant5RepoProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6GitAccountProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6GitAccountProvider?))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6GitAccountProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6RepoOwnerTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoOwnerType?))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6RepoOwnerTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6RepoProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.SearchRepoResponseVariant6RepoProvider?))
+                {
+                    return new global::Vercel.JsonConverters.SearchRepoResponseVariant6RepoProviderNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.GetBillingPlansResponsePlanScope))

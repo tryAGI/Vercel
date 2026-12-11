@@ -9,7 +9,7 @@ namespace Vercel
         /// Update an organization's slug, name, or avatar. Upload avatar images through the existing files API before setting their hash. The organization avatar is independent of the root team's avatar. This endpoint is in private beta. Contact your Vercel account team for access.
         /// </summary>
         /// <param name="organizationId">
-        /// The ID of the organization to update.
+        /// The ID or slug of the organization.
         /// </param>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -26,7 +26,7 @@ namespace Vercel
         /// Update an organization's slug, name, or avatar. Upload avatar images through the existing files API before setting their hash. The organization avatar is independent of the root team's avatar. This endpoint is in private beta. Contact your Vercel account team for access.
         /// </summary>
         /// <param name="organizationId">
-        /// The ID of the organization to update.
+        /// The ID or slug of the organization.
         /// </param>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -43,7 +43,7 @@ namespace Vercel
         /// Update an organization's slug, name, or avatar. Upload avatar images through the existing files API before setting their hash. The organization avatar is independent of the root team's avatar. This endpoint is in private beta. Contact your Vercel account team for access.
         /// </summary>
         /// <param name="organizationId">
-        /// The ID of the organization to update.
+        /// The ID or slug of the organization.
         /// </param>
         /// <param name="avatar">
         /// The hash value of an uploaded image, or `null` to clear the organization avatar. Omit to leave it unchanged.

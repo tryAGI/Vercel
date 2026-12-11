@@ -12,20 +12,20 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("active")]
-        public global::Vercel.AutoSDKSharedb4cb9cbf2561e851? Active { get; set; }
+        public global::Vercel.AutoSDKShared81b28f40f77f376c? Active { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("draft")]
-        public global::Vercel.AutoSDKSharedb4cb9cbf2561e851? Draft { get; set; }
+        public global::Vercel.AutoSDKShared81b28f40f77f376c? Draft { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("versions")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared6ed60ada20c5170a> Versions { get; set; }
+        public required global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedd7a4595290a1a84d> Versions { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -43,9 +43,9 @@ namespace Vercel
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public GetSecurityFirewallConfigResponse(
-            global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared6ed60ada20c5170a> versions,
-            global::Vercel.AutoSDKSharedb4cb9cbf2561e851? active,
-            global::Vercel.AutoSDKSharedb4cb9cbf2561e851? draft)
+            global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedd7a4595290a1a84d> versions,
+            global::Vercel.AutoSDKShared81b28f40f77f376c? active,
+            global::Vercel.AutoSDKShared81b28f40f77f376c? draft)
         {
             this.Active = active;
             this.Draft = draft;

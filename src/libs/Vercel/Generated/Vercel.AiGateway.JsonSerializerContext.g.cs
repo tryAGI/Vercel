@@ -39,20 +39,36 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AiGatewayBudget>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetListDefaultCoveredCounts))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetDefault))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AiGatewayBudgetDefaultAppliesToItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem), TypeInfoPropertyName = "AiGatewayBudgetDefaultAppliesToItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetDefaultRefreshPeriod), TypeInfoPropertyName = "AiGatewayBudgetDefaultRefreshPeriod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetDefaultScopeType), TypeInfoPropertyName = "AiGatewayBudgetDefaultScopeType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetDefaultList))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.AiGatewayBudgetDefault>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.OneOf<string, global::Vercel.AutoSDKShared288a9d17673d8a52Item2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<string, global::Vercel.AutoSDKShared288a9d17673d8a52Item2>), TypeInfoPropertyName = "OneOfStringAutoSDKShared288a9d17673d8a52Item22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AutoSDKShared288a9d17673d8a52Item2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAiGatewayByokCredentialRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.CreateAiGatewayByokCredentialRequestMapping>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAiGatewayByokCredentialRequestMapping))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateAiGatewayByokCredentialRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAiGatewayVirtualModelConfigRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateAiGatewayVirtualModelConfigBySlugRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAiGatewayRuleRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAiGatewayRuleRequestType), TypeInfoPropertyName = "CreateAiGatewayRuleRequestType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAiGatewayRuleRequestMatch))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAiGatewayRuleRequestAction))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateAiGatewayRuleRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateAiGatewayRuleRequestAction))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetRequestScopeType), TypeInfoPropertyName = "UpsertAiGatewayBudgetRequestScopeType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetRequestRefreshPeriod), TypeInfoPropertyName = "UpsertAiGatewayBudgetRequestRefreshPeriod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestScopeType), TypeInfoPropertyName = "UpsertAiGatewayBudgetDefaultRequestScopeType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestRefreshPeriod), TypeInfoPropertyName = "UpsertAiGatewayBudgetDefaultRequestRefreshPeriod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem), TypeInfoPropertyName = "UpsertAiGatewayBudgetDefaultRequestAppliesToItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateApiKeyQuotaRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateApiKeyQuotaRequestRefreshPeriod), TypeInfoPropertyName = "UpdateApiKeyQuotaRequestRefreshPeriod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListAiGatewayByokCredentialsIncludeDeleted), TypeInfoPropertyName = "ListAiGatewayByokCredentialsIncludeDeleted2")]
@@ -80,18 +96,24 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateApiKeyQuotaResponse4))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateApiKeyQuotaResponseError2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateApiKeyQuotaResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayRuleType?), TypeInfoPropertyName = "NullableAiGatewayRuleType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayRuleListItemType?), TypeInfoPropertyName = "NullableAiGatewayRuleListItemType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetRefreshPeriod?), TypeInfoPropertyName = "NullableAiGatewayBudgetRefreshPeriod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetScopeType?), TypeInfoPropertyName = "NullableAiGatewayBudgetScopeType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetSource?), TypeInfoPropertyName = "NullableAiGatewayBudgetSource2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem?), TypeInfoPropertyName = "NullableAiGatewayBudgetDefaultAppliesToItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetDefaultRefreshPeriod?), TypeInfoPropertyName = "NullableAiGatewayBudgetDefaultRefreshPeriod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AiGatewayBudgetDefaultScopeType?), TypeInfoPropertyName = "NullableAiGatewayBudgetDefaultScopeType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<string, global::Vercel.AutoSDKShared288a9d17673d8a52Item2>?), TypeInfoPropertyName = "NullableOneOfStringAutoSDKShared288a9d17673d8a52Item22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAiGatewayRuleRequestType?), TypeInfoPropertyName = "NullableCreateAiGatewayRuleRequestType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetRequestScopeType?), TypeInfoPropertyName = "NullableUpsertAiGatewayBudgetRequestScopeType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetRequestRefreshPeriod?), TypeInfoPropertyName = "NullableUpsertAiGatewayBudgetRequestRefreshPeriod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestScopeType?), TypeInfoPropertyName = "NullableUpsertAiGatewayBudgetDefaultRequestScopeType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestRefreshPeriod?), TypeInfoPropertyName = "NullableUpsertAiGatewayBudgetDefaultRequestRefreshPeriod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem?), TypeInfoPropertyName = "NullableUpsertAiGatewayBudgetDefaultRequestAppliesToItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateApiKeyQuotaRequestRefreshPeriod?), TypeInfoPropertyName = "NullableUpdateApiKeyQuotaRequestRefreshPeriod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListAiGatewayByokCredentialsIncludeDeleted?), TypeInfoPropertyName = "NullableListAiGatewayByokCredentialsIncludeDeleted2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListAiGatewayByokCredentialsDecrypt?), TypeInfoPropertyName = "NullableListAiGatewayByokCredentialsDecrypt2")]
@@ -106,8 +128,11 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AiGatewayVirtualModelConfig>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AiGatewayRuleListItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AiGatewayBudget>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AiGatewayBudgetDefaultAppliesToItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.AiGatewayBudgetDefault>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.OneOf<string, global::Vercel.AutoSDKShared288a9d17673d8a52Item2>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.CreateAiGatewayByokCredentialRequestMapping>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.ListAiGatewayByokCredentialsResponseCredential>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.ListAiGatewayByokCredentialsResponseCredentialModelMapping>))]
     internal sealed partial class AiGatewaySourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
@@ -158,6 +183,7 @@ namespace Vercel
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             global::Vercel.PartitionCoreSourceGenerationContext.AddConverters(options);
+            options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<string, global::Vercel.AutoSDKShared288a9d17673d8a52Item2>());
             options.Converters.Add(new global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AiGatewayVirtualModelConfig, global::Vercel.AiGatewayVirtualModelConfigList>());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
         }
@@ -200,6 +226,10 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AiGatewayBudgetSource?)
 
+                    || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem)
+
+                    || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem?)
+
                     || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultRefreshPeriod)
 
                     || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultRefreshPeriod?)
@@ -207,6 +237,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultScopeType)
 
                     || typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultScopeType?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayRuleRequestType)
+
+                    || typeToConvert == typeof(global::Vercel.CreateAiGatewayRuleRequestType?)
 
                     || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetRequestScopeType)
 
@@ -223,6 +257,10 @@ namespace Vercel
                     || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestRefreshPeriod)
 
                     || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestRefreshPeriod?)
+
+                    || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem)
+
+                    || typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem?)
 
                     || typeToConvert == typeof(global::Vercel.UpdateApiKeyQuotaRequestRefreshPeriod)
 
@@ -319,6 +357,16 @@ namespace Vercel
                     return new global::Vercel.JsonConverters.AiGatewayBudgetSourceNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem))
+                {
+                    return new global::Vercel.JsonConverters.AiGatewayBudgetDefaultAppliesToItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultAppliesToItem?))
+                {
+                    return new global::Vercel.JsonConverters.AiGatewayBudgetDefaultAppliesToItemNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultRefreshPeriod))
                 {
                     return new global::Vercel.JsonConverters.AiGatewayBudgetDefaultRefreshPeriodJsonConverter();
@@ -337,6 +385,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AiGatewayBudgetDefaultScopeType?))
                 {
                     return new global::Vercel.JsonConverters.AiGatewayBudgetDefaultScopeTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayRuleRequestType))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayRuleRequestTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateAiGatewayRuleRequestType?))
+                {
+                    return new global::Vercel.JsonConverters.CreateAiGatewayRuleRequestTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetRequestScopeType))
@@ -377,6 +435,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestRefreshPeriod?))
                 {
                     return new global::Vercel.JsonConverters.UpsertAiGatewayBudgetDefaultRequestRefreshPeriodNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem))
+                {
+                    return new global::Vercel.JsonConverters.UpsertAiGatewayBudgetDefaultRequestAppliesToItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.UpsertAiGatewayBudgetDefaultRequestAppliesToItem?))
+                {
+                    return new global::Vercel.JsonConverters.UpsertAiGatewayBudgetDefaultRequestAppliesToItemNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.UpdateApiKeyQuotaRequestRefreshPeriod))

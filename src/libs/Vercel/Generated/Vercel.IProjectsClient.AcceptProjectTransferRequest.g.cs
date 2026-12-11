@@ -6,7 +6,7 @@ namespace Vercel
     {
         /// <summary>
         /// Accept project transfer request<br/>
-        /// Accept a project transfer request initated by another team. &lt;br/&gt; The `code` is generated using the `POST /projects/:idOrName/transfer-request` endpoint.
+        /// Accept a project transfer request initated by another team. &lt;br/&gt; The `code` is generated using the `POST /projects/:idOrName/transfer-request` endpoint. &lt;br/&gt; Because the transfer is asynchronous, poll `GET /v9/projects/{idOrName}` in the destination team until `transferCompletedAt` has a value.
         /// </summary>
         /// <param name="code">
         /// The code of the project transfer request.
@@ -31,7 +31,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Accept project transfer request<br/>
-        /// Accept a project transfer request initated by another team. &lt;br/&gt; The `code` is generated using the `POST /projects/:idOrName/transfer-request` endpoint.
+        /// Accept a project transfer request initated by another team. &lt;br/&gt; The `code` is generated using the `POST /projects/:idOrName/transfer-request` endpoint. &lt;br/&gt; Because the transfer is asynchronous, poll `GET /v9/projects/{idOrName}` in the destination team until `transferCompletedAt` has a value.
         /// </summary>
         /// <param name="code">
         /// The code of the project transfer request.
@@ -56,7 +56,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Accept project transfer request<br/>
-        /// Accept a project transfer request initated by another team. &lt;br/&gt; The `code` is generated using the `POST /projects/:idOrName/transfer-request` endpoint.
+        /// Accept a project transfer request initated by another team. &lt;br/&gt; The `code` is generated using the `POST /projects/:idOrName/transfer-request` endpoint. &lt;br/&gt; Because the transfer is asynchronous, poll `GET /v9/projects/{idOrName}` in the destination team until `transferCompletedAt` has a value.
         /// </summary>
         /// <param name="code">
         /// The code of the project transfer request.

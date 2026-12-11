@@ -9,7 +9,7 @@ namespace Vercel
         /// Get a single organization by ID or slug. This endpoint is in private beta. Contact your Vercel account team for access.
         /// </summary>
         /// <param name="organizationId">
-        /// The ID or slug of the organization to retrieve.
+        /// The ID or slug of the organization.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -31,7 +31,7 @@ namespace Vercel
         /// Get a single organization by ID or slug. This endpoint is in private beta. Contact your Vercel account team for access.
         /// </summary>
         /// <param name="organizationId">
-        /// The ID or slug of the organization to retrieve.
+        /// The ID or slug of the organization.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l

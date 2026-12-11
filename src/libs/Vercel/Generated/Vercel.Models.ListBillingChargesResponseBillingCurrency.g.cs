@@ -4,7 +4,8 @@
 namespace Vercel
 {
     /// <summary>
-    /// Currency used for billing (ISO 4217)
+    /// Currency used for billing (ISO 4217)<br/>
+    /// Example: USD
     /// </summary>
     public enum ListBillingChargesResponseBillingCurrency
     {

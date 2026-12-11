@@ -320,6 +320,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        public PerimetersClient Perimeters => new PerimetersClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+        };
+
+        /// <summary>
+        ///
+        /// </summary>
         public ProjectMembersClient ProjectMembers => new ProjectMembersClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
         {
             ReadResponseAsString = ReadResponseAsString,

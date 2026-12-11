@@ -31,7 +31,19 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        MediumNoBillingHistory,
+        /// <summary>
+        ///
+        /// </summary>
         MediumPlus,
+        /// <summary>
+        ///
+        /// </summary>
+        MediumUnder50g,
+        /// <summary>
+        ///
+        /// </summary>
+        MediumUnder5Percent,
         /// <summary>
         ///
         /// </summary>
@@ -55,7 +67,10 @@ namespace Vercel
                 TeamDeploymentStorageRolloutCohort.High => "high",
                 TeamDeploymentStorageRolloutCohort.Low => "low",
                 TeamDeploymentStorageRolloutCohort.Medium => "medium",
+                TeamDeploymentStorageRolloutCohort.MediumNoBillingHistory => "medium_no_billing_history",
                 TeamDeploymentStorageRolloutCohort.MediumPlus => "medium_plus",
+                TeamDeploymentStorageRolloutCohort.MediumUnder50g => "medium_under_50g",
+                TeamDeploymentStorageRolloutCohort.MediumUnder5Percent => "medium_under_5_percent",
                 TeamDeploymentStorageRolloutCohort.MeteredOptIn => "metered_opt_in",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -72,7 +87,10 @@ namespace Vercel
                 "high" => TeamDeploymentStorageRolloutCohort.High,
                 "low" => TeamDeploymentStorageRolloutCohort.Low,
                 "medium" => TeamDeploymentStorageRolloutCohort.Medium,
+                "medium_no_billing_history" => TeamDeploymentStorageRolloutCohort.MediumNoBillingHistory,
                 "medium_plus" => TeamDeploymentStorageRolloutCohort.MediumPlus,
+                "medium_under_50g" => TeamDeploymentStorageRolloutCohort.MediumUnder50g,
+                "medium_under_5_percent" => TeamDeploymentStorageRolloutCohort.MediumUnder5Percent,
                 "metered_opt_in" => TeamDeploymentStorageRolloutCohort.MeteredOptIn,
                 _ => null,
             };

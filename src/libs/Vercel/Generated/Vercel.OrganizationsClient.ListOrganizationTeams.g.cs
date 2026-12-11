@@ -29,13 +29,17 @@ namespace Vercel
             global::System.Net.Http.HttpClient httpClient,
             ref string organizationId,
             ref string? cursor,
-            ref bool? includeMemberCount);
+            ref global::Vercel.ListOrganizationTeamsBillingPlan? billingPlan,
+            ref bool? includeMemberCount,
+            ref bool? includeAuthenticationStatus);
         partial void PrepareListOrganizationTeamsRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string organizationId,
             string? cursor,
-            bool? includeMemberCount);
+            global::Vercel.ListOrganizationTeamsBillingPlan? billingPlan,
+            bool? includeMemberCount,
+            bool? includeAuthenticationStatus);
         partial void ProcessListOrganizationTeamsResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -47,16 +51,22 @@ namespace Vercel
 
         /// <summary>
         /// List Organization Teams<br/>
-        /// List up to 100 teams in an organization, each enriched with the team's slug, name, and avatar. Set `includeMemberCount` to include counts that include pending memberships and organization Directory Sync grants, while excluding suppressed memberships and email invitations without a membership record. Teams whose underlying record no longer exists are omitted, so a page may contain fewer teams than the page size (or be empty) while still returning a `cursor`; paginate until `cursor` is absent. This endpoint is in private beta. Contact your Vercel account team for access.
+        /// List up to 100 teams in an organization, each enriched with the team's slug, name, and avatar. Set `includeMemberCount` to include counts that include pending memberships and organization Directory Sync grants, while excluding suppressed memberships and email invitations without a membership record. Teams whose underlying record no longer exists are omitted, so a page may contain fewer teams than the page size (or be empty) while still returning a `cursor`; paginate until `cursor` is absent. With `billingPlan=enterprise`, `teams` contains the organization's billing team and Enterprise child teams. With `billingPlan=platform`, it contains Platform child teams, including legacy child links without a billing plan. This endpoint is in private beta. Contact your Vercel account team for access.
         /// </summary>
         /// <param name="organizationId">
-        /// The ID of the organization.
+        /// The ID or slug of the organization.
         /// </param>
         /// <param name="cursor">
         /// Pagination cursor.
         /// </param>
+        /// <param name="billingPlan">
+        /// Filter by child-team billing plan. Enterprise includes the org billing team. Platform includes legacy child links with no billing plan and excludes the org billing team.
+        /// </param>
         /// <param name="includeMemberCount">
         /// When true, includes each team's member count, including organization Directory Sync members. Counting Directory Sync members can add latency.
+        /// </param>
+        /// <param name="includeAuthenticationStatus">
+        /// When true, includes the requesting OrgAdmin's authentication status for each child team where it can be determined.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -64,14 +74,18 @@ namespace Vercel
         public async global::System.Threading.Tasks.Task<global::Vercel.ListOrganizationTeamsResponse> ListOrganizationTeamsAsync(
             string organizationId,
             string? cursor = default,
+            global::Vercel.ListOrganizationTeamsBillingPlan? billingPlan = default,
             bool? includeMemberCount = default,
+            bool? includeAuthenticationStatus = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await ListOrganizationTeamsAsResponseAsync(
                 organizationId: organizationId,
                 cursor: cursor,
+                billingPlan: billingPlan,
                 includeMemberCount: includeMemberCount,
+                includeAuthenticationStatus: includeAuthenticationStatus,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -80,16 +94,22 @@ namespace Vercel
         }
         /// <summary>
         /// List Organization Teams<br/>
-        /// List up to 100 teams in an organization, each enriched with the team's slug, name, and avatar. Set `includeMemberCount` to include counts that include pending memberships and organization Directory Sync grants, while excluding suppressed memberships and email invitations without a membership record. Teams whose underlying record no longer exists are omitted, so a page may contain fewer teams than the page size (or be empty) while still returning a `cursor`; paginate until `cursor` is absent. This endpoint is in private beta. Contact your Vercel account team for access.
+        /// List up to 100 teams in an organization, each enriched with the team's slug, name, and avatar. Set `includeMemberCount` to include counts that include pending memberships and organization Directory Sync grants, while excluding suppressed memberships and email invitations without a membership record. Teams whose underlying record no longer exists are omitted, so a page may contain fewer teams than the page size (or be empty) while still returning a `cursor`; paginate until `cursor` is absent. With `billingPlan=enterprise`, `teams` contains the organization's billing team and Enterprise child teams. With `billingPlan=platform`, it contains Platform child teams, including legacy child links without a billing plan. This endpoint is in private beta. Contact your Vercel account team for access.
         /// </summary>
         /// <param name="organizationId">
-        /// The ID of the organization.
+        /// The ID or slug of the organization.
         /// </param>
         /// <param name="cursor">
         /// Pagination cursor.
         /// </param>
+        /// <param name="billingPlan">
+        /// Filter by child-team billing plan. Enterprise includes the org billing team. Platform includes legacy child links with no billing plan and excludes the org billing team.
+        /// </param>
         /// <param name="includeMemberCount">
         /// When true, includes each team's member count, including organization Directory Sync members. Counting Directory Sync members can add latency.
+        /// </param>
+        /// <param name="includeAuthenticationStatus">
+        /// When true, includes the requesting OrgAdmin's authentication status for each child team where it can be determined.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -97,7 +117,9 @@ namespace Vercel
         public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.ListOrganizationTeamsResponse>> ListOrganizationTeamsAsResponseAsync(
             string organizationId,
             string? cursor = default,
+            global::Vercel.ListOrganizationTeamsBillingPlan? billingPlan = default,
             bool? includeMemberCount = default,
+            bool? includeAuthenticationStatus = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -107,7 +129,9 @@ namespace Vercel
                 httpClient: HttpClient,
                 organizationId: ref organizationId,
                 cursor: ref cursor,
-                includeMemberCount: ref includeMemberCount);
+                billingPlan: ref billingPlan,
+                includeMemberCount: ref includeMemberCount,
+                includeAuthenticationStatus: ref includeAuthenticationStatus);
 
 
             var __authorizations = global::Vercel.EndPointSecurityResolver.ResolveAuthorizations(
@@ -137,7 +161,9 @@ namespace Vercel
                                 baseUri: HttpClient.BaseAddress);
                             __pathBuilder
                                 .AddOptionalParameter("cursor", cursor)
+                                .AddOptionalParameter("billingPlan", billingPlan?.ToValueString())
                                 .AddOptionalParameter("includeMemberCount", includeMemberCount?.ToString().ToLowerInvariant())
+                                .AddOptionalParameter("includeAuthenticationStatus", includeAuthenticationStatus?.ToString().ToLowerInvariant())
                                 ;
                             var __path = __pathBuilder.ToString();
                 __path = global::Vercel.AutoSDKRequestOptionsSupport.AppendQueryParameters(
@@ -181,7 +207,9 @@ namespace Vercel
                     httpRequestMessage: __httpRequest,
                     organizationId: organizationId,
                     cursor: cursor,
-                    includeMemberCount: includeMemberCount);
+                    billingPlan: billingPlan,
+                    includeMemberCount: includeMemberCount,
+                    includeAuthenticationStatus: includeAuthenticationStatus);
 
                 return __httpRequest;
             }
@@ -384,7 +412,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_400 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_400,
                                     responseBody: __content_400,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -416,7 +444,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_401 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_401 is { Length: > 0 } ? __content_401 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_401,
                                     responseBody: __content_401,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -448,7 +476,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_403 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
                                     responseBody: __content_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -480,7 +508,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_404 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
                                     responseBody: __content_404,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -512,7 +540,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_410 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_410 is { Length: > 0 } ? __content_410 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_410,
                                     responseBody: __content_410,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -554,7 +582,7 @@ namespace Vercel
                                 {
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -599,7 +627,7 @@ namespace Vercel
 
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

@@ -135,6 +135,22 @@ namespace Vercel
         public double? Expiration { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("gitSource")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant1, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant2, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant3, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant4, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant5, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant6, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant7, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant8, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant9, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant10, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant11, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant12, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant13, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant14, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant15, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant16, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant17, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant18, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant19, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant20, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant21>))]
+        public global::Vercel.OneOf<global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant1, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant2, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant3, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant4, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant5, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant6, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant7, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant8, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant9, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant10, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant11, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant12, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant13, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant14, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant15, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant16, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant17, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant18, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant19, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant20, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant21>? GitSource { get; set; }
+
+        /// <summary>
+        /// The unique identifier of the deployment. Same value as `uid`.<br/>
+        /// Example: dpl_2euZBFqxYdDMDG1jTrHFnNZ2eUVa
+        /// </summary>
+        /// <example>dpl_2euZBFqxYdDMDG1jTrHFnNZ2eUVa</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("id")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Id { get; set; }
+
+        /// <summary>
         /// Vercel URL to inspect the deployment.<br/>
         /// Example: https://vercel.com/acme/nextjs/J1hXN00qjUeoYfpEEf7dnDtpSiVq
         /// </summary>
@@ -177,6 +193,15 @@ namespace Vercel
         [global::System.Text.Json.Serialization.JsonPropertyName("oomReport")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentOomReportJsonConverter))]
         public global::Vercel.GetDeploymentsResponseDeploymentOomReport? OomReport { get; set; }
+
+        /// <summary>
+        /// The unique ID of the user or team the deployment belongs to.<br/>
+        /// Example: team_LLHUOMOoDlqOp8wPE4kFo9pE
+        /// </summary>
+        /// <example>team_LLHUOMOoDlqOp8wPE4kFo9pE</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("ownerId")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string OwnerId { get; set; }
 
         /// <summary>
         /// The ID of Secure Compute network used for this deployment's passive functions
@@ -224,15 +249,17 @@ namespace Vercel
         public double? Ready { get; set; }
 
         /// <summary>
-        ///
+        /// The state of the deployment. `READY` shows that the build is ready. `READY` does not show that production serves the deployment. A new production deployment starts to serve production traffic when `readySubstate` changes to `PROMOTED`.<br/>
+        /// Example: READY
         /// </summary>
+        /// <example>READY</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("readyState")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentReadyStateJsonConverter))]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::Vercel.GetDeploymentsResponseDeploymentReadyState ReadyState { get; set; }
 
         /// <summary>
-        /// Substate of deployment when readyState is 'READY' Tracks whether or not deployment has seen production traffic: - STAGED: never seen production traffic - ROLLING: in the process of gradually transitioning production traffic - PROMOTED: has seen production traffic
+        /// The substate of a deployment when `readyState` is `READY`: - `STAGED`: production does not serve the deployment. - `ROLLING`: a rolling release sends part of the production traffic to the deployment. - `PROMOTED`: Vercel promoted the deployment to serve production traffic. The value stays after a newer deployment takes production.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("readySubstate")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetDeploymentsResponseDeploymentReadySubstateJsonConverter))]
@@ -280,6 +307,13 @@ namespace Vercel
         public global::Vercel.GetDeploymentsResponseDeploymentTarget? Target { get; set; }
 
         /// <summary>
+        /// The team the deployment belongs to.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("team")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Vercel.GetDeploymentsResponseDeploymentTeam Team { get; set; }
+
+        /// <summary>
         /// The type of the deployment.<br/>
         /// Example: LAMBDAS
         /// </summary>
@@ -289,7 +323,7 @@ namespace Vercel
         public global::Vercel.GetDeploymentsResponseDeploymentType Type { get; set; }
 
         /// <summary>
-        /// The unique identifier of the deployment.<br/>
+        /// The deployment ID. `GET /v13/deployments/{idOrUrl}` and `POST /v13/deployments` return this value in the `id` field. Send this value where other deployment endpoints ask for a deployment ID.<br/>
         /// Example: dpl_2euZBFqxYdDMDG1jTrHFnNZ2eUVa
         /// </summary>
         /// <example>dpl_2euZBFqxYdDMDG1jTrHFnNZ2eUVa</example>
@@ -331,16 +365,30 @@ namespace Vercel
         /// <param name="creator">
         /// Metadata information of the deployment creator.
         /// </param>
+        /// <param name="id">
+        /// The unique identifier of the deployment. Same value as `uid`.<br/>
+        /// Example: dpl_2euZBFqxYdDMDG1jTrHFnNZ2eUVa
+        /// </param>
         /// <param name="name">
         /// The name of the deployment.<br/>
         /// Example: docs
         /// </param>
+        /// <param name="ownerId">
+        /// The unique ID of the user or team the deployment belongs to.<br/>
+        /// Example: team_LLHUOMOoDlqOp8wPE4kFo9pE
+        /// </param>
         /// <param name="projectId">
         /// The project ID of the deployment
         /// </param>
-        /// <param name="readyState"></param>
+        /// <param name="readyState">
+        /// The state of the deployment. `READY` shows that the build is ready. `READY` does not show that production serves the deployment. A new production deployment starts to serve production traffic when `readySubstate` changes to `PROMOTED`.<br/>
+        /// Example: READY
+        /// </param>
+        /// <param name="team">
+        /// The team the deployment belongs to.
+        /// </param>
         /// <param name="uid">
-        /// The unique identifier of the deployment.<br/>
+        /// The deployment ID. `GET /v13/deployments/{idOrUrl}` and `POST /v13/deployments` return this value in the `id` field. Send this value where other deployment endpoints ask for a deployment ID.<br/>
         /// Example: dpl_2euZBFqxYdDMDG1jTrHFnNZ2eUVa
         /// </param>
         /// <param name="url">
@@ -395,6 +443,7 @@ namespace Vercel
         /// <param name="expiration">
         /// The expiration configured by the project retention policy
         /// </param>
+        /// <param name="gitSource"></param>
         /// <param name="inspectorUrl">
         /// Vercel URL to inspect the deployment.<br/>
         /// Example: https://vercel.com/acme/nextjs/J1hXN00qjUeoYfpEEf7dnDtpSiVq
@@ -428,7 +477,7 @@ namespace Vercel
         /// Example: 1609492210000L
         /// </param>
         /// <param name="readySubstate">
-        /// Substate of deployment when readyState is 'READY' Tracks whether or not deployment has seen production traffic: - STAGED: never seen production traffic - ROLLING: in the process of gradually transitioning production traffic - PROMOTED: has seen production traffic
+        /// The substate of a deployment when `readyState` is `READY`: - `STAGED`: production does not serve the deployment. - `ROLLING`: a rolling release sends part of the production traffic to the deployment. - `PROMOTED`: Vercel promoted the deployment to serve production traffic. The value stays after a newer deployment takes production.
         /// </param>
         /// <param name="seatBlock">
         /// NSNB Blocked metadata
@@ -464,9 +513,12 @@ namespace Vercel
             double created,
             double createdAt,
             global::Vercel.GetDeploymentsResponseDeploymentCreator creator,
+            string id,
             string name,
+            string ownerId,
             string projectId,
             global::Vercel.GetDeploymentsResponseDeploymentReadyState readyState,
+            global::Vercel.GetDeploymentsResponseDeploymentTeam team,
             string uid,
             string url,
             global::Vercel.OneOf<double?, bool?>? aliasAssigned,
@@ -484,6 +536,7 @@ namespace Vercel
             string? errorCode,
             string? errorMessage,
             double? expiration,
+            global::Vercel.OneOf<global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant1, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant2, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant3, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant4, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant5, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant6, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant7, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant8, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant9, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant10, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant11, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant12, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant13, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant14, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant15, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant16, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant17, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant18, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant19, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant20, global::Vercel.GetDeploymentsResponseDeploymentGitSourceVariant21>? gitSource,
             string? inspectorUrl,
             bool? isRollbackCandidate,
             global::Vercel.GetDeploymentsResponseDeploymentManualProvisioning? manualProvisioning,
@@ -522,12 +575,15 @@ namespace Vercel
             this.ErrorCode = errorCode;
             this.ErrorMessage = errorMessage;
             this.Expiration = expiration;
+            this.GitSource = gitSource;
+            this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.InspectorUrl = inspectorUrl;
             this.IsRollbackCandidate = isRollbackCandidate;
             this.ManualProvisioning = manualProvisioning;
             this.Meta = meta;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.OomReport = oomReport;
+            this.OwnerId = ownerId ?? throw new global::System.ArgumentNullException(nameof(ownerId));
             this.PassiveConnectConfigurationId = passiveConnectConfigurationId;
             this.Platform = platform;
             this.Prebuilt = prebuilt;
@@ -542,6 +598,7 @@ namespace Vercel
             this.Source = source;
             this.State = state;
             this.Target = target;
+            this.Team = team ?? throw new global::System.ArgumentNullException(nameof(team));
             this.Type = type;
             this.Uid = uid ?? throw new global::System.ArgumentNullException(nameof(uid));
             this.Undeleted = undeleted;

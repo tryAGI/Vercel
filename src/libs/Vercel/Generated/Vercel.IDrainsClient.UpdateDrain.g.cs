@@ -6,7 +6,7 @@ namespace Vercel
     {
         /// <summary>
         /// Update an existing Drain<br/>
-        /// Update the configuration of an existing drain.
+        /// Update the configuration of an existing drain. A `delivery` with masked values is rejected, and only a drain connected to a Marketplace store can take its delivery from it. Endpoint and header values of a drain connected to a Marketplace store are masked for every caller.
         /// </summary>
         /// <param name="id"></param>
         /// <param name="teamId">
@@ -19,7 +19,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShareda7f579f4cee9d4f4> UpdateDrainAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShared8c0c70819b1ba4d0> UpdateDrainAsync(
             string id,
 
             global::Vercel.UpdateDrainRequest request,
@@ -29,7 +29,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Update an existing Drain<br/>
-        /// Update the configuration of an existing drain.
+        /// Update the configuration of an existing drain. A `delivery` with masked values is rejected, and only a drain connected to a Marketplace store can take its delivery from it. Endpoint and header values of a drain connected to a Marketplace store are masked for every caller.
         /// </summary>
         /// <param name="id"></param>
         /// <param name="teamId">
@@ -42,7 +42,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShareda7f579f4cee9d4f4>> UpdateDrainAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShared8c0c70819b1ba4d0>> UpdateDrainAsResponseAsync(
             string id,
 
             global::Vercel.UpdateDrainRequest request,
@@ -52,7 +52,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Update an existing Drain<br/>
-        /// Update the configuration of an existing drain.
+        /// Update the configuration of an existing drain. A `delivery` with masked values is rejected, and only a drain connected to a Marketplace store can take its delivery from it. Endpoint and header values of a drain connected to a Marketplace store are masked for every caller.
         /// </summary>
         /// <param name="id"></param>
         /// <param name="teamId">
@@ -71,10 +71,13 @@ namespace Vercel
         /// <param name="transforms"></param>
         /// <param name="status"></param>
         /// <param name="source"></param>
+        /// <param name="enableAutoPause">
+        /// Whether Vercel may pause the drain when most of its deliveries keep failing for 3 days. Defaults to `true`. Failure emails are sent either way.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShareda7f579f4cee9d4f4> UpdateDrainAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShared8c0c70819b1ba4d0> UpdateDrainAsync(
             string id,
             string? teamId = default,
             string? slug = default,
@@ -83,11 +86,12 @@ namespace Vercel
             global::System.Collections.Generic.IList<string>? projectIds = default,
             global::Vercel.OneOf<string, global::Vercel.UpdateDrainRequestFilter>? filter = default,
             global::System.Collections.Generic.Dictionary<string, global::Vercel.UpdateDrainRequestSchemas2>? schemas = default,
-            global::Vercel.OneOf<global::Vercel.UpdateDrainRequestDeliveryVariant1, global::Vercel.UpdateDrainRequestDeliveryVariant2, global::Vercel.UpdateDrainRequestDeliveryVariant3>? delivery = default,
+            global::Vercel.AutoSDKSharedb752ff3299ecdcf8? delivery = default,
             global::System.Collections.Generic.IList<global::Vercel.UpdateDrainRequestSamplingItem>? sampling = default,
             global::System.Collections.Generic.IList<global::Vercel.UpdateDrainRequestTransform>? transforms = default,
             global::Vercel.UpdateDrainRequestStatus? status = default,
             global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>? source = default,
+            bool? enableAutoPause = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

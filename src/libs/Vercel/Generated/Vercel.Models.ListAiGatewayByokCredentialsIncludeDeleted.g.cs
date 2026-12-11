@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Whether to include soft-deleted credentials<br/>
+    /// Whether to include soft-deleted credentials. Only those on the first page of the read are returned, so the set can be partial.<br/>
     /// Default Value: false
     /// </summary>
     public enum ListAiGatewayByokCredentialsIncludeDeleted
