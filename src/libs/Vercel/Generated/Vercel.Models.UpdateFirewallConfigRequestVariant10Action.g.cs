@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        IpRemove,
+        IpInsert,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                UpdateFirewallConfigRequestVariant10Action.IpRemove => "ip.remove",
+                UpdateFirewallConfigRequestVariant10Action.IpInsert => "ip.insert",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "ip.remove" => UpdateFirewallConfigRequestVariant10Action.IpRemove,
+                "ip.insert" => UpdateFirewallConfigRequestVariant10Action.IpInsert,
                 _ => null,
             };
         }

@@ -48,6 +48,9 @@ namespace Vercel
         /// <param name="partial">
         /// If true, will only overwrite the provided secrets instead of replacing all secrets.
         /// </param>
+        /// <param name="removeSecrets">
+        /// Names of secrets to remove from the resource. Requires `partial: true`. The listed secrets are removed and all other existing secrets are kept. A name cannot be in both `secrets` and `removeSecrets`.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -56,6 +59,7 @@ namespace Vercel
             string resourceId,
             global::System.Collections.Generic.IList<global::Vercel.UpdateResourceSecretsByIdRequestSecret> secrets,
             bool? partial = default,
+            global::System.Collections.Generic.IList<string>? removeSecrets = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

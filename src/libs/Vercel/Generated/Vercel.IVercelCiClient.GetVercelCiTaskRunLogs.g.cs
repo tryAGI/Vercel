@@ -8,7 +8,9 @@ namespace Vercel
         /// Get log lines for a specific task run attempt<br/>
         /// Get Task Run Logs With `follow=1` the response is a newline-delimited JSON stream of log lines that ends once the task run has finished and its logs are flushed, or when the stream reaches its maximum duration. A task run restored from the remote cache returns the log of the run that produced the cache entry, timestamped when the cached run completed.
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="jobDefinitionId"></param>
         /// <param name="runAttempt"></param>
@@ -48,7 +50,9 @@ namespace Vercel
         /// Get log lines for a specific task run attempt<br/>
         /// Get Task Run Logs With `follow=1` the response is a newline-delimited JSON stream of log lines that ends once the task run has finished and its logs are flushed, or when the stream reaches its maximum duration. A task run restored from the remote cache returns the log of the run that produced the cache entry, timestamped when the cached run completed.
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="jobDefinitionId"></param>
         /// <param name="runAttempt"></param>

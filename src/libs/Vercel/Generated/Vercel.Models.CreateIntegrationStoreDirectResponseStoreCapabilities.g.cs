@@ -23,6 +23,12 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("availableCredentialTypes")]
+        public global::System.Collections.Generic.IList<global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesAvailableCredentialType>? AvailableCredentialTypes { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("billable")]
         public bool? Billable { get; set; }
 
@@ -92,6 +98,7 @@ namespace Vercel
         /// </summary>
         /// <param name="agentTools"></param>
         /// <param name="autoSensitive"></param>
+        /// <param name="availableCredentialTypes"></param>
         /// <param name="billable"></param>
         /// <param name="credentialTypesTransitions"></param>
         /// <param name="mcp"></param>
@@ -108,6 +115,7 @@ namespace Vercel
         public CreateIntegrationStoreDirectResponseStoreCapabilities(
             bool? agentTools,
             bool? autoSensitive,
+            global::System.Collections.Generic.IList<global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesAvailableCredentialType>? availableCredentialTypes,
             bool? billable,
             global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Vercel.CreateIntegrationStoreDirectResponseStoreCapabilitiesCredentialTypesTransitionItem>>? credentialTypesTransitions,
             bool? mcp,
@@ -121,6 +129,7 @@ namespace Vercel
         {
             this.AgentTools = agentTools;
             this.AutoSensitive = autoSensitive;
+            this.AvailableCredentialTypes = availableCredentialTypes;
             this.Billable = billable;
             this.CredentialTypesTransitions = credentialTypesTransitions;
             this.Mcp = mcp;

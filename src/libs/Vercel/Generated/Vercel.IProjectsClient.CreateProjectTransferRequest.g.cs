@@ -1,5 +1,7 @@
 #nullable enable
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 namespace Vercel
 {
     public partial interface IProjectsClient
@@ -73,6 +75,9 @@ namespace Vercel
         /// <param name="callbackSecret">
         /// The secret to use to sign the webhook payload with HMAC-SHA256.
         /// </param>
+        /// <param name="appId">
+        /// The ID of the App that initiated the transfer.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -82,6 +87,7 @@ namespace Vercel
             string? slug = default,
             string? callbackUrl = default,
             string? callbackSecret = default,
+            string? appId = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

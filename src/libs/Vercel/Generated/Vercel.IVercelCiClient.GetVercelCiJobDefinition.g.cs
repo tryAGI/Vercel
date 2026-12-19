@@ -8,7 +8,9 @@ namespace Vercel
         /// Get a specific job definition<br/>
         /// Get Job Definition
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="jobDefinitionId"></param>
         /// <param name="teamId">
@@ -32,7 +34,9 @@ namespace Vercel
         /// Get a specific job definition<br/>
         /// Get Job Definition
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="jobDefinitionId"></param>
         /// <param name="teamId">

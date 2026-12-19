@@ -19,6 +19,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Entire,
+        /// <summary>
+        ///
+        /// </summary>
         Github,
         /// <summary>
         ///
@@ -48,6 +52,7 @@ namespace Vercel
             {
                 SearchRepoProvider.Bitbucket => "bitbucket",
                 SearchRepoProvider.CursorOrigin => "cursor-origin",
+                SearchRepoProvider.Entire => "entire",
                 SearchRepoProvider.Github => "github",
                 SearchRepoProvider.GithubCustomHost => "github-custom-host",
                 SearchRepoProvider.GithubLimited => "github-limited",
@@ -64,6 +69,7 @@ namespace Vercel
             {
                 "bitbucket" => SearchRepoProvider.Bitbucket,
                 "cursor-origin" => SearchRepoProvider.CursorOrigin,
+                "entire" => SearchRepoProvider.Entire,
                 "github" => SearchRepoProvider.Github,
                 "github-custom-host" => SearchRepoProvider.GithubCustomHost,
                 "github-limited" => SearchRepoProvider.GithubLimited,

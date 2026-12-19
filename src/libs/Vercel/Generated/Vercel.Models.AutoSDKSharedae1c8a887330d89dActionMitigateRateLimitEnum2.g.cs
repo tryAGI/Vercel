@@ -1,0 +1,39 @@
+
+#nullable enable
+
+namespace Vercel
+{
+    /// <summary>
+    ///
+    /// </summary>
+    public enum AutoSDKSharedae1c8a887330d89dActionMitigateRateLimitEnum2
+    {
+    }
+
+    /// <summary>
+    /// Enum extensions to do fast conversions without the reflection.
+    /// </summary>
+    public static class AutoSDKSharedae1c8a887330d89dActionMitigateRateLimitEnum2Extensions
+    {
+        /// <summary>
+        /// Converts an enum to a string.
+        /// </summary>
+        public static string ToValueString(this AutoSDKSharedae1c8a887330d89dActionMitigateRateLimitEnum2 value)
+        {
+            return value switch
+            {
+                _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
+            };
+        }
+        /// <summary>
+        /// Converts an string to a enum.
+        /// </summary>
+        public static AutoSDKSharedae1c8a887330d89dActionMitigateRateLimitEnum2? ToEnum(string value)
+        {
+            return value switch
+            {
+                _ => null,
+            };
+        }
+    }
+}

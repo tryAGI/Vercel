@@ -56,6 +56,18 @@ namespace Vercel
         public required string OrganizationId { get; set; }
 
         /// <summary>
+        /// Whether the caller would need to authenticate again when opening this child team. Omitted unless requested by an OrgAdmin and the status is known.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("requiresAuthentication")]
+        public bool? RequiresAuthentication { get; set; }
+
+        /// <summary>
+        /// The team's own SAML Single Sign-On configuration. Absent when the team has none. A team can keep its own configuration while `ssoMode` or `dsyncMode` is `organization`.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("saml")]
+        public global::Vercel.OrganizationTeamListItemSaml? Saml { get; set; }
+
+        /// <summary>
         /// The Team's slug, unique across Vercel.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("slug")]
@@ -124,6 +136,12 @@ namespace Vercel
         /// <param name="name">
         /// The Team's display name, or `null` if none has been set.
         /// </param>
+        /// <param name="requiresAuthentication">
+        /// Whether the caller would need to authenticate again when opening this child team. Omitted unless requested by an OrgAdmin and the status is known.
+        /// </param>
+        /// <param name="saml">
+        /// The team's own SAML Single Sign-On configuration. Absent when the team has none. A team can keep its own configuration while `ssoMode` or `dsyncMode` is `organization`.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -138,7 +156,9 @@ namespace Vercel
             string? avatar,
             global::Vercel.OrganizationTeamListItemBillingPlan? billingPlan,
             double? memberCount,
-            string? name)
+            string? name,
+            bool? requiresAuthentication,
+            global::Vercel.OrganizationTeamListItemSaml? saml)
         {
             this.Avatar = avatar;
             this.BillingPlan = billingPlan;
@@ -147,6 +167,8 @@ namespace Vercel
             this.MemberCount = memberCount;
             this.Name = name;
             this.OrganizationId = organizationId ?? throw new global::System.ArgumentNullException(nameof(organizationId));
+            this.RequiresAuthentication = requiresAuthentication;
+            this.Saml = saml;
             this.Slug = slug ?? throw new global::System.ArgumentNullException(nameof(slug));
             this.SsoMode = ssoMode;
             this.TeamId = teamId ?? throw new global::System.ArgumentNullException(nameof(teamId));

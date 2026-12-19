@@ -35,7 +35,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiTranscriptsFromTeamViewer,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectorManager,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectorProjectDeveloper,
         /// <summary>
         ///
         /// </summary>
@@ -104,7 +112,9 @@ namespace Vercel
                 ReadAccessGroupResponseTeamPermission.AiGatewayTranscriptsManager => "AiGatewayTranscriptsManager",
                 ReadAccessGroupResponseTeamPermission.AiGatewayTranscriptsViewer => "AiGatewayTranscriptsViewer",
                 ReadAccessGroupResponseTeamPermission.AiGatewayUser => "AiGatewayUser",
+                ReadAccessGroupResponseTeamPermission.AiTranscriptsFromTeamViewer => "AiTranscriptsFromTeamViewer",
                 ReadAccessGroupResponseTeamPermission.ConnectorManager => "ConnectorManager",
+                ReadAccessGroupResponseTeamPermission.ConnectorProjectDeveloper => "ConnectorProjectDeveloper",
                 ReadAccessGroupResponseTeamPermission.CreateProject => "CreateProject",
                 ReadAccessGroupResponseTeamPermission.EnvVariableManager => "EnvVariableManager",
                 ReadAccessGroupResponseTeamPermission.EnvironmentManager => "EnvironmentManager",
@@ -133,7 +143,9 @@ namespace Vercel
                 "AiGatewayTranscriptsManager" => ReadAccessGroupResponseTeamPermission.AiGatewayTranscriptsManager,
                 "AiGatewayTranscriptsViewer" => ReadAccessGroupResponseTeamPermission.AiGatewayTranscriptsViewer,
                 "AiGatewayUser" => ReadAccessGroupResponseTeamPermission.AiGatewayUser,
+                "AiTranscriptsFromTeamViewer" => ReadAccessGroupResponseTeamPermission.AiTranscriptsFromTeamViewer,
                 "ConnectorManager" => ReadAccessGroupResponseTeamPermission.ConnectorManager,
+                "ConnectorProjectDeveloper" => ReadAccessGroupResponseTeamPermission.ConnectorProjectDeveloper,
                 "CreateProject" => ReadAccessGroupResponseTeamPermission.CreateProject,
                 "EnvVariableManager" => ReadAccessGroupResponseTeamPermission.EnvVariableManager,
                 "EnvironmentManager" => ReadAccessGroupResponseTeamPermission.EnvironmentManager,

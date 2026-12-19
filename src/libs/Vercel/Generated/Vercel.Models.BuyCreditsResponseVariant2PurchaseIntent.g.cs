@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// The created purchase intent
+    ///
     /// </summary>
     public sealed partial class BuyCreditsResponseVariant2PurchaseIntent
     {

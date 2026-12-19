@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        TldOutage,
+        RetryLater,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                GetOrderResponseErrorVariant2Code.TldOutage => "tld-outage",
+                GetOrderResponseErrorVariant2Code.RetryLater => "retry-later",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "tld-outage" => GetOrderResponseErrorVariant2Code.TldOutage,
+                "retry-later" => GetOrderResponseErrorVariant2Code.RetryLater,
                 _ => null,
             };
         }

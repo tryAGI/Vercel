@@ -9,6 +9,12 @@ namespace Vercel
     public sealed partial class AuthTokenScopeVariant1Sudo
     {
         /// <summary>
+        /// The address an `email-otp` sudo code was sent to.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("email")]
+        public string? Email { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expiresAt")]
@@ -42,6 +48,9 @@ namespace Vercel
         /// <param name="origin">
         /// Possible step-up auth origins
         /// </param>
+        /// <param name="email">
+        /// The address an `email-otp` sudo code was sent to.
+        /// </param>
         /// <param name="verifiedAt"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -49,8 +58,10 @@ namespace Vercel
         public AuthTokenScopeVariant1Sudo(
             double expiresAt,
             global::Vercel.AuthTokenScopeVariant1SudoOrigin origin,
+            string? email,
             double? verifiedAt)
         {
+            this.Email = email;
             this.ExpiresAt = expiresAt;
             this.Origin = origin;
             this.VerifiedAt = verifiedAt;

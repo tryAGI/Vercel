@@ -1,0 +1,45 @@
+
+#nullable enable
+
+namespace Vercel
+{
+    /// <summary>
+    ///
+    /// </summary>
+    public enum AutoSDKShared0c7df64a7057fe00AffinityMode
+    {
+        /// <summary>
+        ///
+        /// </summary>
+        Strict,
+    }
+
+    /// <summary>
+    /// Enum extensions to do fast conversions without the reflection.
+    /// </summary>
+    public static class AutoSDKShared0c7df64a7057fe00AffinityModeExtensions
+    {
+        /// <summary>
+        /// Converts an enum to a string.
+        /// </summary>
+        public static string ToValueString(this AutoSDKShared0c7df64a7057fe00AffinityMode value)
+        {
+            return value switch
+            {
+                AutoSDKShared0c7df64a7057fe00AffinityMode.Strict => "strict",
+                _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
+            };
+        }
+        /// <summary>
+        /// Converts an string to a enum.
+        /// </summary>
+        public static AutoSDKShared0c7df64a7057fe00AffinityMode? ToEnum(string value)
+        {
+            return value switch
+            {
+                "strict" => AutoSDKShared0c7df64a7057fe00AffinityMode.Strict,
+                _ => null,
+            };
+        }
+    }
+}

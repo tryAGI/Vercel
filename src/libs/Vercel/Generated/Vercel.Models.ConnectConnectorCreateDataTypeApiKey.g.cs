@@ -9,7 +9,7 @@ namespace Vercel
     public sealed partial class ConnectConnectorCreateDataTypeApiKey
     {
         /// <summary>
-        /// Which subject the connector issues tokens for. Defaults to \"app\" (connector-level keys). \"user\" connectors store no connector-level values; each user supplies their own key during authorization.
+        /// Which subject the connector issues tokens for. Defaults to "app" (connector-level keys). "user" connectors store no connector-level values; each user supplies their own key during authorization.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("subjectType")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.ConnectConnectorCreateDataTypeApiKeySubjectTypeJsonConverter))]
@@ -43,7 +43,7 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="ConnectConnectorCreateDataTypeApiKey" /> class.
         /// </summary>
         /// <param name="subjectType">
-        /// Which subject the connector issues tokens for. Defaults to \"app\" (connector-level keys). \"user\" connectors store no connector-level values; each user supplies their own key during authorization.
+        /// Which subject the connector issues tokens for. Defaults to "app" (connector-level keys). "user" connectors store no connector-level values; each user supplies their own key during authorization.
         /// </param>
         /// <param name="values">
         /// Initial API key values stored by the connector.

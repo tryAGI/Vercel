@@ -35,7 +35,7 @@ namespace Vercel
         public required string Name { get; set; }
 
         /// <summary>
-        /// Item price. A dollar-based decimal string.
+        /// Item price as submitted by the partner (unrounded). A dollar-based decimal string.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("price")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -61,7 +61,7 @@ namespace Vercel
         public string? Start { get; set; }
 
         /// <summary>
-        /// Item total. A dollar-based decimal string.
+        /// Item total as submitted by the partner (unrounded). Use the top-level "total" field for Vercel's computed cent-rounded invoice total. A dollar-based decimal string.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("total")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -90,13 +90,13 @@ namespace Vercel
         /// Invoice item name.
         /// </param>
         /// <param name="price">
-        /// Item price. A dollar-based decimal string.
+        /// Item price as submitted by the partner (unrounded). A dollar-based decimal string.
         /// </param>
         /// <param name="quantity">
         /// Item quantity.
         /// </param>
         /// <param name="total">
-        /// Item total. A dollar-based decimal string.
+        /// Item total as submitted by the partner (unrounded). Use the top-level "total" field for Vercel's computed cent-rounded invoice total. A dollar-based decimal string.
         /// </param>
         /// <param name="units">
         /// Units for item's quantity.

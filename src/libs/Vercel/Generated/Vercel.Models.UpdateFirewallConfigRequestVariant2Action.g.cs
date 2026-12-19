@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        RulesInsert,
+        RulesetActionRemove,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                UpdateFirewallConfigRequestVariant2Action.RulesInsert => "rules.insert",
+                UpdateFirewallConfigRequestVariant2Action.RulesetActionRemove => "rulesetAction.remove",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "rules.insert" => UpdateFirewallConfigRequestVariant2Action.RulesInsert,
+                "rulesetAction.remove" => UpdateFirewallConfigRequestVariant2Action.RulesetActionRemove,
                 _ => null,
             };
         }

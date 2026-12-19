@@ -9,7 +9,7 @@ namespace Vercel
     public sealed partial class CreateStorageStoresBlobResponse
     {
         /// <summary>
-        ///
+        /// OpenApiStoreFields for a Blob store. Not a type parameter on OpenApiStoreFields, since the generator can't read those (see above).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("store")]
         public global::Vercel.CreateStorageStoresBlobResponseStore? Store { get; set; }
@@ -23,7 +23,9 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="CreateStorageStoresBlobResponse" /> class.
         /// </summary>
-        /// <param name="store"></param>
+        /// <param name="store">
+        /// OpenApiStoreFields for a Blob store. Not a type parameter on OpenApiStoreFields, since the generator can't read those (see above).
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif

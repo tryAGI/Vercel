@@ -11,6 +11,27 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botCategory")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string BotCategory { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botName")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string BotName { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botStatus")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string BotStatus { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("browserName")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string BrowserName { get; set; }
@@ -63,6 +84,13 @@ namespace Vercel
         [global::System.Text.Json.Serialization.JsonPropertyName("groupId")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string GroupId { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("isBot")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string IsBot { get; set; }
 
         /// <summary>
         ///
@@ -171,6 +199,9 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="AggregateEventsResponseDataVariant2Item" /> class.
         /// </summary>
+        /// <param name="botCategory"></param>
+        /// <param name="botName"></param>
+        /// <param name="botStatus"></param>
         /// <param name="browserName"></param>
         /// <param name="country"></param>
         /// <param name="deviceType"></param>
@@ -179,6 +210,7 @@ namespace Vercel
         /// <param name="eventName"></param>
         /// <param name="flags"></param>
         /// <param name="groupId"></param>
+        /// <param name="isBot"></param>
         /// <param name="osName"></param>
         /// <param name="projectId"></param>
         /// <param name="projectName"></param>
@@ -197,6 +229,9 @@ namespace Vercel
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public AggregateEventsResponseDataVariant2Item(
+            string botCategory,
+            string botName,
+            string botStatus,
             string browserName,
             string country,
             string deviceType,
@@ -205,6 +240,7 @@ namespace Vercel
             string eventName,
             string flags,
             string groupId,
+            string isBot,
             string osName,
             string projectId,
             string projectName,
@@ -220,6 +256,9 @@ namespace Vercel
             string utmTerm,
             string visitorId)
         {
+            this.BotCategory = botCategory ?? throw new global::System.ArgumentNullException(nameof(botCategory));
+            this.BotName = botName ?? throw new global::System.ArgumentNullException(nameof(botName));
+            this.BotStatus = botStatus ?? throw new global::System.ArgumentNullException(nameof(botStatus));
             this.BrowserName = browserName ?? throw new global::System.ArgumentNullException(nameof(browserName));
             this.Country = country ?? throw new global::System.ArgumentNullException(nameof(country));
             this.DeviceType = deviceType ?? throw new global::System.ArgumentNullException(nameof(deviceType));
@@ -228,6 +267,7 @@ namespace Vercel
             this.EventName = eventName ?? throw new global::System.ArgumentNullException(nameof(eventName));
             this.Flags = flags ?? throw new global::System.ArgumentNullException(nameof(flags));
             this.GroupId = groupId ?? throw new global::System.ArgumentNullException(nameof(groupId));
+            this.IsBot = isBot ?? throw new global::System.ArgumentNullException(nameof(isBot));
             this.OsName = osName ?? throw new global::System.ArgumentNullException(nameof(osName));
             this.ProjectId = projectId ?? throw new global::System.ArgumentNullException(nameof(projectId));
             this.ProjectName = projectName ?? throw new global::System.ArgumentNullException(nameof(projectName));

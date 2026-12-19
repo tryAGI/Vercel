@@ -224,7 +224,7 @@ namespace Vercel
         /// The membership of the authenticated User in relation to the Team.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("membership")]
-        public global::Vercel.AutoSDKShared39b84c098d962a66? Membership { get; set; }
+        public global::Vercel.AutoSDKSharedd30ba693eff004ad? Membership { get; set; }
 
         /// <summary>
         /// Name associated with the Team account, or `null` if none has been provided.<br/>
@@ -271,7 +271,7 @@ namespace Vercel
         public bool? Platform { get; set; }
 
         /// <summary>
-        /// The hostname that is current set as preview deployment suffix.<br/>
+        /// The hostname that is currently set as the Custom Domain Suffix (formerly Preview Deployment Suffix).<br/>
         /// Example: example.dev
         /// </summary>
         /// <example>example.dev</example>
@@ -500,7 +500,7 @@ namespace Vercel
         /// Example: true
         /// </param>
         /// <param name="previewDeploymentSuffix">
-        /// The hostname that is current set as preview deployment suffix.<br/>
+        /// The hostname that is currently set as the Custom Domain Suffix (formerly Preview Deployment Suffix).<br/>
         /// Example: example.dev
         /// </param>
         /// <param name="remoteCaching">
@@ -566,7 +566,7 @@ namespace Vercel
             double? integrationTokensInvalidatedAt,
             string? inviteCode,
             global::System.Collections.Generic.IList<global::Vercel.TeamIpBucket>? ipBuckets,
-            global::Vercel.AutoSDKShared39b84c098d962a66? membership,
+            global::Vercel.AutoSDKSharedd30ba693eff004ad? membership,
             string? name,
             global::Vercel.TeamNsnbConfig? nsnbConfig,
             string? orgRootTeamId,

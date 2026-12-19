@@ -15,6 +15,21 @@ namespace Vercel
         public string? BillingPlanId { get; set; }
 
         /// <summary>
+        /// The credential types the resource accepts: `static` for long-lived secrets, `oidc` for Vercel resource OIDC tokens
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("credentialTypes")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::System.Collections.Generic.IList<global::Vercel.GetIntegrationResourceResponseCredentialType> CredentialTypes { get; set; }
+
+        /// <summary>
+        /// Where `credentialTypes` come from: `resource` when the resource has its own, `integration` for the integration's default, `global` for Vercel's default. Unless `resource`, the resource follows that default and Update Resource can set its own.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("credentialTypesSource")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetIntegrationResourceResponseCredentialTypesSourceJsonConverter))]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Vercel.GetIntegrationResourceResponseCredentialTypesSource CredentialTypesSource { get; set; }
+
+        /// <summary>
         /// The roles and claim rules Vercel resolves into the resource tokens it mints for this resource
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("customClaims")]
@@ -82,6 +97,12 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="GetIntegrationResourceResponse" /> class.
         /// </summary>
+        /// <param name="credentialTypes">
+        /// The credential types the resource accepts: `static` for long-lived secrets, `oidc` for Vercel resource OIDC tokens
+        /// </param>
+        /// <param name="credentialTypesSource">
+        /// Where `credentialTypes` come from: `resource` when the resource has its own, `integration` for the integration's default, `global` for Vercel's default. Unless `resource`, the resource follows that default and Update Resource can set its own.
+        /// </param>
         /// <param name="id">
         /// The ID provided by the 3rd party provider for the given resource
         /// </param>
@@ -116,6 +137,8 @@ namespace Vercel
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public GetIntegrationResourceResponse(
+            global::System.Collections.Generic.IList<global::Vercel.GetIntegrationResourceResponseCredentialType> credentialTypes,
+            global::Vercel.GetIntegrationResourceResponseCredentialTypesSource credentialTypesSource,
             string id,
             string internalId,
             string name,
@@ -128,6 +151,8 @@ namespace Vercel
             global::Vercel.GetIntegrationResourceResponseStatus? status)
         {
             this.BillingPlanId = billingPlanId;
+            this.CredentialTypes = credentialTypes ?? throw new global::System.ArgumentNullException(nameof(credentialTypes));
+            this.CredentialTypesSource = credentialTypesSource;
             this.CustomClaims = customClaims;
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.InternalId = internalId ?? throw new global::System.ArgumentNullException(nameof(internalId));
