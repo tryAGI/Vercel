@@ -49,7 +49,7 @@ namespace Vercel
 
         /// <summary>
         /// Get logs for a deployment<br/>
-        /// Returns a stream of logs for a given deployment.
+        /// Streams live runtime logs for a deployment as newline-delimited JSON. The first poll looks back 10 seconds from when polling starts. The response headers arrive after the first successful poll, even if it returns no logs. Parse each line as a separate JSON object and close the connection when you stop watching. The server ends the stream after about five minutes or when it reaches your plan's line limit. A final line can indicate a limit with `source: "delimiter"` and `level: "error"`. For a bounded JSON response, call `POST /v1/observability/events` with `event: "vercel.log"` and a time range. This event reads historical runtime logs and requires permission to list logs for the requested projects.
         /// </summary>
         /// <param name="projectId">
         /// The ID or name of the project containing the deployment.
@@ -87,7 +87,7 @@ namespace Vercel
         }
         /// <summary>
         /// Get logs for a deployment<br/>
-        /// Returns a stream of logs for a given deployment.
+        /// Streams live runtime logs for a deployment as newline-delimited JSON. The first poll looks back 10 seconds from when polling starts. The response headers arrive after the first successful poll, even if it returns no logs. Parse each line as a separate JSON object and close the connection when you stop watching. The server ends the stream after about five minutes or when it reaches your plan's line limit. A final line can indicate a limit with `source: "delimiter"` and `level: "error"`. For a bounded JSON response, call `POST /v1/observability/events` with `event: "vercel.log"` and a time range. This event reads historical runtime logs and requires permission to list logs for the requested projects.
         /// </summary>
         /// <param name="projectId">
         /// The ID or name of the project containing the deployment.
@@ -397,7 +397,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_400 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_400,
                                     responseBody: __content_400,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -429,7 +429,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_401 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_401 is { Length: > 0 } ? __content_401 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_401,
                                     responseBody: __content_401,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -461,7 +461,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_403 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
                                     responseBody: __content_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -493,7 +493,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_404 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
                                     responseBody: __content_404,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -525,7 +525,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_410 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_410 is { Length: > 0 } ? __content_410 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_410,
                                     responseBody: __content_410,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -567,7 +567,7 @@ namespace Vercel
                                 {
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -612,7 +612,7 @@ namespace Vercel
 
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

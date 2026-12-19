@@ -6,7 +6,7 @@ namespace Vercel
     {
         /// <summary>
         /// Get an issuer<br/>
-        /// Retrieve a single KMS issuer by its ID. Accepts a team or organization bearer token, or an OIDC token authorized by one of the issuer's policies (e.g. a connex-grant token). The OIDC path returns the issuer without policies, since a policy token only proves signing access, not management access.
+        /// Retrieve a single KMS issuer by its ID. Accepts a team or organization bearer token, or an OIDC token authorized by one of the issuer's policies. The OIDC path returns the issuer without policies, since a policy token only proves signing access, not management access.
         /// </summary>
         /// <param name="issuerId">
         /// The ID of the issuer.
@@ -20,7 +20,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShared6bb335e8fa392fa3> GetKmsIssuerAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShareda1ea6871f65f1aac> GetKmsIssuerAsync(
             string issuerId,
             string? teamId = default,
             string? slug = default,
@@ -28,7 +28,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Get an issuer<br/>
-        /// Retrieve a single KMS issuer by its ID. Accepts a team or organization bearer token, or an OIDC token authorized by one of the issuer's policies (e.g. a connex-grant token). The OIDC path returns the issuer without policies, since a policy token only proves signing access, not management access.
+        /// Retrieve a single KMS issuer by its ID. Accepts a team or organization bearer token, or an OIDC token authorized by one of the issuer's policies. The OIDC path returns the issuer without policies, since a policy token only proves signing access, not management access.
         /// </summary>
         /// <param name="issuerId">
         /// The ID of the issuer.
@@ -42,7 +42,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShared6bb335e8fa392fa3>> GetKmsIssuerAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShareda1ea6871f65f1aac>> GetKmsIssuerAsResponseAsync(
             string issuerId,
             string? teamId = default,
             string? slug = default,

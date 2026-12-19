@@ -86,7 +86,7 @@ namespace Vercel
         public global::System.Collections.Generic.Dictionary<string, string>? Params { get; set; }
 
         /// <summary>
-        /// Which of the service's targets this connector is for. Requires \"connectionMethod\" and must be one that method serves. Optional.
+        /// Which of the service's targets this connector is for. Requires "connectionMethod" and must be one that method serves. Optional.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("target")]
         public string? Target { get; set; }
@@ -213,7 +213,7 @@ namespace Vercel
         /// Values for the selected connection method's template fields. Requires connectionMethod.
         /// </param>
         /// <param name="target">
-        /// Which of the service's targets this connector is for. Requires \"connectionMethod\" and must be one that method serves. Optional.
+        /// Which of the service's targets this connector is for. Requires "connectionMethod" and must be one that method serves. Optional.
         /// </param>
         /// <param name="uid">
         /// Optional team-scoped unique identifier for the connector. If omitted or empty, Connect generates a value.

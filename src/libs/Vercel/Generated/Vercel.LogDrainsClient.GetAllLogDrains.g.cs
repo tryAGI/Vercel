@@ -29,8 +29,7 @@ namespace Vercel
             global::System.Net.Http.HttpClient httpClient,
             ref string? projectId,
             ref string? projectIdOrName,
-            ref bool? includeMetadata,
-            ref bool? includeDeliveryStats,
+            ref bool? includeSecrets,
             ref string? teamId,
             ref string? slug);
         partial void PrepareGetAllLogDrainsRequest(
@@ -38,8 +37,7 @@ namespace Vercel
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string? projectId,
             string? projectIdOrName,
-            bool? includeMetadata,
-            bool? includeDeliveryStats,
+            bool? includeSecrets,
             string? teamId,
             string? slug);
         partial void ProcessGetAllLogDrainsResponse(
@@ -57,11 +55,8 @@ namespace Vercel
         /// </summary>
         /// <param name="projectId"></param>
         /// <param name="projectIdOrName"></param>
-        /// <param name="includeMetadata">
-        /// Default Value: false
-        /// </param>
-        /// <param name="includeDeliveryStats">
-        /// Include `deliveryStats` with the delivery health of each drain over the last 24 hours. Ignored for teams without drain delivery metrics.<br/>
+        /// <param name="includeSecrets">
+        /// Return the endpoint, header values and signing secret of the drain in clear. Needs permission to update drains, and never applies to the values of a drain connected to a Marketplace store.<br/>
         /// Default Value: false
         /// </param>
         /// <param name="teamId">
@@ -73,11 +68,10 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>> GetAllLogDrainsAsync(
+        public async global::System.Threading.Tasks.Task<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>> GetAllLogDrainsAsync(
             string? projectId = default,
             string? projectIdOrName = default,
-            bool? includeMetadata = default,
-            bool? includeDeliveryStats = default,
+            bool? includeSecrets = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
@@ -86,8 +80,7 @@ namespace Vercel
             var __response = await GetAllLogDrainsAsResponseAsync(
                 projectId: projectId,
                 projectIdOrName: projectIdOrName,
-                includeMetadata: includeMetadata,
-                includeDeliveryStats: includeDeliveryStats,
+                includeSecrets: includeSecrets,
                 teamId: teamId,
                 slug: slug,
                 requestOptions: requestOptions,
@@ -102,11 +95,8 @@ namespace Vercel
         /// </summary>
         /// <param name="projectId"></param>
         /// <param name="projectIdOrName"></param>
-        /// <param name="includeMetadata">
-        /// Default Value: false
-        /// </param>
-        /// <param name="includeDeliveryStats">
-        /// Include `deliveryStats` with the delivery health of each drain over the last 24 hours. Ignored for teams without drain delivery metrics.<br/>
+        /// <param name="includeSecrets">
+        /// Return the endpoint, header values and signing secret of the drain in clear. Needs permission to update drains, and never applies to the values of a drain connected to a Marketplace store.<br/>
         /// Default Value: false
         /// </param>
         /// <param name="teamId">
@@ -118,11 +108,10 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>>> GetAllLogDrainsAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>>> GetAllLogDrainsAsResponseAsync(
             string? projectId = default,
             string? projectIdOrName = default,
-            bool? includeMetadata = default,
-            bool? includeDeliveryStats = default,
+            bool? includeSecrets = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
@@ -134,8 +123,7 @@ namespace Vercel
                 httpClient: HttpClient,
                 projectId: ref projectId,
                 projectIdOrName: ref projectIdOrName,
-                includeMetadata: ref includeMetadata,
-                includeDeliveryStats: ref includeDeliveryStats,
+                includeSecrets: ref includeSecrets,
                 teamId: ref teamId,
                 slug: ref slug);
 
@@ -168,8 +156,7 @@ namespace Vercel
                             __pathBuilder
                                 .AddOptionalParameter("projectId", projectId)
                                 .AddOptionalParameter("projectIdOrName", projectIdOrName)
-                                .AddOptionalParameter("includeMetadata", includeMetadata?.ToString().ToLowerInvariant())
-                                .AddOptionalParameter("includeDeliveryStats", includeDeliveryStats?.ToString().ToLowerInvariant())
+                                .AddOptionalParameter("includeSecrets", includeSecrets?.ToString().ToLowerInvariant())
                                 .AddOptionalParameter("teamId", teamId)
                                 .AddOptionalParameter("slug", slug)
                                 ;
@@ -215,8 +202,7 @@ namespace Vercel
                     httpRequestMessage: __httpRequest,
                     projectId: projectId,
                     projectIdOrName: projectIdOrName,
-                    includeMetadata: includeMetadata,
-                    includeDeliveryStats: includeDeliveryStats,
+                    includeSecrets: includeSecrets,
                     teamId: teamId,
                     slug: slug);
 
@@ -421,7 +407,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_400 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_400,
                                     responseBody: __content_400,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -453,7 +439,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_401 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_401 is { Length: > 0 } ? __content_401 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_401,
                                     responseBody: __content_401,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -485,7 +471,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_403 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
                                     responseBody: __content_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -517,7 +503,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_404 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
                                     responseBody: __content_404,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -549,7 +535,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_410 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_410 is { Length: > 0 } ? __content_410 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_410,
                                     responseBody: __content_410,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -579,9 +565,9 @@ namespace Vercel
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                                    var __value = global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>.FromJson(__content, JsonSerializerContext) ??
+                                    var __value = (global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>?)global::System.Text.Json.JsonSerializer.Deserialize(__content, typeof(global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>), JsonSerializerContext) ??
                                         throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
-                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>>(
+                                    return new global::Vercel.AutoSDKHttpResponse<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Vercel.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -591,7 +577,7 @@ namespace Vercel
                                 {
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -611,9 +597,9 @@ namespace Vercel
                 #endif
                                     ).ConfigureAwait(false);
 
-                                    var __value = await global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                    var __value = (global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>?)await global::System.Text.Json.JsonSerializer.DeserializeAsync(__content, typeof(global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>), JsonSerializerContext).ConfigureAwait(false) ??
                                         throw new global::System.InvalidOperationException("Response deserialization failed.");
-                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>>(
+                                    return new global::Vercel.AutoSDKHttpResponse<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Vercel.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -636,7 +622,7 @@ namespace Vercel
 
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

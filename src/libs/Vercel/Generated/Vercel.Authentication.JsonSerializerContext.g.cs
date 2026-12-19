@@ -16,6 +16,7 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthToken))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenKind), TypeInfoPropertyName = "AuthTokenKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.OneOf<global::Vercel.AuthTokenScopeVariant1, global::Vercel.AuthTokenScopeVariant2>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AuthTokenScopeVariant1, global::Vercel.AuthTokenScopeVariant2>), TypeInfoPropertyName = "OneOfAuthTokenScopeVariant1AuthTokenScopeVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenScopeVariant1))]
@@ -27,6 +28,8 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenScopeVariant2Origin), TypeInfoPropertyName = "AuthTokenScopeVariant2Origin2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenScopeVariant2Type), TypeInfoPropertyName = "AuthTokenScopeVariant2Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAuthTokenRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListAuthTokensKind), TypeInfoPropertyName = "ListAuthTokensKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListAuthTokensStatus), TypeInfoPropertyName = "ListAuthTokensStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteAuthTokenReason), TypeInfoPropertyName = "DeleteAuthTokenReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteAuthTokenLogoutSource), TypeInfoPropertyName = "DeleteAuthTokenLogoutSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.ListAuthTokensResponseVariant1, global::Vercel.ListAuthTokensResponseVariant2>), TypeInfoPropertyName = "OneOfListAuthTokensResponseVariant1ListAuthTokensResponseVariant22")]
@@ -37,13 +40,18 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateAuthTokenResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetAuthTokenResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteAuthTokenResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenKind?), TypeInfoPropertyName = "NullableAuthTokenKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.AuthTokenScopeVariant1, global::Vercel.AuthTokenScopeVariant2>?), TypeInfoPropertyName = "NullableOneOfAuthTokenScopeVariant1AuthTokenScopeVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenScopeVariant1Origin?), TypeInfoPropertyName = "NullableAuthTokenScopeVariant1Origin2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenScopeVariant1SudoOrigin?), TypeInfoPropertyName = "NullableAuthTokenScopeVariant1SudoOrigin2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenScopeVariant1Type?), TypeInfoPropertyName = "NullableAuthTokenScopeVariant1Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenScopeVariant2Origin?), TypeInfoPropertyName = "NullableAuthTokenScopeVariant2Origin2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AuthTokenScopeVariant2Type?), TypeInfoPropertyName = "NullableAuthTokenScopeVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListAuthTokensKind?), TypeInfoPropertyName = "NullableListAuthTokensKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListAuthTokensStatus?), TypeInfoPropertyName = "NullableListAuthTokensStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteAuthTokenReason?), TypeInfoPropertyName = "NullableDeleteAuthTokenReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteAuthTokenLogoutSource?), TypeInfoPropertyName = "NullableDeleteAuthTokenLogoutSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OneOf<global::Vercel.ListAuthTokensResponseVariant1, global::Vercel.ListAuthTokensResponseVariant2>?), TypeInfoPropertyName = "NullableOneOfListAuthTokensResponseVariant1ListAuthTokensResponseVariant22")]
@@ -120,7 +128,11 @@ namespace Vercel
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant1Origin)
+                    typeToConvert == typeof(global::Vercel.AuthTokenKind)
+
+                    || typeToConvert == typeof(global::Vercel.AuthTokenKind?)
+
+                    || typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant1Origin)
 
                     || typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant1Origin?)
 
@@ -140,6 +152,14 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant2Type?)
 
+                    || typeToConvert == typeof(global::Vercel.ListAuthTokensKind)
+
+                    || typeToConvert == typeof(global::Vercel.ListAuthTokensKind?)
+
+                    || typeToConvert == typeof(global::Vercel.ListAuthTokensStatus)
+
+                    || typeToConvert == typeof(global::Vercel.ListAuthTokensStatus?)
+
                     || typeToConvert == typeof(global::Vercel.DeleteAuthTokenReason)
 
                     || typeToConvert == typeof(global::Vercel.DeleteAuthTokenReason?)
@@ -153,6 +173,16 @@ namespace Vercel
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::Vercel.AuthTokenKind))
+                {
+                    return new global::Vercel.JsonConverters.AuthTokenKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.AuthTokenKind?))
+                {
+                    return new global::Vercel.JsonConverters.AuthTokenKindNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant1Origin))
                 {
                     return new global::Vercel.JsonConverters.AuthTokenScopeVariant1OriginJsonConverter();
@@ -201,6 +231,26 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.AuthTokenScopeVariant2Type?))
                 {
                     return new global::Vercel.JsonConverters.AuthTokenScopeVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListAuthTokensKind))
+                {
+                    return new global::Vercel.JsonConverters.ListAuthTokensKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListAuthTokensKind?))
+                {
+                    return new global::Vercel.JsonConverters.ListAuthTokensKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListAuthTokensStatus))
+                {
+                    return new global::Vercel.JsonConverters.ListAuthTokensStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListAuthTokensStatus?))
+                {
+                    return new global::Vercel.JsonConverters.ListAuthTokensStatusNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.DeleteAuthTokenReason))

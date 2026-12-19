@@ -6,7 +6,7 @@ namespace Vercel
     {
         /// <summary>
         /// Create an issuer policy<br/>
-        /// Attach a policy to a KMS issuer that grants a project's deployments permission to sign with it.
+        /// Attach a policy to a KMS issuer. A project grant lets a project's deployments sign with the issuer using their Vercel OIDC token; an OIDC grant lets workloads holding a token from an external OIDC issuer sign with it when the token's claims match.
         /// </summary>
         /// <param name="issuerId">
         /// The ID of the issuer.
@@ -31,7 +31,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create an issuer policy<br/>
-        /// Attach a policy to a KMS issuer that grants a project's deployments permission to sign with it.
+        /// Attach a policy to a KMS issuer. A project grant lets a project's deployments sign with the issuer using their Vercel OIDC token; an OIDC grant lets workloads holding a token from an external OIDC issuer sign with it when the token's claims match.
         /// </summary>
         /// <param name="issuerId">
         /// The ID of the issuer.
@@ -56,7 +56,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create an issuer policy<br/>
-        /// Attach a policy to a KMS issuer that grants a project's deployments permission to sign with it.
+        /// Attach a policy to a KMS issuer. A project grant lets a project's deployments sign with the issuer using their Vercel OIDC token; an OIDC grant lets workloads holding a token from an external OIDC issuer sign with it when the token's claims match.
         /// </summary>
         /// <param name="issuerId">
         /// The ID of the issuer.
@@ -75,7 +75,7 @@ namespace Vercel
         /// The environments for the project grant policy. Each entry is a system environment (production, preview, development) or a custom environment ID (env_...).
         /// </param>
         /// <param name="tokenClaims">
-        /// The claims that KMS should include in signed JWTs for this policy.
+        /// The claims that KMS should include in signed JWTs for this policy. At most 16 KiB as JSON.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

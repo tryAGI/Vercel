@@ -24,17 +24,26 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.NetworkStatus), TypeInfoPropertyName = "NetworkStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PrivateLinkEndpoint))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PrivateLinkEndpointStatus), TypeInfoPropertyName = "PrivateLinkEndpointStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PrivateLinkNetworkEndpoint))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PrivateLinkNetworkEndpointStatus), TypeInfoPropertyName = "PrivateLinkNetworkEndpointStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateNetworkRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateNetworkRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreatePrivateLinkEndpointRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdatePrivateLinkEndpointRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreatePrivateLinkNetworkEndpointRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdatePrivateLinkNetworkEndpointRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.Network>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.PrivateLinkEndpoint>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.PrivateLinkNetworkEndpoint>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.NetworkStatus?), TypeInfoPropertyName = "NullableNetworkStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PrivateLinkEndpointStatus?), TypeInfoPropertyName = "NullablePrivateLinkEndpointStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PrivateLinkNetworkEndpointStatus?), TypeInfoPropertyName = "NullablePrivateLinkNetworkEndpointStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.Network>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.PrivateLinkEndpoint>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.PrivateLinkNetworkEndpoint>))]
     internal sealed partial class NetworkingSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -110,7 +119,11 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.PrivateLinkEndpointStatus)
 
-                    || typeToConvert == typeof(global::Vercel.PrivateLinkEndpointStatus?);
+                    || typeToConvert == typeof(global::Vercel.PrivateLinkEndpointStatus?)
+
+                    || typeToConvert == typeof(global::Vercel.PrivateLinkNetworkEndpointStatus)
+
+                    || typeToConvert == typeof(global::Vercel.PrivateLinkNetworkEndpointStatus?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -135,6 +148,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.PrivateLinkEndpointStatus?))
                 {
                     return new global::Vercel.JsonConverters.PrivateLinkEndpointStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PrivateLinkNetworkEndpointStatus))
+                {
+                    return new global::Vercel.JsonConverters.PrivateLinkNetworkEndpointStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PrivateLinkNetworkEndpointStatus?))
+                {
+                    return new global::Vercel.JsonConverters.PrivateLinkNetworkEndpointStatusNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

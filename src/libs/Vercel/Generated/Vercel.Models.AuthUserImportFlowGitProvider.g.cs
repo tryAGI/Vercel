@@ -19,6 +19,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Entire,
+        /// <summary>
+        ///
+        /// </summary>
         Github,
         /// <summary>
         ///
@@ -52,6 +56,7 @@ namespace Vercel
             {
                 AuthUserImportFlowGitProvider.Bitbucket => "bitbucket",
                 AuthUserImportFlowGitProvider.CursorOrigin => "cursor-origin",
+                AuthUserImportFlowGitProvider.Entire => "entire",
                 AuthUserImportFlowGitProvider.Github => "github",
                 AuthUserImportFlowGitProvider.GithubCustomHost => "github-custom-host",
                 AuthUserImportFlowGitProvider.GithubLimited => "github-limited",
@@ -69,6 +74,7 @@ namespace Vercel
             {
                 "bitbucket" => AuthUserImportFlowGitProvider.Bitbucket,
                 "cursor-origin" => AuthUserImportFlowGitProvider.CursorOrigin,
+                "entire" => AuthUserImportFlowGitProvider.Entire,
                 "github" => AuthUserImportFlowGitProvider.Github,
                 "github-custom-host" => AuthUserImportFlowGitProvider.GithubCustomHost,
                 "github-limited" => AuthUserImportFlowGitProvider.GithubLimited,

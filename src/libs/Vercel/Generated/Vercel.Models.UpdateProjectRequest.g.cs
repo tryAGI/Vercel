@@ -11,7 +11,7 @@ namespace Vercel
     public sealed partial class UpdateProjectRequest
     {
         /// <summary>
-        ///
+        /// Specifies if Vercel adds System Environment Variables to builds and deployments of the project. A new project starts with `true`.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("autoExposeSystemEnvs")]
         public bool? AutoExposeSystemEnvs { get; set; }
@@ -59,7 +59,7 @@ namespace Vercel
         public bool? DirectoryListing { get; set; }
 
         /// <summary>
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, the project keeps its current framework. If you send `null`, the project uses the "Other" preset and Vercel does not detect the framework.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("framework")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateProjectRequestFrameworkJsonConverter))]
@@ -117,7 +117,7 @@ namespace Vercel
         public bool? PreviewDeploymentsDisabled { get; set; }
 
         /// <summary>
-        /// Custom domain suffix for preview deployments. Takes precedence over team-level suffix. Must be a domain owned by the team.
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) for preview deployments of this project. Takes precedence over the team-level suffix. Must be a domain owned by the team.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("previewDeploymentSuffix")]
         public string? PreviewDeploymentSuffix { get; set; }
@@ -154,13 +154,13 @@ namespace Vercel
         public bool? ServerlessFunctionZeroConfigFailover { get; set; }
 
         /// <summary>
-        /// Deployments created before this absolute datetime have Skew Protection disabled. Value is in milliseconds since epoch to match \"createdAt\" fields.
+        /// Deployments created before this absolute datetime have Skew Protection disabled. Value is in milliseconds since epoch to match "createdAt" fields.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("skewProtectionBoundaryAt")]
         public int? SkewProtectionBoundaryAt { get; set; }
 
         /// <summary>
-        /// Deployments created before this rolling window have Skew Protection disabled. Value is in seconds to match \"revalidate\" fields.
+        /// Deployments created before this rolling window have Skew Protection disabled. Value is in seconds to match "revalidate" fields.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("skewProtectionMaxAge")]
         public int? SkewProtectionMaxAge { get; set; }
@@ -308,7 +308,9 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="UpdateProjectRequest" /> class.
         /// </summary>
-        /// <param name="autoExposeSystemEnvs"></param>
+        /// <param name="autoExposeSystemEnvs">
+        /// Specifies if Vercel adds System Environment Variables to builds and deployments of the project. A new project starts with `true`.
+        /// </param>
         /// <param name="autoAssignCustomDomains"></param>
         /// <param name="autoAssignCustomDomainsUpdatedBy"></param>
         /// <param name="buildCommand">
@@ -323,7 +325,7 @@ namespace Vercel
         /// </param>
         /// <param name="directoryListing"></param>
         /// <param name="framework">
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, the project keeps its current framework. If you send `null`, the project uses the "Other" preset and Vercel does not detect the framework.
         /// </param>
         /// <param name="gitForkProtection">
         /// Specifies whether PRs from Git forks should require a team member's authorization before it can be deployed
@@ -349,7 +351,7 @@ namespace Vercel
         /// Specifies whether preview deployments are disabled for this project.
         /// </param>
         /// <param name="previewDeploymentSuffix">
-        /// Custom domain suffix for preview deployments. Takes precedence over team-level suffix. Must be a domain owned by the team.
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) for preview deployments of this project. Takes precedence over the team-level suffix. Must be a domain owned by the team.
         /// </param>
         /// <param name="resourceConfig">
         /// Specifies resource override configuration for the project
@@ -364,10 +366,10 @@ namespace Vercel
         /// Specifies whether Zero Config Failover is enabled for this project.
         /// </param>
         /// <param name="skewProtectionBoundaryAt">
-        /// Deployments created before this absolute datetime have Skew Protection disabled. Value is in milliseconds since epoch to match \"createdAt\" fields.
+        /// Deployments created before this absolute datetime have Skew Protection disabled. Value is in milliseconds since epoch to match "createdAt" fields.
         /// </param>
         /// <param name="skewProtectionMaxAge">
-        /// Deployments created before this rolling window have Skew Protection disabled. Value is in seconds to match \"revalidate\" fields.
+        /// Deployments created before this rolling window have Skew Protection disabled. Value is in seconds to match "revalidate" fields.
         /// </param>
         /// <param name="skewProtectionAllowedDomains">
         /// Cross-site domains allowed to fetch skew-protected assets (hostnames, optionally with leading wildcard like *.example.com).

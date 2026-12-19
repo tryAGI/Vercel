@@ -33,6 +33,7 @@ namespace Vercel
             ref global::Vercel.GetProjectsGitForkProtection? gitForkProtection,
             ref string? limit,
             ref string? search,
+            ref string? ids,
             ref string? repo,
             ref string? repoId,
             ref string? repoUrl,
@@ -55,6 +56,7 @@ namespace Vercel
             global::Vercel.GetProjectsGitForkProtection? gitForkProtection,
             string? limit,
             string? search,
+            string? ids,
             string? repo,
             string? repoId,
             string? repoUrl,
@@ -102,6 +104,10 @@ namespace Vercel
         /// <param name="search">
         /// Search projects by the name field
         /// </param>
+        /// <param name="ids">
+        /// Filter results by project IDs. Accepts up to 100 comma-separated IDs. Without `limit`, returns every requested project.<br/>
+        /// Example: prj_12HKQaOmR5t5Uy6vdcQsNIiZgHGB,prj_9MhD2FaSaLwCGbSVJvdSjPGcIOsV
+        /// </param>
         /// <param name="repo">
         /// Filter results by repo. Also used for project count
         /// </param>
@@ -131,7 +137,7 @@ namespace Vercel
         /// Example: 1
         /// </param>
         /// <param name="buildMachineTypes">
-        /// Filter results by effective build machine types. Accepts comma-separated values. Use \"elastic\" for projects with elastic selection and \"default\" for projects without a build machine type set.<br/>
+        /// Filter results by effective build machine types. Accepts comma-separated values. Use "elastic" for projects with elastic selection and "default" for projects without a build machine type set.<br/>
         /// Example: default,enhanced
         /// </param>
         /// <param name="buildQueueConfiguration">
@@ -147,13 +153,14 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>> GetProjectsAsync(
+        public async global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared4765e3a2571255a4>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>> GetProjectsAsync(
             string? from = default,
             double? since = default,
             double? until = default,
             global::Vercel.GetProjectsGitForkProtection? gitForkProtection = default,
             string? limit = default,
             string? search = default,
+            string? ids = default,
             string? repo = default,
             string? repoId = default,
             string? repoUrl = default,
@@ -177,6 +184,7 @@ namespace Vercel
                 gitForkProtection: gitForkProtection,
                 limit: limit,
                 search: search,
+                ids: ids,
                 repo: repo,
                 repoId: repoId,
                 repoUrl: repoUrl,
@@ -221,6 +229,10 @@ namespace Vercel
         /// <param name="search">
         /// Search projects by the name field
         /// </param>
+        /// <param name="ids">
+        /// Filter results by project IDs. Accepts up to 100 comma-separated IDs. Without `limit`, returns every requested project.<br/>
+        /// Example: prj_12HKQaOmR5t5Uy6vdcQsNIiZgHGB,prj_9MhD2FaSaLwCGbSVJvdSjPGcIOsV
+        /// </param>
         /// <param name="repo">
         /// Filter results by repo. Also used for project count
         /// </param>
@@ -250,7 +262,7 @@ namespace Vercel
         /// Example: 1
         /// </param>
         /// <param name="buildMachineTypes">
-        /// Filter results by effective build machine types. Accepts comma-separated values. Use \"elastic\" for projects with elastic selection and \"default\" for projects without a build machine type set.<br/>
+        /// Filter results by effective build machine types. Accepts comma-separated values. Use "elastic" for projects with elastic selection and "default" for projects without a build machine type set.<br/>
         /// Example: default,enhanced
         /// </param>
         /// <param name="buildQueueConfiguration">
@@ -266,13 +278,14 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>>> GetProjectsAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared4765e3a2571255a4>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>>> GetProjectsAsResponseAsync(
             string? from = default,
             double? since = default,
             double? until = default,
             global::Vercel.GetProjectsGitForkProtection? gitForkProtection = default,
             string? limit = default,
             string? search = default,
+            string? ids = default,
             string? repo = default,
             string? repoId = default,
             string? repoUrl = default,
@@ -299,6 +312,7 @@ namespace Vercel
                 gitForkProtection: ref gitForkProtection,
                 limit: ref limit,
                 search: ref search,
+                ids: ref ids,
                 repo: ref repo,
                 repoId: ref repoId,
                 repoUrl: ref repoUrl,
@@ -346,6 +360,7 @@ namespace Vercel
                                 .AddOptionalParameter("gitForkProtection", gitForkProtection?.ToValueString())
                                 .AddOptionalParameter("limit", limit)
                                 .AddOptionalParameter("search", search)
+                                .AddOptionalParameter("ids", ids)
                                 .AddOptionalParameter("repo", repo)
                                 .AddOptionalParameter("repoId", repoId)
                                 .AddOptionalParameter("repoUrl", repoUrl)
@@ -406,6 +421,7 @@ namespace Vercel
                     gitForkProtection: gitForkProtection,
                     limit: limit,
                     search: search,
+                    ids: ids,
                     repo: repo,
                     repoId: repoId,
                     repoUrl: repoUrl,
@@ -621,7 +637,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_400 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_400,
                                     responseBody: __content_400,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -653,7 +669,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_401 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_401 is { Length: > 0 } ? __content_401 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_401,
                                     responseBody: __content_401,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -685,7 +701,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_403 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
                                     responseBody: __content_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -717,7 +733,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_404 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
                                     responseBody: __content_404,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -749,7 +765,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_410 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_410 is { Length: > 0 } ? __content_410 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_410,
                                     responseBody: __content_410,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -779,9 +795,9 @@ namespace Vercel
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                                    var __value = global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>.FromJson(__content, JsonSerializerContext) ??
+                                    var __value = global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared4765e3a2571255a4>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>.FromJson(__content, JsonSerializerContext) ??
                                         throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
-                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>>(
+                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared4765e3a2571255a4>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Vercel.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -791,7 +807,7 @@ namespace Vercel
                                 {
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -811,9 +827,9 @@ namespace Vercel
                 #endif
                                     ).ConfigureAwait(false);
 
-                                    var __value = await global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                    var __value = await global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared4765e3a2571255a4>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
                                         throw new global::System.InvalidOperationException("Response deserialization failed.");
-                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>>(
+                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared4765e3a2571255a4>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Vercel.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -836,7 +852,7 @@ namespace Vercel
 
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

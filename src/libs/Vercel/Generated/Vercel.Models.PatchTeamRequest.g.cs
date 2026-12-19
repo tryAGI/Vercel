@@ -38,7 +38,7 @@ namespace Vercel
         public string? Name { get; set; }
 
         /// <summary>
-        /// Suffix that will be used for all preview deployments.<br/>
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) that will be used for all preview deployments.<br/>
         /// Example: example.dev
         /// </summary>
         /// <example>example.dev</example>
@@ -239,7 +239,7 @@ namespace Vercel
         /// Example: My Team
         /// </param>
         /// <param name="previewDeploymentSuffix">
-        /// Suffix that will be used for all preview deployments.<br/>
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) that will be used for all preview deployments.<br/>
         /// Example: example.dev
         /// </param>
         /// <param name="regenerateInviteCode">

@@ -9,13 +9,13 @@ namespace Vercel
         /// List Invocations
         /// </summary>
         /// <param name="provider">
-        /// Repository provider (e.g., \"github\").
+        /// Repository provider (e.g., "github").
         /// </param>
         /// <param name="repository">
-        /// Repository slug (e.g., \"vercel/next.js\").
+        /// Repository slug (e.g., "vercel/next.js").
         /// </param>
         /// <param name="branchName">
-        /// Branch name (e.g., \"main\").
+        /// Branch name (e.g., "main").
         /// </param>
         /// <param name="snapshot">
         /// Snapshot/commit hash.
@@ -67,13 +67,13 @@ namespace Vercel
         /// List Invocations
         /// </summary>
         /// <param name="provider">
-        /// Repository provider (e.g., \"github\").
+        /// Repository provider (e.g., "github").
         /// </param>
         /// <param name="repository">
-        /// Repository slug (e.g., \"vercel/next.js\").
+        /// Repository slug (e.g., "vercel/next.js").
         /// </param>
         /// <param name="branchName">
-        /// Branch name (e.g., \"main\").
+        /// Branch name (e.g., "main").
         /// </param>
         /// <param name="snapshot">
         /// Snapshot/commit hash.

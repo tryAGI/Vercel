@@ -19,28 +19,49 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemBillingPlan), TypeInfoPropertyName = "OrganizationTeamListItemBillingPlan2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemDsyncMode), TypeInfoPropertyName = "OrganizationTeamListItemDsyncMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemSaml))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemSamlConnection))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemSamlDirectory))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState), TypeInfoPropertyName = "OrganizationTeamListItemSamlDirectorySyncState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemSsoMode), TypeInfoPropertyName = "OrganizationTeamListItemSsoMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeam))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamBillingPlan), TypeInfoPropertyName = "OrganizationTeamBillingPlan2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamDsyncMode), TypeInfoPropertyName = "OrganizationTeamDsyncMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamSsoMode), TypeInfoPropertyName = "OrganizationTeamSsoMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationDirectorySyncGroup))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateOrganizationRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.UpdateOrganizationRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.AddOrganizationTeamRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PutOrganizationTeamDsyncRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode), TypeInfoPropertyName = "PutOrganizationTeamDsyncRequestDsyncMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PutOrganizationDsyncGroupRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListOrganizationTeamsBillingPlan), TypeInfoPropertyName = "ListOrganizationTeamsBillingPlan2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListOrganizationsResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.Organization>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.ListOrganizationsResponseOrganization>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListOrganizationsResponseOrganization))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListOrganizationTeamsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.OrganizationTeamListItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.RemoveOrganizationTeamResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PutOrganizationTeamDsyncResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode), TypeInfoPropertyName = "PutOrganizationTeamDsyncResponseDsyncMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListOrganizationDsyncGroupsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Vercel.OrganizationDirectorySyncGroup>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemBillingPlan?), TypeInfoPropertyName = "NullableOrganizationTeamListItemBillingPlan2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemDsyncMode?), TypeInfoPropertyName = "NullableOrganizationTeamListItemDsyncMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState?), TypeInfoPropertyName = "NullableOrganizationTeamListItemSamlDirectorySyncState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamListItemSsoMode?), TypeInfoPropertyName = "NullableOrganizationTeamListItemSsoMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamBillingPlan?), TypeInfoPropertyName = "NullableOrganizationTeamBillingPlan2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamDsyncMode?), TypeInfoPropertyName = "NullableOrganizationTeamDsyncMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.OrganizationTeamSsoMode?), TypeInfoPropertyName = "NullableOrganizationTeamSsoMode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.Organization>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode?), TypeInfoPropertyName = "NullablePutOrganizationTeamDsyncRequestDsyncMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.ListOrganizationTeamsBillingPlan?), TypeInfoPropertyName = "NullableListOrganizationTeamsBillingPlan2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode?), TypeInfoPropertyName = "NullablePutOrganizationTeamDsyncResponseDsyncMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.ListOrganizationsResponseOrganization>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.OrganizationTeamListItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.OrganizationDirectorySyncGroup>))]
     internal sealed partial class OrganizationsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -118,6 +139,10 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemDsyncMode?)
 
+                    || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState)
+
+                    || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState?)
+
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSsoMode)
 
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSsoMode?)
@@ -132,7 +157,19 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.OrganizationTeamSsoMode)
 
-                    || typeToConvert == typeof(global::Vercel.OrganizationTeamSsoMode?);
+                    || typeToConvert == typeof(global::Vercel.OrganizationTeamSsoMode?)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode?)
+
+                    || typeToConvert == typeof(global::Vercel.ListOrganizationTeamsBillingPlan)
+
+                    || typeToConvert == typeof(global::Vercel.ListOrganizationTeamsBillingPlan?)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode)
+
+                    || typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -157,6 +194,16 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.OrganizationTeamListItemDsyncMode?))
                 {
                     return new global::Vercel.JsonConverters.OrganizationTeamListItemDsyncModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationTeamListItemSamlDirectorySyncStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSamlDirectorySyncState?))
+                {
+                    return new global::Vercel.JsonConverters.OrganizationTeamListItemSamlDirectorySyncStateNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.OrganizationTeamListItemSsoMode))
@@ -197,6 +244,36 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.OrganizationTeamSsoMode?))
                 {
                     return new global::Vercel.JsonConverters.OrganizationTeamSsoModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationTeamDsyncRequestDsyncModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncRequestDsyncMode?))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationTeamDsyncRequestDsyncModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListOrganizationTeamsBillingPlan))
+                {
+                    return new global::Vercel.JsonConverters.ListOrganizationTeamsBillingPlanJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.ListOrganizationTeamsBillingPlan?))
+                {
+                    return new global::Vercel.JsonConverters.ListOrganizationTeamsBillingPlanNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationTeamDsyncResponseDsyncModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.PutOrganizationTeamDsyncResponseDsyncMode?))
+                {
+                    return new global::Vercel.JsonConverters.PutOrganizationTeamDsyncResponseDsyncModeNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

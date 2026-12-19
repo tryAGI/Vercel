@@ -11,6 +11,24 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botCategory")]
+        public string? BotCategory { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botName")]
+        public string? BotName { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("botStatus")]
+        public string? BotStatus { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("browserName")]
         public string? BrowserName { get; set; }
 
@@ -43,6 +61,12 @@ namespace Vercel
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("groupId")]
         public string? GroupId { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("isBot")]
+        public string? IsBot { get; set; }
 
         /// <summary>
         ///
@@ -145,12 +169,16 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="AggregatePageviewsResponseDataVariant1Item" /> class.
         /// </summary>
         /// <param name="timestamp"></param>
+        /// <param name="botCategory"></param>
+        /// <param name="botName"></param>
+        /// <param name="botStatus"></param>
         /// <param name="browserName"></param>
         /// <param name="country"></param>
         /// <param name="deviceType"></param>
         /// <param name="environment"></param>
         /// <param name="flags"></param>
         /// <param name="groupId"></param>
+        /// <param name="isBot"></param>
         /// <param name="osName"></param>
         /// <param name="projectId"></param>
         /// <param name="projectName"></param>
@@ -170,12 +198,16 @@ namespace Vercel
 #endif
         public AggregatePageviewsResponseDataVariant1Item(
             global::System.DateTime timestamp,
+            string? botCategory,
+            string? botName,
+            string? botStatus,
             string? browserName,
             string? country,
             string? deviceType,
             string? environment,
             string? flags,
             string? groupId,
+            string? isBot,
             string? osName,
             string? projectId,
             string? projectName,
@@ -191,12 +223,16 @@ namespace Vercel
             string? utmTerm,
             string? visitorId)
         {
+            this.BotCategory = botCategory;
+            this.BotName = botName;
+            this.BotStatus = botStatus;
             this.BrowserName = browserName;
             this.Country = country;
             this.DeviceType = deviceType;
             this.Environment = environment;
             this.Flags = flags;
             this.GroupId = groupId;
+            this.IsBot = isBot;
             this.OsName = osName;
             this.ProjectId = projectId;
             this.ProjectName = projectName;

@@ -39,6 +39,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        LowUtilization,
+        /// <summary>
+        ///
+        /// </summary>
         OomFailure,
         /// <summary>
         ///
@@ -69,6 +73,7 @@ namespace Vercel
                 CreateProjectRequestResourceConfigBuildMachineElasticReason.HighPeakDisk => "high-peak-disk",
                 CreateProjectRequestResourceConfigBuildMachineElasticReason.HighPeakMemory => "high-peak-memory",
                 CreateProjectRequestResourceConfigBuildMachineElasticReason.LongBuildDuration => "long-build-duration",
+                CreateProjectRequestResourceConfigBuildMachineElasticReason.LowUtilization => "low-utilization",
                 CreateProjectRequestResourceConfigBuildMachineElasticReason.OomFailure => "oom-failure",
                 CreateProjectRequestResourceConfigBuildMachineElasticReason.ShortBuildDuration => "short-build-duration",
                 CreateProjectRequestResourceConfigBuildMachineElasticReason.SustainedHighCpu => "sustained-high-cpu",
@@ -89,6 +94,7 @@ namespace Vercel
                 "high-peak-disk" => CreateProjectRequestResourceConfigBuildMachineElasticReason.HighPeakDisk,
                 "high-peak-memory" => CreateProjectRequestResourceConfigBuildMachineElasticReason.HighPeakMemory,
                 "long-build-duration" => CreateProjectRequestResourceConfigBuildMachineElasticReason.LongBuildDuration,
+                "low-utilization" => CreateProjectRequestResourceConfigBuildMachineElasticReason.LowUtilization,
                 "oom-failure" => CreateProjectRequestResourceConfigBuildMachineElasticReason.OomFailure,
                 "short-build-duration" => CreateProjectRequestResourceConfigBuildMachineElasticReason.ShortBuildDuration,
                 "sustained-high-cpu" => CreateProjectRequestResourceConfigBuildMachineElasticReason.SustainedHighCpu,

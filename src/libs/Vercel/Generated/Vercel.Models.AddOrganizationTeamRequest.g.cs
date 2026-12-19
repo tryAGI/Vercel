@@ -9,7 +9,7 @@ namespace Vercel
     public sealed partial class AddOrganizationTeamRequest
     {
         /// <summary>
-        /// Whether to create a new team under the organization (\"create\") or link an existing one (\"link\").
+        /// Whether to create a new team under the organization ("create") or link an existing one ("link").
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("mode")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AddOrganizationTeamRequestModeJsonConverter))]
@@ -35,8 +35,10 @@ namespace Vercel
         public string? Name { get; set; }
 
         /// <summary>
-        ///
+        /// The billing plan for the child team. Required for `mode: "link"`. Optional for `mode: "create"` (defaults to `platform`). A `platform` child team runs on Pro, and its usage rolls up to the organization's billing team. An `enterprise` child team draws down the organization's Flex commit. The API cannot delete an `enterprise` child team.<br/>
+        /// Example: platform
         /// </summary>
+        /// <example>platform</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("billingPlan")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AddOrganizationTeamRequestBillingPlanJsonConverter))]
         public global::Vercel.AddOrganizationTeamRequestBillingPlan? BillingPlan { get; set; }
@@ -51,7 +53,7 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="AddOrganizationTeamRequest" /> class.
         /// </summary>
         /// <param name="mode">
-        /// Whether to create a new team under the organization (\"create\") or link an existing one (\"link\").
+        /// Whether to create a new team under the organization ("create") or link an existing one ("link").
         /// </param>
         /// <param name="teamId">
         /// The ID of an existing team to add to the organization (link mode).
@@ -62,7 +64,10 @@ namespace Vercel
         /// <param name="name">
         /// The display name for a new team. Required in create mode; rejected in link mode.
         /// </param>
-        /// <param name="billingPlan"></param>
+        /// <param name="billingPlan">
+        /// The billing plan for the child team. Required for `mode: "link"`. Optional for `mode: "create"` (defaults to `platform`). A `platform` child team runs on Pro, and its usage rolls up to the organization's billing team. An `enterprise` child team draws down the organization's Flex commit. The API cannot delete an `enterprise` child team.<br/>
+        /// Example: platform
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif

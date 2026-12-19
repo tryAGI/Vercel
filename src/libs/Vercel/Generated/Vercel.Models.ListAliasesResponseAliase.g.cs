@@ -66,7 +66,7 @@ namespace Vercel
         /// The microfrontends for the alias including the routing configuration
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("microfrontends")]
-        public global::Vercel.AutoSDKShareda43c8be44c1b9566? Microfrontends { get; set; }
+        public global::Vercel.AutoSDKSharedefdea00360c6f172? Microfrontends { get; set; }
 
         /// <summary>
         /// The unique identifier of the project<br/>
@@ -179,7 +179,7 @@ namespace Vercel
             double? deletedAt,
             global::Vercel.ListAliasesResponseAliaseDeployment? deployment,
             string? deploymentId,
-            global::Vercel.AutoSDKShareda43c8be44c1b9566? microfrontends,
+            global::Vercel.AutoSDKSharedefdea00360c6f172? microfrontends,
             string? projectId,
             object? protectionBypass,
             string? redirect,

@@ -22,6 +22,12 @@ namespace Vercel
         public required string CreatedBy { get; set; }
 
         /// <summary>
+        /// Who created the version. Unset on versions created before it was recorded.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("creator")]
+        public global::Vercel.StageRedirectsResponseVersionCreator? Creator { get; set; }
+
+        /// <summary>
         /// The unique identifier for the version.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
@@ -86,6 +92,9 @@ namespace Vercel
         /// <param name="alias">
         /// The staging link for previewing redirects in this version.
         /// </param>
+        /// <param name="creator">
+        /// Who created the version. Unset on versions created before it was recorded.
+        /// </param>
         /// <param name="isLive">
         /// Whether this version is currently live in production.
         /// </param>
@@ -107,6 +116,7 @@ namespace Vercel
             string key,
             double lastModified,
             string? alias,
+            global::Vercel.StageRedirectsResponseVersionCreator? creator,
             bool? isLive,
             bool? isStaging,
             string? name,
@@ -114,6 +124,7 @@ namespace Vercel
         {
             this.Alias = alias;
             this.CreatedBy = createdBy ?? throw new global::System.ArgumentNullException(nameof(createdBy));
+            this.Creator = creator;
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.IsLive = isLive;
             this.IsStaging = isStaging;

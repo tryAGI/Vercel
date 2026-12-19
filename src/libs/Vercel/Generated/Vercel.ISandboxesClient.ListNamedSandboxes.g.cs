@@ -9,7 +9,7 @@ namespace Vercel
         /// Retrieves a paginated list of named sandboxes belonging to a specific project. Results can be sorted by creation time or name, and optionally filtered by name prefix or status. Overdue sessions for running and stopping sandboxes are recovered before returning the page, so an entry may no longer match its queried status after recovery.
         /// </summary>
         /// <param name="project">
-        /// The unique identifier or name of the project to list named sandboxes for.<br/>
+        /// The unique identifier or name of the project to list named sandboxes for. Required unless using a Vercel OIDC token scoped to a project.<br/>
         /// Example: prj_abc123
         /// </param>
         /// <param name="limit">
@@ -35,7 +35,7 @@ namespace Vercel
         /// Filter named sandboxes by status. Only valid when sortBy is createdAt.
         /// </param>
         /// <param name="tags">
-        /// Filter sandboxes by tag. Format: \"key:value\". Only one tag filter is supported at a time.
+        /// Filter sandboxes by tag. Format: "key:value". Only one tag filter is supported at a time.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -64,7 +64,7 @@ namespace Vercel
         /// Retrieves a paginated list of named sandboxes belonging to a specific project. Results can be sorted by creation time or name, and optionally filtered by name prefix or status. Overdue sessions for running and stopping sandboxes are recovered before returning the page, so an entry may no longer match its queried status after recovery.
         /// </summary>
         /// <param name="project">
-        /// The unique identifier or name of the project to list named sandboxes for.<br/>
+        /// The unique identifier or name of the project to list named sandboxes for. Required unless using a Vercel OIDC token scoped to a project.<br/>
         /// Example: prj_abc123
         /// </param>
         /// <param name="limit">
@@ -90,7 +90,7 @@ namespace Vercel
         /// Filter named sandboxes by status. Only valid when sortBy is createdAt.
         /// </param>
         /// <param name="tags">
-        /// Filter sandboxes by tag. Format: \"key:value\". Only one tag filter is supported at a time.
+        /// Filter sandboxes by tag. Format: "key:value". Only one tag filter is supported at a time.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l

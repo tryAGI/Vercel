@@ -4,7 +4,8 @@
 namespace Vercel
 {
     /// <summary>
-    /// High-level category of the service
+    /// FOCUS category of the service. `Other` for services without a closer FOCUS category. The Vercel category is in `x_ServiceCategory`.<br/>
+    /// Example: Networking
     /// </summary>
     public enum ListBillingChargesResponseServiceCategory
     {

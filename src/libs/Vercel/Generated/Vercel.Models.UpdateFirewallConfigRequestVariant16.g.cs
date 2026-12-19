@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Disable a managed rule
+    /// Update log headers configuration
     /// </summary>
     public sealed partial class UpdateFirewallConfigRequestVariant16
     {
@@ -12,20 +12,23 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("action")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Action { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant16ActionJsonConverter))]
+        public global::Vercel.UpdateFirewallConfigRequestVariant16Action Action { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
-        public string? Id { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant16IdJsonConverter))]
+        public global::Vercel.UpdateFirewallConfigRequestVariant16Id? Id { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("value")]
-        public string? Value { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.UpdateFirewallConfigRequestVariant16ValueVariant1?, global::System.Collections.Generic.IList<string>, global::Vercel.UpdateFirewallConfigRequestVariant16ValueVariant3?>))]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Vercel.OneOf<global::Vercel.UpdateFirewallConfigRequestVariant16ValueVariant1?, global::System.Collections.Generic.IList<string>, global::Vercel.UpdateFirewallConfigRequestVariant16ValueVariant3?> Value { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -36,18 +39,18 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant16" /> class.
         /// </summary>
+        /// <param name="value"></param>
         /// <param name="action"></param>
         /// <param name="id"></param>
-        /// <param name="value"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateFirewallConfigRequestVariant16(
-            string action,
-            string? id,
-            string? value)
+            global::Vercel.OneOf<global::Vercel.UpdateFirewallConfigRequestVariant16ValueVariant1?, global::System.Collections.Generic.IList<string>, global::Vercel.UpdateFirewallConfigRequestVariant16ValueVariant3?> value,
+            global::Vercel.UpdateFirewallConfigRequestVariant16Action action,
+            global::Vercel.UpdateFirewallConfigRequestVariant16Id? id)
         {
-            this.Action = action ?? throw new global::System.ArgumentNullException(nameof(action));
+            this.Action = action;
             this.Id = id;
             this.Value = value;
         }

@@ -20,7 +20,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedc734cd9afdf7614a> CreateProjectAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedf4ec371acca0a7c9> CreateProjectAsync(
 
             global::Vercel.CreateProjectRequest request,
             string? teamId = default,
@@ -41,7 +41,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKSharedc734cd9afdf7614a>> CreateProjectAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKSharedf4ec371acca0a7c9>> CreateProjectAsResponseAsync(
 
             global::Vercel.CreateProjectRequest request,
             string? teamId = default,
@@ -71,7 +71,7 @@ namespace Vercel
         /// Specifies whether preview deployments are disabled for this project.
         /// </param>
         /// <param name="previewDeploymentSuffix">
-        /// Custom domain suffix for preview deployments. Takes precedence over team-level suffix. Must be a domain owned by the team.
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) for preview deployments of this project. Takes precedence over the team-level suffix. Must be a domain owned by the team.
         /// </param>
         /// <param name="buildCommand">
         /// The build command for this project. When `null` is used this value will be automatically detected
@@ -84,7 +84,7 @@ namespace Vercel
         /// Collection of ENV Variables the Project will use
         /// </param>
         /// <param name="framework">
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, Vercel detects the framework on the first deployment. If you send `null`, the project uses the "Other" preset and Vercel does not detect the framework.
         /// </param>
         /// <param name="gitRepository">
         /// The Git Repository that will be connected to the project. When this is defined, any pushes to the specified connected Git Repository will be automatically deployed
@@ -97,7 +97,7 @@ namespace Vercel
         /// Example: a-project-name
         /// </param>
         /// <param name="ssoProtection">
-        /// The Vercel Auth setting for the project (historically named \"SSO Protection\")
+        /// The Vercel Auth setting for the project (historically named "SSO Protection")
         /// </param>
         /// <param name="sandbox">
         /// Specifies the default region and failover regions for sandboxes created in the project
@@ -126,7 +126,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedc734cd9afdf7614a> CreateProjectAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKSharedf4ec371acca0a7c9> CreateProjectAsync(
             string name,
             string? teamId = default,
             string? slug = default,

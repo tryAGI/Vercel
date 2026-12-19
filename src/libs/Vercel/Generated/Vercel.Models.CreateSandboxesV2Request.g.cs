@@ -12,8 +12,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("networkPolicy")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared9296e9c5692fbba2JsonConverter))]
-        public global::Vercel.AutoSDKShared9296e9c5692fbba2? NetworkPolicy { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared2c08ecd56617c020JsonConverter))]
+        public global::Vercel.AutoSDKShared2c08ecd56617c020? NetworkPolicy { get; set; }
 
         /// <summary>
         /// The runtime environment for the sandbox. Determines the pre-installed language runtimes and tools available.<br/>
@@ -26,7 +26,6 @@ namespace Vercel
         public global::Vercel.CreateSandboxesV2RequestRuntime? Runtime { get; set; }
 
         /// <summary>
-        /// CPU architecture. Inherits a snapshot or single image manifest when omitted. Image indexes default to amd64. Must match the source. ARM64 creation requires API v3 or v4 without runtime and team access.<br/>
         /// Example: arm64
         /// </summary>
         /// <example>arm64</example>
@@ -48,7 +47,13 @@ namespace Vercel
         public global::Vercel.OneOf<global::Vercel.CreateSandboxesV2RequestSourceVariant1, global::Vercel.CreateSandboxesV2RequestSourceVariant2, global::Vercel.CreateSandboxesV2RequestSourceVariant3>? Source { get; set; }
 
         /// <summary>
-        /// The target project slug or ID in which the sandbox will be assigned to.<br/>
+        /// Managed credentials to provision for the sandbox.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("credentials")]
+        public global::Vercel.CreateSandboxesV2RequestCredentials? Credentials { get; set; }
+
+        /// <summary>
+        /// The target project slug or ID in which the sandbox will be assigned to. Required unless using a Vercel OIDC token scoped to a project.<br/>
         /// Example: prj_abc123
         /// </summary>
         /// <example>prj_abc123</example>
@@ -141,6 +146,14 @@ namespace Vercel
         public global::Vercel.OneOf<object, int?>? SnapshotExpiration { get; set; }
 
         /// <summary>
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. It affects only that webhook. When a deadline is closer than the lead time, the webhook is sent right away: at the start of a session whose timeout is shorter, and after each extension that leaves the deadline within the lead time. Defaults to 1 minute. Takes effect from the next session.<br/>
+        /// Example: 300000
+        /// </summary>
+        /// <example>300000</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("expiryNotificationLeadTime")]
+        public int? ExpiryNotificationLeadTime { get; set; }
+
+        /// <summary>
         /// Protect the N most recent snapshots with different expiration/deletion behavior.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("keepLastSnapshots")]
@@ -170,7 +183,6 @@ namespace Vercel
         /// Example: node24
         /// </param>
         /// <param name="architecture">
-        /// CPU architecture. Inherits a snapshot or single image manifest when omitted. Image indexes default to amd64. Must match the source. ARM64 creation requires API v3 or v4 without runtime and team access.<br/>
         /// Example: arm64
         /// </param>
         /// <param name="resources">
@@ -179,8 +191,11 @@ namespace Vercel
         /// <param name="source">
         /// The source from which to initialize the sandbox filesystem. Can be a Git repository, a tarball URL, or an existing snapshot.
         /// </param>
+        /// <param name="credentials">
+        /// Managed credentials to provision for the sandbox.
+        /// </param>
         /// <param name="projectId">
-        /// The target project slug or ID in which the sandbox will be assigned to.<br/>
+        /// The target project slug or ID in which the sandbox will be assigned to. Required unless using a Vercel OIDC token scoped to a project.<br/>
         /// Example: prj_abc123
         /// </param>
         /// <param name="ports">
@@ -226,6 +241,10 @@ namespace Vercel
         /// Default snapshot expiration time in milliseconds. Set to 0 to disable expiration. When set, this value is used as the default expiration for all snapshots created for this sandbox.<br/>
         /// Example: 604800000
         /// </param>
+        /// <param name="expiryNotificationLeadTime">
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. It affects only that webhook. When a deadline is closer than the lead time, the webhook is sent right away: at the start of a session whose timeout is shorter, and after each extension that leaves the deadline within the lead time. Defaults to 1 minute. Takes effect from the next session.<br/>
+        /// Example: 300000
+        /// </param>
         /// <param name="keepLastSnapshots">
         /// Protect the N most recent snapshots with different expiration/deletion behavior.
         /// </param>
@@ -237,11 +256,12 @@ namespace Vercel
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateSandboxesV2Request(
-            global::Vercel.AutoSDKShared9296e9c5692fbba2? networkPolicy,
+            global::Vercel.AutoSDKShared2c08ecd56617c020? networkPolicy,
             global::Vercel.CreateSandboxesV2RequestRuntime? runtime,
             global::Vercel.CreateSandboxesV2RequestArchitecture? architecture,
             global::Vercel.CreateSandboxesV2RequestResources? resources,
             global::Vercel.OneOf<global::Vercel.CreateSandboxesV2RequestSourceVariant1, global::Vercel.CreateSandboxesV2RequestSourceVariant2, global::Vercel.CreateSandboxesV2RequestSourceVariant3>? source,
+            global::Vercel.CreateSandboxesV2RequestCredentials? credentials,
             string? projectId,
             global::System.Collections.Generic.IList<int>? ports,
             string? image,
@@ -254,6 +274,7 @@ namespace Vercel
             string? name,
             bool? persistent,
             global::Vercel.OneOf<object, int?>? snapshotExpiration,
+            int? expiryNotificationLeadTime,
             global::Vercel.CreateSandboxesV2RequestKeepLastSnapshots? keepLastSnapshots,
             global::System.Collections.Generic.Dictionary<string, string>? tags)
         {
@@ -262,6 +283,7 @@ namespace Vercel
             this.Architecture = architecture;
             this.Resources = resources;
             this.Source = source;
+            this.Credentials = credentials;
             this.ProjectId = projectId;
             this.Ports = ports;
             this.Image = image;
@@ -274,6 +296,7 @@ namespace Vercel
             this.Name = name;
             this.Persistent = persistent;
             this.SnapshotExpiration = snapshotExpiration;
+            this.ExpiryNotificationLeadTime = expiryNotificationLeadTime;
             this.KeepLastSnapshots = keepLastSnapshots;
             this.Tags = tags;
         }

@@ -103,7 +103,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("system")]
-        public bool? System { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required bool System { get; set; }
 
         /// <summary>
         ///
@@ -156,6 +157,7 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="RemoveProjectEnvResponseVariant2" /> class.
         /// </summary>
         /// <param name="key"></param>
+        /// <param name="system"></param>
         /// <param name="type"></param>
         /// <param name="value"></param>
         /// <param name="comment"></param>
@@ -180,7 +182,6 @@ namespace Vercel
         /// <param name="sunsetSecretId">
         /// This is used to identify variables that have been migrated from type secret to sensitive.
         /// </param>
-        /// <param name="system"></param>
         /// <param name="target"></param>
         /// <param name="updatedAt"></param>
         /// <param name="updatedBy"></param>
@@ -192,6 +193,7 @@ namespace Vercel
 #endif
         public RemoveProjectEnvResponseVariant2(
             string key,
+            bool system,
             global::Vercel.RemoveProjectEnvResponseVariant2Type type,
             string value,
             string? comment,
@@ -208,7 +210,6 @@ namespace Vercel
             global::Vercel.RemoveProjectEnvResponseVariant2InternalContentHint? internalContentHint,
             string? legacyValue,
             string? sunsetSecretId,
-            bool? system,
             global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.RemoveProjectEnvResponseVariant2TargetItem>, global::Vercel.RemoveProjectEnvResponseVariant2Target?>? target,
             double? updatedAt,
             string? updatedBy,
