@@ -26,7 +26,7 @@ namespace Vercel
         public string? Role { get; set; }
 
         /// <summary>
-        /// The team permissions to set for the member. Permissions must be available to the team and compatible with the team roles assigned to the member.<br/>
+        /// The team permissions to set for the member. Permissions must be available to the team and compatible with the team roles assigned to the member. For confirmed Directory Sync members, omit this field or send the unchanged permission set.<br/>
         /// Example: [CreateProject, FullProductionDeployment]
         /// </summary>
         /// <example>[CreateProject, FullProductionDeployment]</example>
@@ -64,7 +64,7 @@ namespace Vercel
         /// Example: VIEWER
         /// </param>
         /// <param name="teamPermissions">
-        /// The team permissions to set for the member. Permissions must be available to the team and compatible with the team roles assigned to the member.<br/>
+        /// The team permissions to set for the member. Permissions must be available to the team and compatible with the team roles assigned to the member. For confirmed Directory Sync members, omit this field or send the unchanged permission set.<br/>
         /// Example: [CreateProject, FullProductionDeployment]
         /// </param>
         /// <param name="projects"></param>

@@ -67,8 +67,15 @@ namespace Vercel
         /// Example: my-team-url-slug
         /// </param>
         /// <param name="projectId"></param>
-        /// <param name="envVarEnvironments"></param>
-        /// <param name="makeEnvVarsSensitive"></param>
+        /// <param name="envVarPrefix">
+        /// Custom prefix for this connection’s environment variables. For example, `MY_APP` produces `MY_APP_DATABASE_URL`. Use uppercase letters, digits and single underscores between words. Start with a letter. Omit the field or pass `null` or an empty string to keep provider defaults. If a name is reserved, retry with a different prefix on the same resource.
+        /// </param>
+        /// <param name="envVarEnvironments">
+        /// The environments to add the environment variables to. Defaults to `production`, `preview` and `development`. When `makeEnvVarsSensitive` is `true`, defaults to `production` and `preview`. Locked resources can only target `production`, which is also their default.
+        /// </param>
+        /// <param name="makeEnvVarsSensitive">
+        /// When `true`, every environment variable added by this connection is created as `sensitive`, so its value cannot be read after creation. Sensitive environment variables cannot target `development`, so the request fails if `envVarEnvironments` includes `development`.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -78,6 +85,7 @@ namespace Vercel
             string projectId,
             string? teamId = default,
             string? slug = default,
+            string? envVarPrefix = default,
             global::System.Collections.Generic.IList<global::Vercel.AnyOf<global::Vercel.EnvVarEnvironments?, string>>? envVarEnvironments = default,
             bool? makeEnvVarsSensitive = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,

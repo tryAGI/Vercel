@@ -9,7 +9,7 @@ namespace Vercel
     public sealed partial class GetInvoiceResponseDiscount
     {
         /// <summary>
-        /// Discount amount. A dollar-based decimal string.
+        /// Discount amount as submitted by the partner (unrounded). A dollar-based decimal string.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("amount")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -63,7 +63,7 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="GetInvoiceResponseDiscount" /> class.
         /// </summary>
         /// <param name="amount">
-        /// Discount amount. A dollar-based decimal string.
+        /// Discount amount as submitted by the partner (unrounded). A dollar-based decimal string.
         /// </param>
         /// <param name="billingPlanId">
         /// Partner's billing plan ID.

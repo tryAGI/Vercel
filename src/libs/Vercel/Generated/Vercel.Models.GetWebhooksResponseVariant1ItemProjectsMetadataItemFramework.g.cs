@@ -15,6 +15,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Adonisjs,
+        /// <summary>
+        ///
+        /// </summary>
         Angular,
         /// <summary>
         ///
@@ -319,6 +323,7 @@ namespace Vercel
             return value switch
             {
                 GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.ActixWeb => "actix-web",
+                GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.Adonisjs => "adonisjs",
                 GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.Angular => "angular",
                 GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.Ash => "ash",
                 GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.Astro => "astro",
@@ -403,6 +408,7 @@ namespace Vercel
             return value switch
             {
                 "actix-web" => GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.ActixWeb,
+                "adonisjs" => GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.Adonisjs,
                 "angular" => GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.Angular,
                 "ash" => GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.Ash,
                 "astro" => GetWebhooksResponseVariant1ItemProjectsMetadataItemFramework.Astro,

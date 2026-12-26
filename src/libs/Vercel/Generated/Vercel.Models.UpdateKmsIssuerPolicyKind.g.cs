@@ -11,6 +11,14 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AppGrant,
+        /// <summary>
+        ///
+        /// </summary>
+        OidcGrant,
+        /// <summary>
+        ///
+        /// </summary>
         ProjectGrant,
     }
 
@@ -26,6 +34,8 @@ namespace Vercel
         {
             return value switch
             {
+                UpdateKmsIssuerPolicyKind.AppGrant => "app-grant",
+                UpdateKmsIssuerPolicyKind.OidcGrant => "oidc-grant",
                 UpdateKmsIssuerPolicyKind.ProjectGrant => "project-grant",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -37,6 +47,8 @@ namespace Vercel
         {
             return value switch
             {
+                "app-grant" => UpdateKmsIssuerPolicyKind.AppGrant,
+                "oidc-grant" => UpdateKmsIssuerPolicyKind.OidcGrant,
                 "project-grant" => UpdateKmsIssuerPolicyKind.ProjectGrant,
                 _ => null,
             };

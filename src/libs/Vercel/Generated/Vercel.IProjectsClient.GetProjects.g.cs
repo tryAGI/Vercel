@@ -29,6 +29,10 @@ namespace Vercel
         /// <param name="search">
         /// Search projects by the name field
         /// </param>
+        /// <param name="ids">
+        /// Filter results by project IDs. Accepts up to 100 comma-separated IDs. Without `limit`, returns every requested project.<br/>
+        /// Example: prj_12HKQaOmR5t5Uy6vdcQsNIiZgHGB,prj_9MhD2FaSaLwCGbSVJvdSjPGcIOsV
+        /// </param>
         /// <param name="repo">
         /// Filter results by repo. Also used for project count
         /// </param>
@@ -58,7 +62,7 @@ namespace Vercel
         /// Example: 1
         /// </param>
         /// <param name="buildMachineTypes">
-        /// Filter results by effective build machine types. Accepts comma-separated values. Use \"elastic\" for projects with elastic selection and \"default\" for projects without a build machine type set.<br/>
+        /// Filter results by effective build machine types. Accepts comma-separated values. Use "elastic" for projects with elastic selection and "default" for projects without a build machine type set.<br/>
         /// Example: default,enhanced
         /// </param>
         /// <param name="buildQueueConfiguration">
@@ -74,13 +78,14 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>> GetProjectsAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared443e1d9f8bda4290>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>> GetProjectsAsync(
             string? from = default,
             double? since = default,
             double? until = default,
             global::Vercel.GetProjectsGitForkProtection? gitForkProtection = default,
             string? limit = default,
             string? search = default,
+            string? ids = default,
             string? repo = default,
             string? repoId = default,
             string? repoUrl = default,
@@ -121,6 +126,10 @@ namespace Vercel
         /// <param name="search">
         /// Search projects by the name field
         /// </param>
+        /// <param name="ids">
+        /// Filter results by project IDs. Accepts up to 100 comma-separated IDs. Without `limit`, returns every requested project.<br/>
+        /// Example: prj_12HKQaOmR5t5Uy6vdcQsNIiZgHGB,prj_9MhD2FaSaLwCGbSVJvdSjPGcIOsV
+        /// </param>
         /// <param name="repo">
         /// Filter results by repo. Also used for project count
         /// </param>
@@ -150,7 +159,7 @@ namespace Vercel
         /// Example: 1
         /// </param>
         /// <param name="buildMachineTypes">
-        /// Filter results by effective build machine types. Accepts comma-separated values. Use \"elastic\" for projects with elastic selection and \"default\" for projects without a build machine type set.<br/>
+        /// Filter results by effective build machine types. Accepts comma-separated values. Use "elastic" for projects with elastic selection and "default" for projects without a build machine type set.<br/>
         /// Example: default,enhanced
         /// </param>
         /// <param name="buildQueueConfiguration">
@@ -166,13 +175,14 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedc30663411f76e3c9>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>>> GetProjectsAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared443e1d9f8bda4290>, global::Vercel.GetProjectsResponseVariant2, global::Vercel.GetProjectsResponseVariant3>>> GetProjectsAsResponseAsync(
             string? from = default,
             double? since = default,
             double? until = default,
             global::Vercel.GetProjectsGitForkProtection? gitForkProtection = default,
             string? limit = default,
             string? search = default,
+            string? ids = default,
             string? repo = default,
             string? repoId = default,
             string? repoUrl = default,

@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        ClaimsRequired,
+        UnexpectedError,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                GetOrderResponseErrorVariant5Code.ClaimsRequired => "claims-required",
+                GetOrderResponseErrorVariant5Code.UnexpectedError => "unexpected-error",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "claims-required" => GetOrderResponseErrorVariant5Code.ClaimsRequired,
+                "unexpected-error" => GetOrderResponseErrorVariant5Code.UnexpectedError,
                 _ => null,
             };
         }

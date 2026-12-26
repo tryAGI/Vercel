@@ -15,7 +15,7 @@ namespace Vercel
         public global::System.Collections.Generic.IList<string>? Environments { get; set; }
 
         /// <summary>
-        /// The claims that KMS should include in signed JWTs for this policy. Pass null to remove them.
+        /// The claims that KMS should include in signed JWTs for this policy, at most 16 KiB as JSON. Pass null to remove them.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tokenClaims")]
         public object? TokenClaims { get; set; }
@@ -33,7 +33,7 @@ namespace Vercel
         /// The environments for the project grant policy. Each entry is a system environment (production, preview, development) or a custom environment ID (env_...).
         /// </param>
         /// <param name="tokenClaims">
-        /// The claims that KMS should include in signed JWTs for this policy. Pass null to remove them.
+        /// The claims that KMS should include in signed JWTs for this policy, at most 16 KiB as JSON. Pass null to remove them.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

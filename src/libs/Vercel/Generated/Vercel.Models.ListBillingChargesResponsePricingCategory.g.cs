@@ -4,7 +4,8 @@
 namespace Vercel
 {
     /// <summary>
-    /// Pricing model used for the charge.
+    /// `Committed` when commitment credits cover the charge, `Other` when part or all of it is billed instead, such as overage beyond the commitment, and `Standard` for teams without a commitment.<br/>
+    /// Example: Other
     /// </summary>
     public enum ListBillingChargesResponsePricingCategory
     {

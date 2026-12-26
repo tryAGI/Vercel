@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// CPU architecture. Inherits a snapshot or single image manifest when omitted. Image indexes default to amd64. Must match the source. ARM64 creation requires API v3 or v4 without runtime and team access.<br/>
+    /// The CPU architecture of the sandbox. When omitted, the sandbox uses the architecture of its snapshot or image. An image built for both architectures defaults to `amd64`. `arm64` is in beta.<br/>
     /// Example: arm64
     /// </summary>
     public enum CreateSandboxesV4RequestArchitecture

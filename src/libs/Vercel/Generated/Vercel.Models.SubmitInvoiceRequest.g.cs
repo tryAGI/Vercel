@@ -42,7 +42,7 @@ namespace Vercel
         public required global::System.Collections.Generic.IList<global::Vercel.SubmitInvoiceRequestItem> Items { get; set; }
 
         /// <summary>
-        ///
+        /// Invoice discounts. Each discount amount is rounded independently to integer cents and applied as a separate negative line item. The sum of rounded discounts may not exceed the sum of rounded line items.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("discounts")]
         public global::System.Collections.Generic.IList<global::Vercel.SubmitInvoiceRequestDiscount>? Discounts { get; set; }
@@ -54,7 +54,7 @@ namespace Vercel
         public bool? Final { get; set; }
 
         /// <summary>
-        /// Test mode
+        /// Test mode. Creates a `test_mi_...` invoice record without creating a payment-processor invoice or charging the customer. The computed total can be read from the `total` field on Get Invoice (`GET /v1/installations/{integrationConfigurationId}/billing/invoices/{invoiceId}`) and is emitted as `invoiceTotal` in `marketplace.invoice.created` (identified by the `test_` prefix on `invoiceId`). Note: `externalId` uniqueness is still enforced in the same namespace as live invoices for the installation.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("test")]
         public global::Vercel.SubmitInvoiceRequestTest? Test { get; set; }
@@ -81,12 +81,14 @@ namespace Vercel
         /// <param name="memo">
         /// Additional memo for the invoice.
         /// </param>
-        /// <param name="discounts"></param>
+        /// <param name="discounts">
+        /// Invoice discounts. Each discount amount is rounded independently to integer cents and applied as a separate negative line item. The sum of rounded discounts may not exceed the sum of rounded line items.
+        /// </param>
         /// <param name="final">
         /// Set this to `true` if this is the final invoice for the installation. Can only be set when the installation is pending deletion.
         /// </param>
         /// <param name="test">
-        /// Test mode
+        /// Test mode. Creates a `test_mi_...` invoice record without creating a payment-processor invoice or charging the customer. The computed total can be read from the `total` field on Get Invoice (`GET /v1/installations/{integrationConfigurationId}/billing/invoices/{invoiceId}`) and is emitted as `invoiceTotal` in `marketplace.invoice.created` (identified by the `test_` prefix on `invoiceId`). Note: `externalId` uniqueness is still enforced in the same namespace as live invoices for the installation.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

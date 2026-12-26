@@ -97,6 +97,12 @@ namespace Vercel
         public bool? EnableFunctionsBeta { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("buildMachine")]
+        public global::Vercel.CreateProjectRequestResourceConfigBuildMachine? BuildMachine { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -123,6 +129,7 @@ namespace Vercel
         /// <param name="isNSNBDisabled"></param>
         /// <param name="buildQueue"></param>
         /// <param name="enableFunctionsBeta"></param>
+        /// <param name="buildMachine"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -140,7 +147,8 @@ namespace Vercel
             global::Vercel.CreateProjectRequestResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition,
             bool? isNSNBDisabled,
             global::Vercel.CreateProjectRequestResourceConfigBuildQueue? buildQueue,
-            bool? enableFunctionsBeta)
+            bool? enableFunctionsBeta,
+            global::Vercel.CreateProjectRequestResourceConfigBuildMachine? buildMachine)
         {
             this.BuildMachineType = buildMachineType;
             this.Fluid = fluid;
@@ -156,6 +164,7 @@ namespace Vercel
             this.IsNSNBDisabled = isNSNBDisabled;
             this.BuildQueue = buildQueue;
             this.EnableFunctionsBeta = enableFunctionsBeta;
+            this.BuildMachine = buildMachine;
         }
 
         /// <summary>

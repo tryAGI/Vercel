@@ -35,7 +35,7 @@ namespace Vercel
         public bool? PreviewDeploymentsDisabled { get; set; }
 
         /// <summary>
-        /// Custom domain suffix for preview deployments. Takes precedence over team-level suffix. Must be a domain owned by the team.
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) for preview deployments of this project. Takes precedence over the team-level suffix. Must be a domain owned by the team.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("previewDeploymentSuffix")]
         public string? PreviewDeploymentSuffix { get; set; }
@@ -65,7 +65,7 @@ namespace Vercel
         public global::System.Collections.Generic.IList<global::Vercel.CreateProjectRequestEnvironmentVariable>? EnvironmentVariables { get; set; }
 
         /// <summary>
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, Vercel detects the framework on the first deployment. If you send `null`, the project uses the "Other" preset and Vercel does not detect the framework.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("framework")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.CreateProjectRequestFrameworkJsonConverter))]
@@ -100,7 +100,7 @@ namespace Vercel
         public bool? SkipGitConnectDuringLink { get; set; }
 
         /// <summary>
-        /// The Vercel Auth setting for the project (historically named \"SSO Protection\")
+        /// The Vercel Auth setting for the project (historically named "SSO Protection")
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("ssoProtection")]
         public global::Vercel.CreateProjectRequestSsoProtection? SsoProtection { get; set; }
@@ -186,7 +186,7 @@ namespace Vercel
         /// Specifies whether preview deployments are disabled for this project.
         /// </param>
         /// <param name="previewDeploymentSuffix">
-        /// Custom domain suffix for preview deployments. Takes precedence over team-level suffix. Must be a domain owned by the team.
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) for preview deployments of this project. Takes precedence over the team-level suffix. Must be a domain owned by the team.
         /// </param>
         /// <param name="buildCommand">
         /// The build command for this project. When `null` is used this value will be automatically detected
@@ -199,7 +199,7 @@ namespace Vercel
         /// Collection of ENV Variables the Project will use
         /// </param>
         /// <param name="framework">
-        /// The framework that is being used for this project. When `null` is used no framework is selected
+        /// The framework for this project. If you do not send this field, Vercel detects the framework on the first deployment. If you send `null`, the project uses the "Other" preset and Vercel does not detect the framework.
         /// </param>
         /// <param name="gitRepository">
         /// The Git Repository that will be connected to the project. When this is defined, any pushes to the specified connected Git Repository will be automatically deployed
@@ -208,7 +208,7 @@ namespace Vercel
         /// The install command for this project. When `null` is used this value will be automatically detected
         /// </param>
         /// <param name="ssoProtection">
-        /// The Vercel Auth setting for the project (historically named \"SSO Protection\")
+        /// The Vercel Auth setting for the project (historically named "SSO Protection")
         /// </param>
         /// <param name="sandbox">
         /// Specifies the default region and failover regions for sandboxes created in the project

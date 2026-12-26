@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Reorder a custom rule
+    /// Update a managed rule group
     /// </summary>
     public sealed partial class UpdateFirewallConfigRequestVariant14
     {
@@ -12,22 +12,23 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("action")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Action { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant14ActionJsonConverter))]
+        public global::Vercel.UpdateFirewallConfigRequestVariant14Action Action { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant14IdJsonConverter))]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Id { get; set; }
+        public required global::Vercel.UpdateFirewallConfigRequestVariant14Id Id { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("value")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required double Value { get; set; }
+        public required global::System.Collections.Generic.Dictionary<string, global::Vercel.UpdateFirewallConfigRequestVariant14Value2> Value { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -38,20 +39,20 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant14" /> class.
         /// </summary>
-        /// <param name="action"></param>
         /// <param name="id"></param>
         /// <param name="value"></param>
+        /// <param name="action"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateFirewallConfigRequestVariant14(
-            string action,
-            string id,
-            double value)
+            global::Vercel.UpdateFirewallConfigRequestVariant14Id id,
+            global::System.Collections.Generic.Dictionary<string, global::Vercel.UpdateFirewallConfigRequestVariant14Value2> value,
+            global::Vercel.UpdateFirewallConfigRequestVariant14Action action)
         {
-            this.Action = action ?? throw new global::System.ArgumentNullException(nameof(action));
-            this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
-            this.Value = value;
+            this.Action = action;
+            this.Id = id;
+            this.Value = value ?? throw new global::System.ArgumentNullException(nameof(value));
         }
 
         /// <summary>

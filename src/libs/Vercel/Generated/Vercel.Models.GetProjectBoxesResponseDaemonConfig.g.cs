@@ -9,6 +9,13 @@ namespace Vercel
     public sealed partial class GetProjectBoxesResponseDaemonConfig
     {
         /// <summary>
+        /// Target CPU architecture. Defaults to amd64.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("architecture")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetProjectBoxesResponseDaemonConfigArchitectureJsonConverter))]
+        public global::Vercel.GetProjectBoxesResponseDaemonConfigArchitecture? Architecture { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("command")]
@@ -43,6 +50,12 @@ namespace Vercel
         public global::Vercel.GetProjectBoxesResponseDaemonConfigLivenessProbe? LivenessProbe { get; set; }
 
         /// <summary>
+        /// ID of the perimeter the daemon runs in. Absent when it runs in none.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("perimeter")]
+        public string? Perimeter { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("resources")]
@@ -67,9 +80,15 @@ namespace Vercel
         /// <param name="image"></param>
         /// <param name="instances"></param>
         /// <param name="resources"></param>
+        /// <param name="architecture">
+        /// Target CPU architecture. Defaults to amd64.
+        /// </param>
         /// <param name="command"></param>
         /// <param name="configuredInstances"></param>
         /// <param name="livenessProbe"></param>
+        /// <param name="perimeter">
+        /// ID of the perimeter the daemon runs in. Absent when it runs in none.
+        /// </param>
         /// <param name="terminationGracePeriodSeconds"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -78,16 +97,20 @@ namespace Vercel
             global::Vercel.GetProjectBoxesResponseDaemonConfigImage image,
             global::Vercel.OneOf<double?, global::System.Collections.Generic.Dictionary<string, double>> instances,
             global::Vercel.GetProjectBoxesResponseDaemonConfigResources resources,
+            global::Vercel.GetProjectBoxesResponseDaemonConfigArchitecture? architecture,
             global::System.Collections.Generic.IList<string>? command,
             global::Vercel.OneOf<double?, global::System.Collections.Generic.Dictionary<string, double>>? configuredInstances,
             global::Vercel.GetProjectBoxesResponseDaemonConfigLivenessProbe? livenessProbe,
+            string? perimeter,
             double? terminationGracePeriodSeconds)
         {
+            this.Architecture = architecture;
             this.Command = command;
             this.ConfiguredInstances = configuredInstances;
             this.Image = image ?? throw new global::System.ArgumentNullException(nameof(image));
             this.Instances = instances;
             this.LivenessProbe = livenessProbe;
+            this.Perimeter = perimeter;
             this.Resources = resources ?? throw new global::System.ArgumentNullException(nameof(resources));
             this.TerminationGracePeriodSeconds = terminationGracePeriodSeconds;
         }

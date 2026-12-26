@@ -58,8 +58,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("validationErrors")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<string>, string>))]
-        public global::Vercel.AnyOf<global::System.Collections.Generic.IList<string>, string>? ValidationErrors { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.PutFirewallConfigRequestRuleValidationErrors?>))]
+        public global::Vercel.AnyOf<global::System.Collections.Generic.IList<string>, global::Vercel.PutFirewallConfigRequestRuleValidationErrors?>? ValidationErrors { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -89,7 +89,7 @@ namespace Vercel
             string? id,
             string? description,
             bool? valid,
-            global::Vercel.AnyOf<global::System.Collections.Generic.IList<string>, string>? validationErrors)
+            global::Vercel.AnyOf<global::System.Collections.Generic.IList<string>, global::Vercel.PutFirewallConfigRequestRuleValidationErrors?>? validationErrors)
         {
             this.Id = id;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));

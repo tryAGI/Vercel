@@ -9,7 +9,7 @@ namespace Vercel
     public sealed partial class AuthTokenScopeVariant1
     {
         /// <summary>
-        ///
+        /// When the scope was first added to the token. Sensitive-action recency (`fresh_user_scope`, `fresh_team_scope`) reads this, so a sign-in that renews an existing scope leaves it alone.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("createdAt")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -20,6 +20,12 @@ namespace Vercel
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expiresAt")]
         public double? ExpiresAt { get; set; }
+
+        /// <summary>
+        /// When a sign-in last renewed this scope on the token, if one has since `createdAt`. On a token minted from another credential, the sign-in time of the scope it derives from, which may predate `createdAt`. Token invalidation cutoffs compare against `getScopeAuthTime`, which prefers this. Only sign-ins set it: sudo verification is a step-up on an existing session, not a sign-in, and must not lift a team's cutoff.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("lastAuthenticatedAt")]
+        public double? LastAuthenticatedAt { get; set; }
 
         /// <summary>
         ///
@@ -50,8 +56,13 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="AuthTokenScopeVariant1" /> class.
         /// </summary>
-        /// <param name="createdAt"></param>
+        /// <param name="createdAt">
+        /// When the scope was first added to the token. Sensitive-action recency (`fresh_user_scope`, `fresh_team_scope`) reads this, so a sign-in that renews an existing scope leaves it alone.
+        /// </param>
         /// <param name="expiresAt"></param>
+        /// <param name="lastAuthenticatedAt">
+        /// When a sign-in last renewed this scope on the token, if one has since `createdAt`. On a token minted from another credential, the sign-in time of the scope it derives from, which may predate `createdAt`. Token invalidation cutoffs compare against `getScopeAuthTime`, which prefers this. Only sign-ins set it: sudo verification is a step-up on an existing session, not a sign-in, and must not lift a team's cutoff.
+        /// </param>
         /// <param name="origin"></param>
         /// <param name="sudo"></param>
         /// <param name="type"></param>
@@ -61,12 +72,14 @@ namespace Vercel
         public AuthTokenScopeVariant1(
             double createdAt,
             double? expiresAt,
+            double? lastAuthenticatedAt,
             global::Vercel.AuthTokenScopeVariant1Origin? origin,
             global::Vercel.AuthTokenScopeVariant1Sudo? sudo,
             global::Vercel.AuthTokenScopeVariant1Type type)
         {
             this.CreatedAt = createdAt;
             this.ExpiresAt = expiresAt;
+            this.LastAuthenticatedAt = lastAuthenticatedAt;
             this.Origin = origin;
             this.Sudo = sudo;
             this.Type = type;

@@ -6,39 +6,58 @@ namespace Vercel
     /// <summary>
     ///
     /// </summary>
-    public sealed partial class UpdateFirewallConfigRequestVariant11ValueAction
+    public enum UpdateFirewallConfigRequestVariant11ValueAction
     {
         /// <summary>
         ///
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("mitigate")]
-        public global::Vercel.UpdateFirewallConfigRequestVariant11ValueActionMitigate? Mitigate { get; set; }
-
+        Bypass,
         /// <summary>
-        /// Additional properties that are not explicitly defined in the schema
+        ///
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonExtensionData]
-        public global::System.Collections.Generic.IDictionary<string, object> AdditionalProperties { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
-
+        Challenge,
         /// <summary>
-        /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant11ValueAction" /> class.
+        ///
         /// </summary>
-        /// <param name="mitigate"></param>
-#if NET7_0_OR_GREATER
-        [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
-#endif
-        public UpdateFirewallConfigRequestVariant11ValueAction(
-            global::Vercel.UpdateFirewallConfigRequestVariant11ValueActionMitigate? mitigate)
+        Deny,
+        /// <summary>
+        ///
+        /// </summary>
+        Log,
+    }
+
+    /// <summary>
+    /// Enum extensions to do fast conversions without the reflection.
+    /// </summary>
+    public static class UpdateFirewallConfigRequestVariant11ValueActionExtensions
+    {
+        /// <summary>
+        /// Converts an enum to a string.
+        /// </summary>
+        public static string ToValueString(this UpdateFirewallConfigRequestVariant11ValueAction value)
         {
-            this.Mitigate = mitigate;
+            return value switch
+            {
+                UpdateFirewallConfigRequestVariant11ValueAction.Bypass => "bypass",
+                UpdateFirewallConfigRequestVariant11ValueAction.Challenge => "challenge",
+                UpdateFirewallConfigRequestVariant11ValueAction.Deny => "deny",
+                UpdateFirewallConfigRequestVariant11ValueAction.Log => "log",
+                _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
+            };
         }
-
         /// <summary>
-        /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant11ValueAction" /> class.
+        /// Converts an string to a enum.
         /// </summary>
-        public UpdateFirewallConfigRequestVariant11ValueAction()
+        public static UpdateFirewallConfigRequestVariant11ValueAction? ToEnum(string value)
         {
+            return value switch
+            {
+                "bypass" => UpdateFirewallConfigRequestVariant11ValueAction.Bypass,
+                "challenge" => UpdateFirewallConfigRequestVariant11ValueAction.Challenge,
+                "deny" => UpdateFirewallConfigRequestVariant11ValueAction.Deny,
+                "log" => UpdateFirewallConfigRequestVariant11ValueAction.Log,
+                _ => null,
+            };
         }
-
     }
 }

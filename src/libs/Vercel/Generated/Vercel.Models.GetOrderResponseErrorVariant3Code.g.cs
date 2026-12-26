@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        PriceMismatch,
+        TldOutage,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                GetOrderResponseErrorVariant3Code.PriceMismatch => "price-mismatch",
+                GetOrderResponseErrorVariant3Code.TldOutage => "tld-outage",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "price-mismatch" => GetOrderResponseErrorVariant3Code.PriceMismatch,
+                "tld-outage" => GetOrderResponseErrorVariant3Code.TldOutage,
                 _ => null,
             };
         }

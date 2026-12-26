@@ -4,38 +4,44 @@
 namespace Vercel
 {
     /// <summary>
-    /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of this at the team level as a default policy that gets applied to new projects.
+    /// Deprecated. Use /v1/settings/deployment-retention instead.
     /// </summary>
+    [global::System.Obsolete("This model marked as deprecated.")]
     public sealed partial class GetProjectResponseDeploymentExpiration
     {
         /// <summary>
         /// Minimum number of production deployments to keep for this project, even if they are over the production expiration limit.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("deploymentsToKeep")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public double? DeploymentsToKeep { get; set; }
 
         /// <summary>
         /// Number of days to keep non-production deployments (mostly preview deployments) before soft deletion.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expirationDays")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public double? ExpirationDays { get; set; }
 
         /// <summary>
         /// Number of days to keep canceled deployments before soft deletion.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expirationDaysCanceled")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public double? ExpirationDaysCanceled { get; set; }
 
         /// <summary>
         /// Number of days to keep errored deployments before soft deletion.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expirationDaysErrored")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public double? ExpirationDaysErrored { get; set; }
 
         /// <summary>
         /// Number of days to keep production deployments before soft deletion.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expirationDaysProduction")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public double? ExpirationDaysProduction { get; set; }
 
         /// <summary>

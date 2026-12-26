@@ -35,6 +35,12 @@ namespace Vercel
         public required string OrganizationId { get; set; }
 
         /// <summary>
+        /// Whether the user must sign in again, for example with SSO, to access the organization. Present when listing organizations.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("requiresAuthentication")]
+        public bool? RequiresAuthentication { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("slug")]
@@ -87,6 +93,9 @@ namespace Vercel
         /// <param name="name">
         /// The organization's display name. Optional: organizations created before the name attribute existed have no stored value. New orgs always get one (provided or slug-derived) via the service layer.
         /// </param>
+        /// <param name="requiresAuthentication">
+        /// Whether the user must sign in again, for example with SSO, to access the organization. Present when listing organizations.
+        /// </param>
         /// <param name="userRole">
         /// The authenticated user's role in the organization. Present on read endpoints when the user holds an organization role.
         /// </param>
@@ -102,12 +111,14 @@ namespace Vercel
             string updatedAt,
             string? avatar,
             string? name,
+            bool? requiresAuthentication,
             string? userRole)
         {
             this.Avatar = avatar;
             this.CreatedAt = createdAt ?? throw new global::System.ArgumentNullException(nameof(createdAt));
             this.Name = name;
             this.OrganizationId = organizationId ?? throw new global::System.ArgumentNullException(nameof(organizationId));
+            this.RequiresAuthentication = requiresAuthentication;
             this.Slug = slug ?? throw new global::System.ArgumentNullException(nameof(slug));
             this.TeamCount = teamCount;
             this.TeamId = teamId ?? throw new global::System.ArgumentNullException(nameof(teamId));

@@ -9,6 +9,12 @@ namespace Vercel
     public sealed partial class BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant7OptionsVariant1
     {
         /// <summary>
+        /// Discounts for the initial purchase and recurring billing. Requires subscription_price_write.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("discounts")]
+        public global::System.Collections.Generic.IList<global::Vercel.BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant7OptionsVariant1Discount>? Discounts { get; set; }
+
+        /// <summary>
         /// The current plan being replaced by this purchase
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("fromPlan")]
@@ -57,6 +63,9 @@ namespace Vercel
         /// <param name="planId">
         /// The ID of the plan to subscribe to
         /// </param>
+        /// <param name="discounts">
+        /// Discounts for the initial purchase and recurring billing. Requires subscription_price_write.
+        /// </param>
         /// <param name="fromPlan">
         /// The current plan being replaced by this purchase
         /// </param>
@@ -77,12 +86,14 @@ namespace Vercel
 #endif
         public BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant7OptionsVariant1(
             string planId,
+            global::System.Collections.Generic.IList<global::Vercel.BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant7OptionsVariant1Discount>? discounts,
             global::Vercel.BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant7OptionsVariant1FromPlan? fromPlan,
             global::System.Collections.Generic.IList<global::Vercel.BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant7OptionsVariant1PlanItemPrice>? planItemPrices,
             global::System.Collections.Generic.IList<global::Vercel.BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant7OptionsVariant1PlanItemQuantitie>? planItemQuantities,
             string? rateVariantKey,
             global::Vercel.BuyCreditsResponseVariant2PurchaseIntentConfigurationVariant7OptionsVariant1Transition? transition)
         {
+            this.Discounts = discounts;
             this.FromPlan = fromPlan;
             this.PlanId = planId ?? throw new global::System.ArgumentNullException(nameof(planId));
             this.PlanItemPrices = planItemPrices;

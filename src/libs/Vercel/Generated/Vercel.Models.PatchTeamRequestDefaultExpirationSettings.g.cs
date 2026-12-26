@@ -4,8 +4,9 @@
 namespace Vercel
 {
     /// <summary>
-    ///
+    /// Deprecated. Use /v1/settings/deployment-retention instead.
     /// </summary>
+    [global::System.Obsolete("This model marked as deprecated.")]
     public sealed partial class PatchTeamRequestDefaultExpirationSettings
     {
         /// <summary>
@@ -15,6 +16,7 @@ namespace Vercel
         /// <example>1y</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("expiration")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.PatchTeamRequestDefaultExpirationSettingsExpirationJsonConverter))]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Vercel.PatchTeamRequestDefaultExpirationSettingsExpiration? Expiration { get; set; }
 
         /// <summary>
@@ -24,6 +26,7 @@ namespace Vercel
         /// <example>1y</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("expirationProduction")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.PatchTeamRequestDefaultExpirationSettingsExpirationProductionJsonConverter))]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Vercel.PatchTeamRequestDefaultExpirationSettingsExpirationProduction? ExpirationProduction { get; set; }
 
         /// <summary>
@@ -33,6 +36,7 @@ namespace Vercel
         /// <example>1y</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("expirationCanceled")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.PatchTeamRequestDefaultExpirationSettingsExpirationCanceledJsonConverter))]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Vercel.PatchTeamRequestDefaultExpirationSettingsExpirationCanceled? ExpirationCanceled { get; set; }
 
         /// <summary>
@@ -42,18 +46,21 @@ namespace Vercel
         /// <example>1y</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("expirationErrored")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.PatchTeamRequestDefaultExpirationSettingsExpirationErroredJsonConverter))]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Vercel.PatchTeamRequestDefaultExpirationSettingsExpirationErrored? ExpirationErrored { get; set; }
 
         /// <summary>
         /// When true, opts a Pro team out of the upcoming deployment-storage retention reduce. Does not change expiration settings. Unmetered teams also require acknowledgeStorageBilling.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("keepCurrentRetention")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public bool? KeepCurrentRetention { get; set; }
 
         /// <summary>
         /// Required with keepCurrentRetention for unmetered Pro teams; acknowledges that keeping current retention will incur storage billing on a later date.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("acknowledgeStorageBilling")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public bool? AcknowledgeStorageBilling { get; set; }
 
         /// <summary>
