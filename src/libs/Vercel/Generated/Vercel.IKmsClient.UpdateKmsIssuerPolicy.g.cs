@@ -6,7 +6,7 @@ namespace Vercel
     {
         /// <summary>
         /// Update an issuer policy<br/>
-        /// Update an existing KMS issuer policy's environments or token claims.
+        /// Update an existing KMS issuer policy. A project grant's environments, an OIDC grant's claim matchers, and the token claims of a project, App or OIDC grant can change. An OIDC grant keeps its `grantId` when its matchers change; its issuer URL can't change, so changing issuers is a delete and a create.
         /// </summary>
         /// <param name="issuerId">
         /// The ID of the issuer.
@@ -15,7 +15,7 @@ namespace Vercel
         /// The issuer policy kind.
         /// </param>
         /// <param name="policyKey">
-        /// The policy identifier.
+        /// The kind's public ID: the project ID, Connect client ID, App ID, integration ID, or OIDC grant's grantId.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -39,7 +39,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Update an issuer policy<br/>
-        /// Update an existing KMS issuer policy's environments or token claims.
+        /// Update an existing KMS issuer policy. A project grant's environments, an OIDC grant's claim matchers, and the token claims of a project, App or OIDC grant can change. An OIDC grant keeps its `grantId` when its matchers change; its issuer URL can't change, so changing issuers is a delete and a create.
         /// </summary>
         /// <param name="issuerId">
         /// The ID of the issuer.
@@ -48,7 +48,7 @@ namespace Vercel
         /// The issuer policy kind.
         /// </param>
         /// <param name="policyKey">
-        /// The policy identifier.
+        /// The kind's public ID: the project ID, Connect client ID, App ID, integration ID, or OIDC grant's grantId.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -72,7 +72,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Update an issuer policy<br/>
-        /// Update an existing KMS issuer policy's environments or token claims.
+        /// Update an existing KMS issuer policy. A project grant's environments, an OIDC grant's claim matchers, and the token claims of a project, App or OIDC grant can change. An OIDC grant keeps its `grantId` when its matchers change; its issuer URL can't change, so changing issuers is a delete and a create.
         /// </summary>
         /// <param name="issuerId">
         /// The ID of the issuer.
@@ -81,7 +81,7 @@ namespace Vercel
         /// The issuer policy kind.
         /// </param>
         /// <param name="policyKey">
-        /// The policy identifier.
+        /// The kind's public ID: the project ID, Connect client ID, App ID, integration ID, or OIDC grant's grantId.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -93,7 +93,7 @@ namespace Vercel
         /// The environments for the project grant policy. Each entry is a system environment (production, preview, development) or a custom environment ID (env_...).
         /// </param>
         /// <param name="tokenClaims">
-        /// The claims that KMS should include in signed JWTs for this policy. Pass null to remove them.
+        /// The claims that KMS should include in signed JWTs for this policy, at most 16 KiB as JSON. Pass null to remove them.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

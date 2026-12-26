@@ -15,6 +15,14 @@ namespace Vercel
         public string? Avatar { get; set; }
 
         /// <summary>
+        /// The display name of an app or integration creator. Not set for users; use `username`.<br/>
+        /// Example: Vercel CLI
+        /// </summary>
+        /// <example>Vercel CLI</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("name")]
+        public string? Name { get; set; }
+
+        /// <summary>
         /// Principal type of the deployment creator.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
@@ -54,6 +62,10 @@ namespace Vercel
         /// <param name="avatar">
         /// The avatar of the user that created the deployment
         /// </param>
+        /// <param name="name">
+        /// The display name of an app or integration creator. Not set for users; use `username`.<br/>
+        /// Example: Vercel CLI
+        /// </param>
         /// <param name="type">
         /// Principal type of the deployment creator.
         /// </param>
@@ -67,10 +79,12 @@ namespace Vercel
         public GetDeploymentResponseVariant3Creator(
             string uid,
             string? avatar,
+            string? name,
             global::Vercel.GetDeploymentResponseVariant3CreatorType? type,
             string? username)
         {
             this.Avatar = avatar;
+            this.Name = name;
             this.Type = type;
             this.Uid = uid ?? throw new global::System.ArgumentNullException(nameof(uid));
             this.Username = username;

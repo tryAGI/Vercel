@@ -8,7 +8,9 @@ namespace Vercel
         /// Retry a terminal Vercel CI invocation attempt<br/>
         /// Retry Invocation
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -30,7 +32,9 @@ namespace Vercel
         /// Retry a terminal Vercel CI invocation attempt<br/>
         /// Retry Invocation
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l

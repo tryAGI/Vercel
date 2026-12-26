@@ -4,26 +4,30 @@
 namespace Vercel
 {
     /// <summary>
-    /// Deployment Protection Trusted Sources
+    /// Deprecated. Use `PATCH /v1/projects/{idOrName}/trusted-sources` instead.
     /// </summary>
+    [global::System.Obsolete("This model marked as deprecated.")]
     public sealed partial class UpdateProjectRequestTrustedSources
     {
         /// <summary>
         /// Allow same-team Vercel CI access to preview and production deployments built from the same repository as the CI run. The deployment source repository, not the current project repository link, is authoritative. Defaults to enabled when not stored. Omitting this field preserves its stored value, including when trustedSources is cleared. Set true explicitly to re-enable.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("enableVercelCiSameRepository")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public bool? EnableVercelCiSameRepository { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("projects")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::System.Collections.Generic.Dictionary<string, global::Vercel.UpdateProjectRequestTrustedSourcesProjects2>? Projects { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("oidcProviders")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Vercel.UpdateProjectRequestTrustedSourcesOidcProvider>>? OidcProviders { get; set; }
 
         /// <summary>

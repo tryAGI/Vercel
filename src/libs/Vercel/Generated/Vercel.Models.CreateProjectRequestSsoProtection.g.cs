@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// The Vercel Auth setting for the project (historically named \"SSO Protection\")
+    /// The Vercel Auth setting for the project (historically named "SSO Protection")
     /// </summary>
     public sealed partial class CreateProjectRequestSsoProtection
     {

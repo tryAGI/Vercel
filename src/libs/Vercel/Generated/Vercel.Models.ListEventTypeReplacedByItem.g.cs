@@ -51,11 +51,19 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AdminProjectTransferRequestCanceled,
+        /// <summary>
+        ///
+        /// </summary>
         AdminSamlIdpMaterialDeleted,
         /// <summary>
         ///
         /// </summary>
         AdminSamlIdpMaterialSet,
+        /// <summary>
+        ///
+        /// </summary>
+        AdminSamlLoginProviderChanged,
         /// <summary>
         ///
         /// </summary>
@@ -127,11 +135,19 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiAgentUsageBillingConsent,
+        /// <summary>
+        ///
+        /// </summary>
         AiAlertInvestigation,
         /// <summary>
         ///
         /// </summary>
         AiCodeReview,
+        /// <summary>
+        ///
+        /// </summary>
+        AiCodeReviewScope,
         /// <summary>
         ///
         /// </summary>
@@ -155,6 +171,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiGatewayAiTracingRetentionUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         AiGatewayApiKeyCreated,
         /// <summary>
         ///
@@ -168,6 +188,18 @@ namespace Vercel
         ///
         /// </summary>
         AiGatewayAutoReloadUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayAutoRouterCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayAutoRouterDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayAutoRouterUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -207,6 +239,50 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiGatewayInferenceHooksConsentGiven,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksEndpointUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksHeadersCleared,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksHeadersUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksOptionChanged,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksPreviousSigningSecretRetired,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksRemoved,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksSettingsUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksSigningSecretCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksSigningSecretRotated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayInferenceHooksToggled,
+        /// <summary>
+        ///
+        /// </summary>
         AiGatewayInferenceRegionsUpdated,
         /// <summary>
         ///
@@ -224,6 +300,10 @@ namespace Vercel
         ///
         /// </summary>
         AiGatewayModelCatalogAlertSettingsUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayPolicyOverrideUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -260,6 +340,26 @@ namespace Vercel
         ///
         /// </summary>
         AiGatewayProviderAllowlistToggled,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayRouterArchived,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayRouterCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayRouterDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayRouterRestored,
+        /// <summary>
+        ///
+        /// </summary>
+        AiGatewayRouterUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -335,7 +435,55 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiVerification,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupAcknowledged,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupDetected,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupInvestigationCompleted,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupInvestigationRequested,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupMuteUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupMuted,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupPublished,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupUnacknowledged,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertGroupUnmuted,
+        /// <summary>
+        ///
+        /// </summary>
         AlertInvestigationProjectAllowlistUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertInvestigationSeverityScopeUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AlertResolved,
         /// <summary>
         ///
         /// </summary>
@@ -415,6 +563,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        ApiKeyUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         AttackModeDisabled,
         /// <summary>
         ///
@@ -431,11 +583,23 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AuthorizationSessionCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        AuthorizationSessionRevoked,
+        /// <summary>
+        ///
+        /// </summary>
         AuthorizeGitDeployment,
         /// <summary>
         ///
         /// </summary>
         AutoExposeSystemEnvs,
+        /// <summary>
+        ///
+        /// </summary>
+        AutomationApprovalChanged,
         /// <summary>
         ///
         /// </summary>
@@ -491,6 +655,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        CodeOwnersAssumeOwners,
+        /// <summary>
+        ///
+        /// </summary>
         CodeOwnersConfigUpdated,
         /// <summary>
         ///
@@ -508,6 +676,10 @@ namespace Vercel
         ///
         /// </summary>
         ConcurrentBuildsUpdate,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectApproveConnectorRequest,
         /// <summary>
         ///
         /// </summary>
@@ -567,6 +739,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        ConnectDeleteConnectorRequest,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectDeleteInstallation,
         /// <summary>
         ///
@@ -599,11 +775,27 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        ConnectProvisionConnectorRequest,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectRejectConnectorRequest,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectRevokeAllTokens,
         /// <summary>
         ///
         /// </summary>
+        ConnectSubmitConnectorRequest,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectUpdateConnector,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectUpdateConnectorRequest,
         /// <summary>
         ///
         /// </summary>
@@ -612,6 +804,10 @@ namespace Vercel
         ///
         /// </summary>
         ConnectUpsertInstallation,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectWithdrawConnectorRequest,
         /// <summary>
         ///
         /// </summary>
@@ -728,6 +924,14 @@ namespace Vercel
         ///
         /// </summary>
         DisconnectBitbucketApp,
+        /// <summary>
+        ///
+        /// </summary>
+        DisconnectEntire,
+        /// <summary>
+        ///
+        /// </summary>
+        DisconnectEntireInstallation,
         /// <summary>
         ///
         /// </summary>
@@ -1119,6 +1323,18 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        FlagsLayerCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        FlagsLayerDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        FlagsLayerUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         FlagsOverridesSigned,
         /// <summary>
         ///
@@ -1155,7 +1371,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        FlatRateCdnMigrationOptOut,
+        /// <summary>
+        ///
+        /// </summary>
         GitIntegrationRepoPush,
+        /// <summary>
+        ///
+        /// </summary>
+        GitRepositoryClaimUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -1271,6 +1495,22 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        IntegrationResourceTokenMinted,
+        /// <summary>
+        ///
+        /// </summary>
+        IntegrationResourceTokenRotationPolicyUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        IntegrationResourceTokenSigningKeyActivated,
+        /// <summary>
+        ///
+        /// </summary>
+        IntegrationResourceTokenSigningKeyRotated,
+        /// <summary>
+        ///
+        /// </summary>
         IntegrationScopeChanged,
         /// <summary>
         ///
@@ -1284,6 +1524,10 @@ namespace Vercel
         ///
         /// </summary>
         InvoiceRefunded,
+        /// <summary>
+        ///
+        /// </summary>
+        InvoiceReissued,
         /// <summary>
         ///
         /// </summary>
@@ -1355,6 +1599,14 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        ManagedProjectConfigUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        ManagedProjectRequestTokenCreated,
+        /// <summary>
+        ///
+        /// </summary>
         ManualDeploymentPromotionCreated,
         /// <summary>
         ///
@@ -1387,6 +1639,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        MessageboardDeleted,
+        /// <summary>
+        ///
+        /// </summary>
         MessageboardGrantCreated,
         /// <summary>
         ///
@@ -1411,6 +1667,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        MessageboardPrivateDeleted,
+        /// <summary>
+        ///
+        /// </summary>
         MessageboardPrivateGrantCreated,
         /// <summary>
         ///
@@ -1428,6 +1688,22 @@ namespace Vercel
         ///
         /// </summary>
         MessageboardPrivateProjectRevoked,
+        /// <summary>
+        ///
+        /// </summary>
+        MessageboardPrivateRestored,
+        /// <summary>
+        ///
+        /// </summary>
+        MessageboardPrivateSyncCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        MessageboardPrivateSyncRemoved,
+        /// <summary>
+        ///
+        /// </summary>
+        MessageboardPrivateUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -1451,7 +1727,23 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        MessageboardRestored,
+        /// <summary>
+        ///
+        /// </summary>
         MessageboardSchemaRegistered,
+        /// <summary>
+        ///
+        /// </summary>
+        MessageboardSyncCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        MessageboardSyncRemoved,
+        /// <summary>
+        ///
+        /// </summary>
+        MessageboardUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -1563,6 +1855,26 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        OrgFirewallConfigModified,
+        /// <summary>
+        ///
+        /// </summary>
+        OrgFirewallConfigPromoted,
+        /// <summary>
+        ///
+        /// </summary>
+        OrganizationAdminGrant,
+        /// <summary>
+        ///
+        /// </summary>
+        OrganizationAdminInviteRevoked,
+        /// <summary>
+        ///
+        /// </summary>
+        OrganizationAdminRemoved,
+        /// <summary>
+        ///
+        /// </summary>
         OrganizationAvatarUpdate,
         /// <summary>
         ///
@@ -1584,6 +1896,10 @@ namespace Vercel
         ///
         /// </summary>
         OrganizationDomainVerificationVerified,
+        /// <summary>
+        ///
+        /// </summary>
+        OrganizationDsyncActivate,
         /// <summary>
         ///
         /// </summary>
@@ -1615,11 +1931,19 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        OrganizationMfaUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         OrganizationNameUpdate,
         /// <summary>
         ///
         /// </summary>
         OrganizationSlugUpdate,
+        /// <summary>
+        ///
+        /// </summary>
+        OrganizationSsoAdopted,
         /// <summary>
         ///
         /// </summary>
@@ -1751,7 +2075,35 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        PerimeterCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        PerimeterDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        PerimeterRenamed,
+        /// <summary>
+        ///
+        /// </summary>
+        PerimeterRolledBack,
+        /// <summary>
+        ///
+        /// </summary>
+        PerimeterUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         Plan,
+        /// <summary>
+        ///
+        /// </summary>
+        PlanCancelationScheduled,
+        /// <summary>
+        ///
+        /// </summary>
+        PlanCancelationUnscheduled,
         /// <summary>
         ///
         /// </summary>
@@ -1775,7 +2127,19 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        PrivatelinkEndpointReconciled,
+        /// <summary>
+        ///
+        /// </summary>
         PrivatelinkEndpointUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        ProductPaused,
+        /// <summary>
+        ///
+        /// </summary>
+        ProductResumed,
         /// <summary>
         ///
         /// </summary>
@@ -1828,6 +2192,10 @@ namespace Vercel
         ///
         /// </summary>
         ProjectBuildLogsAndSourceProtectionUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        ProjectBuildMachineArchitectureUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -2167,6 +2535,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        ProjectRemoveVercelRequestHeadersUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         ProjectRollbackDescriptionUpdated,
         /// <summary>
         ///
@@ -2204,10 +2576,6 @@ namespace Vercel
         ///
         /// </summary>
         ProjectRollingReleaseStarted,
-        /// <summary>
-        ///
-        /// </summary>
-        ProjectRollingReleaseSuggestedActionsGenerated,
         /// <summary>
         ///
         /// </summary>
@@ -2271,6 +2639,26 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        ProjectTransferRequestAccepted,
+        /// <summary>
+        ///
+        /// </summary>
+        ProjectTransferRequestCanceled,
+        /// <summary>
+        ///
+        /// </summary>
+        ProjectTransferRequestCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        ProjectTransferRequestRejected,
+        /// <summary>
+        ///
+        /// </summary>
+        ProjectTransferRequestRejectedByDestination,
+        /// <summary>
+        ///
+        /// </summary>
         ProjectTrustedIps,
         /// <summary>
         ///
@@ -2323,6 +2711,34 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        SamlIdpMaterialDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        SamlIdpMaterialPendingSet,
+        /// <summary>
+        ///
+        /// </summary>
+        SamlIdpMaterialSet,
+        /// <summary>
+        ///
+        /// </summary>
+        SamlIdpMaterialSystemDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        SamlIdpMaterialSystemSet,
+        /// <summary>
+        ///
+        /// </summary>
+        SamlLoginProviderChanged,
+        /// <summary>
+        ///
+        /// </summary>
+        SandboxAiGatewayCredentialsConfigured,
+        /// <summary>
+        ///
+        /// </summary>
         SandboxAliasAssigned,
         /// <summary>
         ///
@@ -2347,7 +2763,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        SandboxExpiryNotificationLeadTimeUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         SandboxNpmCredentialsConfigured,
+        /// <summary>
+        ///
+        /// </summary>
+        SandboxProcessesUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -2384,6 +2808,10 @@ namespace Vercel
         ///
         /// </summary>
         ScheduleInvoked,
+        /// <summary>
+        ///
+        /// </summary>
+        SchedulePayloadRead,
         /// <summary>
         ///
         /// </summary>
@@ -3027,6 +3455,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        VcrImagePulled,
+        /// <summary>
+        ///
+        /// </summary>
         VcrImagePushed,
         /// <summary>
         ///
@@ -3059,7 +3491,19 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        VercelAgentElevatedPermissionsClosed,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelAgentElevatedPermissionsDenied,
+        /// <summary>
+        ///
+        /// </summary>
         VercelAgentElevatedPermissionsRequested,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelAgentSecurityFindingClosed,
         /// <summary>
         ///
         /// </summary>
@@ -3071,11 +3515,23 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        VercelAgentSecurityFindingFixApplied,
+        /// <summary>
+        ///
+        /// </summary>
         VercelAgentSecurityFindingReopened,
         /// <summary>
         ///
         /// </summary>
         VercelAgentSecurityFindingResolved,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelAgentSecurityReviewPolicyDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelAgentSecurityReviewPolicyUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -3111,7 +3567,47 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        VercelCiRepositoryGithubRunnersUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         VercelCiRepositorySettingsUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelCiRunApproved,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelCiRunCanceled,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelCiTaskAnalysisCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelPostgresConnectionLimitChanged,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelPostgresDatabaseCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelPostgresDatabaseDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelPostgresDatabaseTokenCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelPostgresPoolTierChanged,
+        /// <summary>
+        ///
+        /// </summary>
+        VercelPostgresSqlQueryExecuted,
         /// <summary>
         ///
         /// </summary>
@@ -3163,6 +3659,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        WorkflowRunReenqueued,
+        /// <summary>
+        ///
+        /// </summary>
         XaaUpdated,
     }
 
@@ -3188,8 +3688,10 @@ namespace Vercel
                 ListEventTypeReplacedByItem.AdminObservabilityDisabled => "admin-observability-disabled",
                 ListEventTypeReplacedByItem.AdminPlanUpdated => "admin-plan-updated",
                 ListEventTypeReplacedByItem.AdminPreviewDeploymentSuffixClear => "admin-preview-deployment-suffix-clear",
+                ListEventTypeReplacedByItem.AdminProjectTransferRequestCanceled => "admin-project-transfer-request-canceled",
                 ListEventTypeReplacedByItem.AdminSamlIdpMaterialDeleted => "admin-saml-idp-material-deleted",
                 ListEventTypeReplacedByItem.AdminSamlIdpMaterialSet => "admin-saml-idp-material-set",
+                ListEventTypeReplacedByItem.AdminSamlLoginProviderChanged => "admin-saml-login-provider-changed",
                 ListEventTypeReplacedByItem.AdminSamlSpSigningKeyCreated => "admin-saml-sp-signing-key-created",
                 ListEventTypeReplacedByItem.AdminSamlSpSigningKeyUpdated => "admin-saml-sp-signing-key-updated",
                 ListEventTypeReplacedByItem.AdminSecondaryEmailAdded => "admin-secondary-email-added",
@@ -3207,17 +3709,23 @@ namespace Vercel
                 ListEventTypeReplacedByItem.AgenticProvisioningPlanChanged => "agentic-provisioning-plan-changed",
                 ListEventTypeReplacedByItem.AgenticProvisioningTeamCreated => "agentic-provisioning-team-created",
                 ListEventTypeReplacedByItem.AiAgentUsageBilling => "ai-agent-usage-billing",
+                ListEventTypeReplacedByItem.AiAgentUsageBillingConsent => "ai-agent-usage-billing-consent",
                 ListEventTypeReplacedByItem.AiAlertInvestigation => "ai-alert-investigation",
                 ListEventTypeReplacedByItem.AiCodeReview => "ai-code-review",
+                ListEventTypeReplacedByItem.AiCodeReviewScope => "ai-code-review-scope",
                 ListEventTypeReplacedByItem.AiGatewayAccessPolicyCreated => "ai-gateway-access-policy-created",
                 ListEventTypeReplacedByItem.AiGatewayAccessPolicyDeleted => "ai-gateway-access-policy-deleted",
                 ListEventTypeReplacedByItem.AiGatewayAccessPolicyMemberAdded => "ai-gateway-access-policy-member-added",
                 ListEventTypeReplacedByItem.AiGatewayAccessPolicyMemberRemoved => "ai-gateway-access-policy-member-removed",
                 ListEventTypeReplacedByItem.AiGatewayAccessPolicyUpdated => "ai-gateway-access-policy-updated",
+                ListEventTypeReplacedByItem.AiGatewayAiTracingRetentionUpdated => "ai-gateway-ai-tracing-retention-updated",
                 ListEventTypeReplacedByItem.AiGatewayApiKeyCreated => "ai-gateway-api-key-created",
                 ListEventTypeReplacedByItem.AiGatewayApiKeyDeleted => "ai-gateway-api-key-deleted",
                 ListEventTypeReplacedByItem.AiGatewayApiKeyQuotaUpdated => "ai-gateway-api-key-quota-updated",
                 ListEventTypeReplacedByItem.AiGatewayAutoReloadUpdated => "ai-gateway-auto-reload-updated",
+                ListEventTypeReplacedByItem.AiGatewayAutoRouterCreated => "ai-gateway-auto-router-created",
+                ListEventTypeReplacedByItem.AiGatewayAutoRouterDeleted => "ai-gateway-auto-router-deleted",
+                ListEventTypeReplacedByItem.AiGatewayAutoRouterUpdated => "ai-gateway-auto-router-updated",
                 ListEventTypeReplacedByItem.AiGatewayBudgetDefaultUpdated => "ai-gateway-budget-default-updated",
                 ListEventTypeReplacedByItem.AiGatewayByokCredentialCreated => "ai-gateway-byok-credential-created",
                 ListEventTypeReplacedByItem.AiGatewayByokCredentialDeleted => "ai-gateway-byok-credential-deleted",
@@ -3227,11 +3735,23 @@ namespace Vercel
                 ListEventTypeReplacedByItem.AiGatewayGuardrailsUpdated => "ai-gateway-guardrails-updated",
                 ListEventTypeReplacedByItem.AiGatewayHeadquartersUpdated => "ai-gateway-headquarters-updated",
                 ListEventTypeReplacedByItem.AiGatewayHipaaComplianceToggled => "ai-gateway-hipaa-compliance-toggled",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksConsentGiven => "ai-gateway-inference-hooks-consent-given",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksEndpointUpdated => "ai-gateway-inference-hooks-endpoint-updated",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksHeadersCleared => "ai-gateway-inference-hooks-headers-cleared",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksHeadersUpdated => "ai-gateway-inference-hooks-headers-updated",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksOptionChanged => "ai-gateway-inference-hooks-option-changed",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksPreviousSigningSecretRetired => "ai-gateway-inference-hooks-previous-signing-secret-retired",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksRemoved => "ai-gateway-inference-hooks-removed",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksSettingsUpdated => "ai-gateway-inference-hooks-settings-updated",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksSigningSecretCreated => "ai-gateway-inference-hooks-signing-secret-created",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksSigningSecretRotated => "ai-gateway-inference-hooks-signing-secret-rotated",
+                ListEventTypeReplacedByItem.AiGatewayInferenceHooksToggled => "ai-gateway-inference-hooks-toggled",
                 ListEventTypeReplacedByItem.AiGatewayInferenceRegionsUpdated => "ai-gateway-inference-regions-updated",
                 ListEventTypeReplacedByItem.AiGatewayMemberBudgetChanges => "ai-gateway-member-budget-changes",
                 ListEventTypeReplacedByItem.AiGatewayModelAllowlistModelsUpdated => "ai-gateway-model-allowlist-models-updated",
                 ListEventTypeReplacedByItem.AiGatewayModelAllowlistToggled => "ai-gateway-model-allowlist-toggled",
                 ListEventTypeReplacedByItem.AiGatewayModelCatalogAlertSettingsUpdated => "ai-gateway-model-catalog-alert-settings-updated",
+                ListEventTypeReplacedByItem.AiGatewayPolicyOverrideUpdated => "ai-gateway-policy-override-updated",
                 ListEventTypeReplacedByItem.AiGatewayPrivateModelCreated => "ai-gateway-private-model-created",
                 ListEventTypeReplacedByItem.AiGatewayPrivateModelDeleted => "ai-gateway-private-model-deleted",
                 ListEventTypeReplacedByItem.AiGatewayPrivateModelUpdated => "ai-gateway-private-model-updated",
@@ -3241,6 +3761,11 @@ namespace Vercel
                 ListEventTypeReplacedByItem.AiGatewayPromptTrainingOptOutToggled => "ai-gateway-prompt-training-opt-out-toggled",
                 ListEventTypeReplacedByItem.AiGatewayProviderAllowlistProvidersUpdated => "ai-gateway-provider-allowlist-providers-updated",
                 ListEventTypeReplacedByItem.AiGatewayProviderAllowlistToggled => "ai-gateway-provider-allowlist-toggled",
+                ListEventTypeReplacedByItem.AiGatewayRouterArchived => "ai-gateway-router-archived",
+                ListEventTypeReplacedByItem.AiGatewayRouterCreated => "ai-gateway-router-created",
+                ListEventTypeReplacedByItem.AiGatewayRouterDeleted => "ai-gateway-router-deleted",
+                ListEventTypeReplacedByItem.AiGatewayRouterRestored => "ai-gateway-router-restored",
+                ListEventTypeReplacedByItem.AiGatewayRouterUpdated => "ai-gateway-router-updated",
                 ListEventTypeReplacedByItem.AiGatewayRuleCreated => "ai-gateway-rule-created",
                 ListEventTypeReplacedByItem.AiGatewayRuleDeleted => "ai-gateway-rule-deleted",
                 ListEventTypeReplacedByItem.AiGatewayRuleUpdated => "ai-gateway-rule-updated",
@@ -3259,7 +3784,19 @@ namespace Vercel
                 ListEventTypeReplacedByItem.AiGatewayZeroDataRetentionToggled => "ai-gateway-zero-data-retention-toggled",
                 ListEventTypeReplacedByItem.AiOmniagent => "ai-omniagent",
                 ListEventTypeReplacedByItem.AiSecurityReview => "ai-security-review",
+                ListEventTypeReplacedByItem.AiVerification => "ai-verification",
+                ListEventTypeReplacedByItem.AlertGroupAcknowledged => "alert-group-acknowledged",
+                ListEventTypeReplacedByItem.AlertGroupDetected => "alert-group-detected",
+                ListEventTypeReplacedByItem.AlertGroupInvestigationCompleted => "alert-group-investigation-completed",
+                ListEventTypeReplacedByItem.AlertGroupInvestigationRequested => "alert-group-investigation-requested",
+                ListEventTypeReplacedByItem.AlertGroupMuteUpdated => "alert-group-mute-updated",
+                ListEventTypeReplacedByItem.AlertGroupMuted => "alert-group-muted",
+                ListEventTypeReplacedByItem.AlertGroupPublished => "alert-group-published",
+                ListEventTypeReplacedByItem.AlertGroupUnacknowledged => "alert-group-unacknowledged",
+                ListEventTypeReplacedByItem.AlertGroupUnmuted => "alert-group-unmuted",
                 ListEventTypeReplacedByItem.AlertInvestigationProjectAllowlistUpdated => "alert-investigation-project-allowlist-updated",
+                ListEventTypeReplacedByItem.AlertInvestigationSeverityScopeUpdated => "alert-investigation-severity-scope-updated",
+                ListEventTypeReplacedByItem.AlertResolved => "alert-resolved",
                 ListEventTypeReplacedByItem.AlertRuleCreated => "alert-rule-created",
                 ListEventTypeReplacedByItem.AlertRuleDeleted => "alert-rule-deleted",
                 ListEventTypeReplacedByItem.AlertRuleUpdated => "alert-rule-updated",
@@ -3279,12 +3816,16 @@ namespace Vercel
                 ListEventTypeReplacedByItem.AliasUserScopedAccessRequested => "alias-user-scoped-access-requested",
                 ListEventTypeReplacedByItem.AliasUserScopedAccessRevoked => "alias-user-scoped-access-revoked",
                 ListEventTypeReplacedByItem.AliasesAssigned => "aliases-assigned",
+                ListEventTypeReplacedByItem.ApiKeyUpdated => "api-key-updated",
                 ListEventTypeReplacedByItem.AttackModeDisabled => "attack-mode-disabled",
                 ListEventTypeReplacedByItem.AttackModeEnabled => "attack-mode-enabled",
                 ListEventTypeReplacedByItem.AuditLogExportDownloaded => "audit-log-export-downloaded",
                 ListEventTypeReplacedByItem.AuditLogExportRequested => "audit-log-export-requested",
+                ListEventTypeReplacedByItem.AuthorizationSessionCreated => "authorization-session-created",
+                ListEventTypeReplacedByItem.AuthorizationSessionRevoked => "authorization-session-revoked",
                 ListEventTypeReplacedByItem.AuthorizeGitDeployment => "authorize-git-deployment",
                 ListEventTypeReplacedByItem.AutoExposeSystemEnvs => "auto-expose-system-envs",
+                ListEventTypeReplacedByItem.AutomationApprovalChanged => "automation-approval-changed",
                 ListEventTypeReplacedByItem.Avatar => "avatar",
                 ListEventTypeReplacedByItem.BillingSettingsUpdated => "billing-settings-updated",
                 ListEventTypeReplacedByItem.BulkRedirectsSettingsUpdated => "bulk-redirects-settings-updated",
@@ -3298,11 +3839,13 @@ namespace Vercel
                 ListEventTypeReplacedByItem.CertRenew => "cert-renew",
                 ListEventTypeReplacedByItem.CertReplace => "cert-replace",
                 ListEventTypeReplacedByItem.CertSystemCreate => "cert-system-create",
+                ListEventTypeReplacedByItem.CodeOwnersAssumeOwners => "code-owners-assume-owners",
                 ListEventTypeReplacedByItem.CodeOwnersConfigUpdated => "code-owners-config-updated",
                 ListEventTypeReplacedByItem.ComplianceDocumentDownloaded => "compliance-document-downloaded",
                 ListEventTypeReplacedByItem.ComplianceDocumentPreviewed => "compliance-document-previewed",
                 ListEventTypeReplacedByItem.ComplianceDocumentsBulkDownloaded => "compliance-documents-bulk-downloaded",
                 ListEventTypeReplacedByItem.ConcurrentBuildsUpdate => "concurrent-builds-update",
+                ListEventTypeReplacedByItem.ConnectApproveConnectorRequest => "connect-approve-connector-request",
                 ListEventTypeReplacedByItem.ConnectAttachProject => "connect-attach-project",
                 ListEventTypeReplacedByItem.ConnectBitbucket => "connect-bitbucket",
                 ListEventTypeReplacedByItem.ConnectBitbucketApp => "connect-bitbucket-app",
@@ -3317,6 +3860,7 @@ namespace Vercel
                 ListEventTypeReplacedByItem.ConnectCreateConnector => "connect-create-connector",
                 ListEventTypeReplacedByItem.ConnectCreateMcpEventSubscription => "connect-create-mcp-event-subscription",
                 ListEventTypeReplacedByItem.ConnectDeleteConnector => "connect-delete-connector",
+                ListEventTypeReplacedByItem.ConnectDeleteConnectorRequest => "connect-delete-connector-request",
                 ListEventTypeReplacedByItem.ConnectDeleteInstallation => "connect-delete-installation",
                 ListEventTypeReplacedByItem.ConnectDetachProject => "connect-detach-project",
                 ListEventTypeReplacedByItem.ConnectGithub => "connect-github",
@@ -3325,10 +3869,15 @@ namespace Vercel
                 ListEventTypeReplacedByItem.ConnectGitlab => "connect-gitlab",
                 ListEventTypeReplacedByItem.ConnectGitlabApp => "connect-gitlab-app",
                 ListEventTypeReplacedByItem.ConnectImportTokens => "connect-import-tokens",
+                ListEventTypeReplacedByItem.ConnectProvisionConnectorRequest => "connect-provision-connector-request",
+                ListEventTypeReplacedByItem.ConnectRejectConnectorRequest => "connect-reject-connector-request",
                 ListEventTypeReplacedByItem.ConnectRevokeAllTokens => "connect-revoke-all-tokens",
+                ListEventTypeReplacedByItem.ConnectSubmitConnectorRequest => "connect-submit-connector-request",
                 ListEventTypeReplacedByItem.ConnectUpdateConnector => "connect-update-connector",
+                ListEventTypeReplacedByItem.ConnectUpdateConnectorRequest => "connect-update-connector-request",
                 ListEventTypeReplacedByItem.ConnectUpdateTriggerDestinations => "connect-update-trigger-destinations",
                 ListEventTypeReplacedByItem.ConnectUpsertInstallation => "connect-upsert-installation",
+                ListEventTypeReplacedByItem.ConnectWithdrawConnectorRequest => "connect-withdraw-connector-request",
                 ListEventTypeReplacedByItem.CustomAlertCreated => "custom-alert-created",
                 ListEventTypeReplacedByItem.CustomAlertDeleted => "custom-alert-deleted",
                 ListEventTypeReplacedByItem.CustomAlertUpdated => "custom-alert-updated",
@@ -3358,6 +3907,8 @@ namespace Vercel
                 ListEventTypeReplacedByItem.DeploymentUndeleted => "deployment-undeleted",
                 ListEventTypeReplacedByItem.DisabledIntegrationInstallationRemoved => "disabled-integration-installation-removed",
                 ListEventTypeReplacedByItem.DisconnectBitbucketApp => "disconnect-bitbucket-app",
+                ListEventTypeReplacedByItem.DisconnectEntire => "disconnect-entire",
+                ListEventTypeReplacedByItem.DisconnectEntireInstallation => "disconnect-entire-installation",
                 ListEventTypeReplacedByItem.DisconnectGithub => "disconnect-github",
                 ListEventTypeReplacedByItem.DisconnectGithubCustomHost => "disconnect-github-custom-host",
                 ListEventTypeReplacedByItem.DisconnectGithubLimited => "disconnect-github-limited",
@@ -3455,6 +4006,9 @@ namespace Vercel
                 ListEventTypeReplacedByItem.FlagsConnectionCreated => "flags-connection-created",
                 ListEventTypeReplacedByItem.FlagsConnectionDeleted => "flags-connection-deleted",
                 ListEventTypeReplacedByItem.FlagsExplorerSubscription => "flags-explorer-subscription",
+                ListEventTypeReplacedByItem.FlagsLayerCreated => "flags-layer-created",
+                ListEventTypeReplacedByItem.FlagsLayerDeleted => "flags-layer-deleted",
+                ListEventTypeReplacedByItem.FlagsLayerUpdated => "flags-layer-updated",
                 ListEventTypeReplacedByItem.FlagsOverridesSigned => "flags-overrides-signed",
                 ListEventTypeReplacedByItem.FlagsSdkKey => "flags-sdk-key",
                 ListEventTypeReplacedByItem.FlagsSdkKeyAdded => "flags-sdk-key-added",
@@ -3464,7 +4018,9 @@ namespace Vercel
                 ListEventTypeReplacedByItem.FlagsSettings => "flags-settings",
                 ListEventTypeReplacedByItem.FlagsTransferred => "flags-transferred",
                 ListEventTypeReplacedByItem.FlatRateCdnAutoUpgradeConsent => "flat-rate-cdn-auto-upgrade-consent",
+                ListEventTypeReplacedByItem.FlatRateCdnMigrationOptOut => "flat-rate-cdn-migration-opt-out",
                 ListEventTypeReplacedByItem.GitIntegrationRepoPush => "git-integration-repo-push",
+                ListEventTypeReplacedByItem.GitRepositoryClaimUpdated => "git-repository-claim-updated",
                 ListEventTypeReplacedByItem.GitAccountIntegrationLinkAdded => "git_account_integration_link_added",
                 ListEventTypeReplacedByItem.GlobalConfigBackupRestored => "global-config-backup-restored",
                 ListEventTypeReplacedByItem.GlobalConfigCreated => "global-config-created",
@@ -3493,10 +4049,15 @@ namespace Vercel
                 ListEventTypeReplacedByItem.IntegrationPreviousSecretRevoked => "integration-previous-secret-revoked",
                 ListEventTypeReplacedByItem.IntegrationResourceRedisCommandExecuted => "integration-resource-redis-command-executed",
                 ListEventTypeReplacedByItem.IntegrationResourceSqlQueryExecuted => "integration-resource-sql-query-executed",
+                ListEventTypeReplacedByItem.IntegrationResourceTokenMinted => "integration-resource-token-minted",
+                ListEventTypeReplacedByItem.IntegrationResourceTokenRotationPolicyUpdated => "integration-resource-token-rotation-policy-updated",
+                ListEventTypeReplacedByItem.IntegrationResourceTokenSigningKeyActivated => "integration-resource-token-signing-key-activated",
+                ListEventTypeReplacedByItem.IntegrationResourceTokenSigningKeyRotated => "integration-resource-token-signing-key-rotated",
                 ListEventTypeReplacedByItem.IntegrationScopeChanged => "integration-scope-changed",
                 ListEventTypeReplacedByItem.IntegrationSecretRotated => "integration-secret-rotated",
                 ListEventTypeReplacedByItem.InvoiceModified => "invoice-modified",
                 ListEventTypeReplacedByItem.InvoiceRefunded => "invoice-refunded",
+                ListEventTypeReplacedByItem.InvoiceReissued => "invoice-reissued",
                 ListEventTypeReplacedByItem.KmsIssuerCreated => "kms-issuer-created",
                 ListEventTypeReplacedByItem.KmsIssuerDeleted => "kms-issuer-deleted",
                 ListEventTypeReplacedByItem.KmsIssuerKeyActivated => "kms-issuer-key-activated",
@@ -3514,6 +4075,8 @@ namespace Vercel
                 ListEventTypeReplacedByItem.Login => "login",
                 ListEventTypeReplacedByItem.LoginConnectionLinked => "login-connection-linked",
                 ListEventTypeReplacedByItem.LoginConnectionUnlinked => "login-connection-unlinked",
+                ListEventTypeReplacedByItem.ManagedProjectConfigUpdated => "managed-project-config-updated",
+                ListEventTypeReplacedByItem.ManagedProjectRequestTokenCreated => "managed-project-request-token-created",
                 ListEventTypeReplacedByItem.ManualDeploymentPromotionCreated => "manual-deployment-promotion-created",
                 ListEventTypeReplacedByItem.MarketplaceAutoCardCollectionUpdated => "marketplace-auto-card-collection-updated",
                 ListEventTypeReplacedByItem.MarketplaceBillingCollectionUpdated => "marketplace-billing-collection-updated",
@@ -3522,23 +4085,33 @@ namespace Vercel
                 ListEventTypeReplacedByItem.MessageboardChannelCreated => "messageboard-channel-created",
                 ListEventTypeReplacedByItem.MessageboardChannelUpdated => "messageboard-channel-updated",
                 ListEventTypeReplacedByItem.MessageboardCreated => "messageboard-created",
+                ListEventTypeReplacedByItem.MessageboardDeleted => "messageboard-deleted",
                 ListEventTypeReplacedByItem.MessageboardGrantCreated => "messageboard-grant-created",
                 ListEventTypeReplacedByItem.MessageboardGrantRevoked => "messageboard-grant-revoked",
                 ListEventTypeReplacedByItem.MessageboardGrantUpdated => "messageboard-grant-updated",
                 ListEventTypeReplacedByItem.MessageboardPrivateChannelCreated => "messageboard-private-channel-created",
                 ListEventTypeReplacedByItem.MessageboardPrivateChannelUpdated => "messageboard-private-channel-updated",
                 ListEventTypeReplacedByItem.MessageboardPrivateCreated => "messageboard-private-created",
+                ListEventTypeReplacedByItem.MessageboardPrivateDeleted => "messageboard-private-deleted",
                 ListEventTypeReplacedByItem.MessageboardPrivateGrantCreated => "messageboard-private-grant-created",
                 ListEventTypeReplacedByItem.MessageboardPrivateGrantRevoked => "messageboard-private-grant-revoked",
                 ListEventTypeReplacedByItem.MessageboardPrivateGrantUpdated => "messageboard-private-grant-updated",
                 ListEventTypeReplacedByItem.MessageboardPrivateProjectGranted => "messageboard-private-project-granted",
                 ListEventTypeReplacedByItem.MessageboardPrivateProjectRevoked => "messageboard-private-project-revoked",
+                ListEventTypeReplacedByItem.MessageboardPrivateRestored => "messageboard-private-restored",
+                ListEventTypeReplacedByItem.MessageboardPrivateSyncCreated => "messageboard-private-sync-created",
+                ListEventTypeReplacedByItem.MessageboardPrivateSyncRemoved => "messageboard-private-sync-removed",
+                ListEventTypeReplacedByItem.MessageboardPrivateUpdated => "messageboard-private-updated",
                 ListEventTypeReplacedByItem.MessageboardProjectChannelCreated => "messageboard-project-channel-created",
                 ListEventTypeReplacedByItem.MessageboardProjectCreated => "messageboard-project-created",
                 ListEventTypeReplacedByItem.MessageboardProjectGranted => "messageboard-project-granted",
                 ListEventTypeReplacedByItem.MessageboardProjectPrivateChannelCreated => "messageboard-project-private-channel-created",
                 ListEventTypeReplacedByItem.MessageboardProjectRevoked => "messageboard-project-revoked",
+                ListEventTypeReplacedByItem.MessageboardRestored => "messageboard-restored",
                 ListEventTypeReplacedByItem.MessageboardSchemaRegistered => "messageboard-schema-registered",
+                ListEventTypeReplacedByItem.MessageboardSyncCreated => "messageboard-sync-created",
+                ListEventTypeReplacedByItem.MessageboardSyncRemoved => "messageboard-sync-removed",
+                ListEventTypeReplacedByItem.MessageboardUpdated => "messageboard-updated",
                 ListEventTypeReplacedByItem.MessageboardVisibilityUpdated => "messageboard-visibility-updated",
                 ListEventTypeReplacedByItem.MicrofrontendGroupAdded => "microfrontend-group-added",
                 ListEventTypeReplacedByItem.MicrofrontendGroupDeleted => "microfrontend-group-deleted",
@@ -3566,12 +4139,18 @@ namespace Vercel
                 ListEventTypeReplacedByItem.OidcPolicyDeleted => "oidc-policy-deleted",
                 ListEventTypeReplacedByItem.OidcPolicyUpdated => "oidc-policy-updated",
                 ListEventTypeReplacedByItem.OidcPolicyUsedToObtainAppToken => "oidc-policy-used-to-obtain-app-token",
+                ListEventTypeReplacedByItem.OrgFirewallConfigModified => "org-firewall-config-modified",
+                ListEventTypeReplacedByItem.OrgFirewallConfigPromoted => "org-firewall-config-promoted",
+                ListEventTypeReplacedByItem.OrganizationAdminGrant => "organization-admin-grant",
+                ListEventTypeReplacedByItem.OrganizationAdminInviteRevoked => "organization-admin-invite-revoked",
+                ListEventTypeReplacedByItem.OrganizationAdminRemoved => "organization-admin-removed",
                 ListEventTypeReplacedByItem.OrganizationAvatarUpdate => "organization-avatar-update",
                 ListEventTypeReplacedByItem.OrganizationCreate => "organization-create",
                 ListEventTypeReplacedByItem.OrganizationDelete => "organization-delete",
                 ListEventTypeReplacedByItem.OrganizationDomainVerificationCreated => "organization-domain-verification-created",
                 ListEventTypeReplacedByItem.OrganizationDomainVerificationDeleted => "organization-domain-verification-deleted",
                 ListEventTypeReplacedByItem.OrganizationDomainVerificationVerified => "organization-domain-verification-verified",
+                ListEventTypeReplacedByItem.OrganizationDsyncActivate => "organization-dsync-activate",
                 ListEventTypeReplacedByItem.OrganizationDsyncDelete => "organization-dsync-delete",
                 ListEventTypeReplacedByItem.OrganizationDsyncGroupDelete => "organization-dsync-group-delete",
                 ListEventTypeReplacedByItem.OrganizationDsyncGroupUpsert => "organization-dsync-group-upsert",
@@ -3579,8 +4158,10 @@ namespace Vercel
                 ListEventTypeReplacedByItem.OrganizationEmuDomainsMerged => "organization-emu-domains-merged",
                 ListEventTypeReplacedByItem.OrganizationEmuTeamUpdated => "organization-emu-team-updated",
                 ListEventTypeReplacedByItem.OrganizationEmuUpdated => "organization-emu-updated",
+                ListEventTypeReplacedByItem.OrganizationMfaUpdated => "organization-mfa-updated",
                 ListEventTypeReplacedByItem.OrganizationNameUpdate => "organization-name-update",
                 ListEventTypeReplacedByItem.OrganizationSlugUpdate => "organization-slug-update",
+                ListEventTypeReplacedByItem.OrganizationSsoAdopted => "organization-sso-adopted",
                 ListEventTypeReplacedByItem.OrganizationSsoDeleted => "organization-sso-deleted",
                 ListEventTypeReplacedByItem.OrganizationSsoEnforced => "organization-sso-enforced",
                 ListEventTypeReplacedByItem.OrganizationSsoNewTeamsUpdate => "organization-sso-new-teams-update",
@@ -3613,13 +4194,23 @@ namespace Vercel
                 ListEventTypeReplacedByItem.PaymentMethodAdded => "payment-method-added",
                 ListEventTypeReplacedByItem.PaymentMethodDefaultUpdated => "payment-method-default-updated",
                 ListEventTypeReplacedByItem.PaymentMethodRemoved => "payment-method-removed",
+                ListEventTypeReplacedByItem.PerimeterCreated => "perimeter-created",
+                ListEventTypeReplacedByItem.PerimeterDeleted => "perimeter-deleted",
+                ListEventTypeReplacedByItem.PerimeterRenamed => "perimeter-renamed",
+                ListEventTypeReplacedByItem.PerimeterRolledBack => "perimeter-rolled-back",
+                ListEventTypeReplacedByItem.PerimeterUpdated => "perimeter-updated",
                 ListEventTypeReplacedByItem.Plan => "plan",
+                ListEventTypeReplacedByItem.PlanCancelationScheduled => "plan-cancelation-scheduled",
+                ListEventTypeReplacedByItem.PlanCancelationUnscheduled => "plan-cancelation-unscheduled",
                 ListEventTypeReplacedByItem.PreviewDeploymentSuffixDisabled => "preview-deployment-suffix-disabled",
                 ListEventTypeReplacedByItem.PreviewDeploymentSuffixEnabled => "preview-deployment-suffix-enabled",
                 ListEventTypeReplacedByItem.PreviewDeploymentSuffixUpdate => "preview-deployment-suffix-update",
                 ListEventTypeReplacedByItem.PrivatelinkEndpointCreated => "privatelink-endpoint-created",
                 ListEventTypeReplacedByItem.PrivatelinkEndpointDeleted => "privatelink-endpoint-deleted",
+                ListEventTypeReplacedByItem.PrivatelinkEndpointReconciled => "privatelink-endpoint-reconciled",
                 ListEventTypeReplacedByItem.PrivatelinkEndpointUpdated => "privatelink-endpoint-updated",
+                ListEventTypeReplacedByItem.ProductPaused => "product-paused",
+                ListEventTypeReplacedByItem.ProductResumed => "product-resumed",
                 ListEventTypeReplacedByItem.ProductionBranchUpdated => "production-branch-updated",
                 ListEventTypeReplacedByItem.ProjectAddAlias => "project-add-alias",
                 ListEventTypeReplacedByItem.ProjectAddRedirect => "project-add-redirect",
@@ -3633,6 +4224,7 @@ namespace Vercel
                 ListEventTypeReplacedByItem.ProjectAvatarUpdate => "project-avatar-update",
                 ListEventTypeReplacedByItem.ProjectBuildCommandUpdated => "project-build-command-updated",
                 ListEventTypeReplacedByItem.ProjectBuildLogsAndSourceProtectionUpdated => "project-build-logs-and-source-protection-updated",
+                ListEventTypeReplacedByItem.ProjectBuildMachineArchitectureUpdated => "project-build-machine-architecture-updated",
                 ListEventTypeReplacedByItem.ProjectBuildMachineUpdated => "project-build-machine-updated",
                 ListEventTypeReplacedByItem.ProjectCardWidgetPreferenceUpdated => "project-card-widget-preference-updated",
                 ListEventTypeReplacedByItem.ProjectClientCertDelete => "project-client-cert-delete",
@@ -3717,6 +4309,7 @@ namespace Vercel
                 ListEventTypeReplacedByItem.ProjectPrioritizeProductionBuildsUpdated => "project-prioritize-production-builds-updated",
                 ListEventTypeReplacedByItem.ProjectProgramEnrollmentChanged => "project-program-enrollment-changed",
                 ListEventTypeReplacedByItem.ProjectProtectedSourcemapsUpdated => "project-protected-sourcemaps-updated",
+                ListEventTypeReplacedByItem.ProjectRemoveVercelRequestHeadersUpdated => "project-remove-vercel-request-headers-updated",
                 ListEventTypeReplacedByItem.ProjectRollbackDescriptionUpdated => "project-rollback-description-updated",
                 ListEventTypeReplacedByItem.ProjectRollingReleaseAborted => "project-rolling-release-aborted",
                 ListEventTypeReplacedByItem.ProjectRollingReleaseApproved => "project-rolling-release-approved",
@@ -3727,7 +4320,6 @@ namespace Vercel
                 ListEventTypeReplacedByItem.ProjectRollingReleaseEnabled => "project-rolling-release-enabled",
                 ListEventTypeReplacedByItem.ProjectRollingReleasePaused => "project-rolling-release-paused",
                 ListEventTypeReplacedByItem.ProjectRollingReleaseStarted => "project-rolling-release-started",
-                ListEventTypeReplacedByItem.ProjectRollingReleaseSuggestedActionsGenerated => "project-rolling-release-suggested-actions-generated",
                 ListEventTypeReplacedByItem.ProjectRollingReleaseTimer => "project-rolling-release-timer",
                 ListEventTypeReplacedByItem.ProjectRootDirectoryUpdated => "project-root-directory-updated",
                 ListEventTypeReplacedByItem.ProjectRoutesVersionPromoted => "project-routes-version-promoted",
@@ -3743,6 +4335,11 @@ namespace Vercel
                 ListEventTypeReplacedByItem.ProjectSpeedInsightsFreeDataStarted => "project-speed-insights-free-data-started",
                 ListEventTypeReplacedByItem.ProjectSsoProtection => "project-sso-protection",
                 ListEventTypeReplacedByItem.ProjectStaticIpsUpdated => "project-static-ips-updated",
+                ListEventTypeReplacedByItem.ProjectTransferRequestAccepted => "project-transfer-request-accepted",
+                ListEventTypeReplacedByItem.ProjectTransferRequestCanceled => "project-transfer-request-canceled",
+                ListEventTypeReplacedByItem.ProjectTransferRequestCreated => "project-transfer-request-created",
+                ListEventTypeReplacedByItem.ProjectTransferRequestRejected => "project-transfer-request-rejected",
+                ListEventTypeReplacedByItem.ProjectTransferRequestRejectedByDestination => "project-transfer-request-rejected-by-destination",
                 ListEventTypeReplacedByItem.ProjectTrustedIps => "project-trusted-ips",
                 ListEventTypeReplacedByItem.ProjectTrustedSources => "project-trusted-sources",
                 ListEventTypeReplacedByItem.ProjectUnpaused => "project-unpaused",
@@ -3756,13 +4353,22 @@ namespace Vercel
                 ListEventTypeReplacedByItem.RuntimeCachePurgeAll => "runtime-cache-purge-all",
                 ListEventTypeReplacedByItem.SamlConnectionCreated => "saml-connection-created",
                 ListEventTypeReplacedByItem.SamlConnectionDeleted => "saml-connection-deleted",
+                ListEventTypeReplacedByItem.SamlIdpMaterialDeleted => "saml-idp-material-deleted",
+                ListEventTypeReplacedByItem.SamlIdpMaterialPendingSet => "saml-idp-material-pending-set",
+                ListEventTypeReplacedByItem.SamlIdpMaterialSet => "saml-idp-material-set",
+                ListEventTypeReplacedByItem.SamlIdpMaterialSystemDeleted => "saml-idp-material-system-deleted",
+                ListEventTypeReplacedByItem.SamlIdpMaterialSystemSet => "saml-idp-material-system-set",
+                ListEventTypeReplacedByItem.SamlLoginProviderChanged => "saml-login-provider-changed",
+                ListEventTypeReplacedByItem.SandboxAiGatewayCredentialsConfigured => "sandbox-ai-gateway-credentials-configured",
                 ListEventTypeReplacedByItem.SandboxAliasAssigned => "sandbox-alias-assigned",
                 ListEventTypeReplacedByItem.SandboxAliasDelete => "sandbox-alias-delete",
                 ListEventTypeReplacedByItem.SandboxDriveCreated => "sandbox-drive-created",
                 ListEventTypeReplacedByItem.SandboxDriveDeleted => "sandbox-drive-deleted",
                 ListEventTypeReplacedByItem.SandboxDriveSnapshotCreated => "sandbox-drive-snapshot-created",
                 ListEventTypeReplacedByItem.SandboxDriveSnapshotDeleted => "sandbox-drive-snapshot-deleted",
+                ListEventTypeReplacedByItem.SandboxExpiryNotificationLeadTimeUpdated => "sandbox-expiry-notification-lead-time-updated",
                 ListEventTypeReplacedByItem.SandboxNpmCredentialsConfigured => "sandbox-npm-credentials-configured",
+                ListEventTypeReplacedByItem.SandboxProcessesUpdated => "sandbox-processes-updated",
                 ListEventTypeReplacedByItem.SandboxSignedCommitIdentityConfigured => "sandbox-signed-commit-identity-configured",
                 ListEventTypeReplacedByItem.SandboxSnapshotRegionsUpdated => "sandbox-snapshot-regions-updated",
                 ListEventTypeReplacedByItem.Scale => "scale",
@@ -3772,6 +4378,7 @@ namespace Vercel
                 ListEventTypeReplacedByItem.ScheduleDisabled => "schedule-disabled",
                 ListEventTypeReplacedByItem.ScheduleEnabled => "schedule-enabled",
                 ListEventTypeReplacedByItem.ScheduleInvoked => "schedule-invoked",
+                ListEventTypeReplacedByItem.SchedulePayloadRead => "schedule-payload-read",
                 ListEventTypeReplacedByItem.ScheduleUpdated => "schedule-updated",
                 ListEventTypeReplacedByItem.SecondaryEmailAdded => "secondary-email-added",
                 ListEventTypeReplacedByItem.SecondaryEmailRemoved => "secondary-email-removed",
@@ -3932,6 +4539,7 @@ namespace Vercel
                 ListEventTypeReplacedByItem.V0SharedPoolCreditLimitDefaultUpdated => "v0-shared-pool-credit-limit-default-updated",
                 ListEventTypeReplacedByItem.V0SharedPoolCreditLimitUpdated => "v0-shared-pool-credit-limit-updated",
                 ListEventTypeReplacedByItem.VcrImageDeleted => "vcr-image-deleted",
+                ListEventTypeReplacedByItem.VcrImagePulled => "vcr-image-pulled",
                 ListEventTypeReplacedByItem.VcrImagePushed => "vcr-image-pushed",
                 ListEventTypeReplacedByItem.VcrRepositoryCreated => "vcr-repository-created",
                 ListEventTypeReplacedByItem.VcrRepositoryDeleted => "vcr-repository-deleted",
@@ -3940,11 +4548,17 @@ namespace Vercel
                 ListEventTypeReplacedByItem.VcrRepositoryPermissionsCleared => "vcr-repository-permissions-cleared",
                 ListEventTypeReplacedByItem.VcrRepositoryVisibilityChanged => "vcr-repository-visibility-changed",
                 ListEventTypeReplacedByItem.VercelAgentElevatedPermissionsApproved => "vercel-agent-elevated-permissions-approved",
+                ListEventTypeReplacedByItem.VercelAgentElevatedPermissionsClosed => "vercel-agent-elevated-permissions-closed",
+                ListEventTypeReplacedByItem.VercelAgentElevatedPermissionsDenied => "vercel-agent-elevated-permissions-denied",
                 ListEventTypeReplacedByItem.VercelAgentElevatedPermissionsRequested => "vercel-agent-elevated-permissions-requested",
+                ListEventTypeReplacedByItem.VercelAgentSecurityFindingClosed => "vercel-agent-security-finding-closed",
                 ListEventTypeReplacedByItem.VercelAgentSecurityFindingCreated => "vercel-agent-security-finding-created",
                 ListEventTypeReplacedByItem.VercelAgentSecurityFindingDismissed => "vercel-agent-security-finding-dismissed",
+                ListEventTypeReplacedByItem.VercelAgentSecurityFindingFixApplied => "vercel-agent-security-finding-fix-applied",
                 ListEventTypeReplacedByItem.VercelAgentSecurityFindingReopened => "vercel-agent-security-finding-reopened",
                 ListEventTypeReplacedByItem.VercelAgentSecurityFindingResolved => "vercel-agent-security-finding-resolved",
+                ListEventTypeReplacedByItem.VercelAgentSecurityReviewPolicyDeleted => "vercel-agent-security-review-policy-deleted",
+                ListEventTypeReplacedByItem.VercelAgentSecurityReviewPolicyUpdated => "vercel-agent-security-review-policy-updated",
                 ListEventTypeReplacedByItem.VercelAgentSessionCreated => "vercel-agent-session-created",
                 ListEventTypeReplacedByItem.VercelAgentTeamTrialCreditsApplied => "vercel-agent-team-trial-credits-applied",
                 ListEventTypeReplacedByItem.VercelAppInstallationRequestDismissed => "vercel-app-installation-request-dismissed",
@@ -3953,7 +4567,17 @@ namespace Vercel
                 ListEventTypeReplacedByItem.VercelAppInstalled => "vercel-app-installed",
                 ListEventTypeReplacedByItem.VercelAppTokensRevoked => "vercel-app-tokens-revoked",
                 ListEventTypeReplacedByItem.VercelAppUninstalled => "vercel-app-uninstalled",
+                ListEventTypeReplacedByItem.VercelCiRepositoryGithubRunnersUpdated => "vercel-ci-repository-github-runners-updated",
                 ListEventTypeReplacedByItem.VercelCiRepositorySettingsUpdated => "vercel-ci-repository-settings-updated",
+                ListEventTypeReplacedByItem.VercelCiRunApproved => "vercel-ci-run-approved",
+                ListEventTypeReplacedByItem.VercelCiRunCanceled => "vercel-ci-run-canceled",
+                ListEventTypeReplacedByItem.VercelCiTaskAnalysisCreated => "vercel-ci-task-analysis-created",
+                ListEventTypeReplacedByItem.VercelPostgresConnectionLimitChanged => "vercel-postgres-connection-limit-changed",
+                ListEventTypeReplacedByItem.VercelPostgresDatabaseCreated => "vercel-postgres-database-created",
+                ListEventTypeReplacedByItem.VercelPostgresDatabaseDeleted => "vercel-postgres-database-deleted",
+                ListEventTypeReplacedByItem.VercelPostgresDatabaseTokenCreated => "vercel-postgres-database-token-created",
+                ListEventTypeReplacedByItem.VercelPostgresPoolTierChanged => "vercel-postgres-pool-tier-changed",
+                ListEventTypeReplacedByItem.VercelPostgresSqlQueryExecuted => "vercel-postgres-sql-query-executed",
                 ListEventTypeReplacedByItem.VercelToolbar => "vercel-toolbar",
                 ListEventTypeReplacedByItem.VpcPeeringConnectionAccepted => "vpc-peering-connection-accepted",
                 ListEventTypeReplacedByItem.VpcPeeringConnectionDeleted => "vpc-peering-connection-deleted",
@@ -3966,6 +4590,7 @@ namespace Vercel
                 ListEventTypeReplacedByItem.WebhookDeleted => "webhook-deleted",
                 ListEventTypeReplacedByItem.WebhookUpdated => "webhook-updated",
                 ListEventTypeReplacedByItem.WorkflowDeploymentKeyAccessed => "workflow-deployment-key-accessed",
+                ListEventTypeReplacedByItem.WorkflowRunReenqueued => "workflow-run-reenqueued",
                 ListEventTypeReplacedByItem.XaaUpdated => "xaa-updated",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -3987,8 +4612,10 @@ namespace Vercel
                 "admin-observability-disabled" => ListEventTypeReplacedByItem.AdminObservabilityDisabled,
                 "admin-plan-updated" => ListEventTypeReplacedByItem.AdminPlanUpdated,
                 "admin-preview-deployment-suffix-clear" => ListEventTypeReplacedByItem.AdminPreviewDeploymentSuffixClear,
+                "admin-project-transfer-request-canceled" => ListEventTypeReplacedByItem.AdminProjectTransferRequestCanceled,
                 "admin-saml-idp-material-deleted" => ListEventTypeReplacedByItem.AdminSamlIdpMaterialDeleted,
                 "admin-saml-idp-material-set" => ListEventTypeReplacedByItem.AdminSamlIdpMaterialSet,
+                "admin-saml-login-provider-changed" => ListEventTypeReplacedByItem.AdminSamlLoginProviderChanged,
                 "admin-saml-sp-signing-key-created" => ListEventTypeReplacedByItem.AdminSamlSpSigningKeyCreated,
                 "admin-saml-sp-signing-key-updated" => ListEventTypeReplacedByItem.AdminSamlSpSigningKeyUpdated,
                 "admin-secondary-email-added" => ListEventTypeReplacedByItem.AdminSecondaryEmailAdded,
@@ -4006,17 +4633,23 @@ namespace Vercel
                 "agentic-provisioning-plan-changed" => ListEventTypeReplacedByItem.AgenticProvisioningPlanChanged,
                 "agentic-provisioning-team-created" => ListEventTypeReplacedByItem.AgenticProvisioningTeamCreated,
                 "ai-agent-usage-billing" => ListEventTypeReplacedByItem.AiAgentUsageBilling,
+                "ai-agent-usage-billing-consent" => ListEventTypeReplacedByItem.AiAgentUsageBillingConsent,
                 "ai-alert-investigation" => ListEventTypeReplacedByItem.AiAlertInvestigation,
                 "ai-code-review" => ListEventTypeReplacedByItem.AiCodeReview,
+                "ai-code-review-scope" => ListEventTypeReplacedByItem.AiCodeReviewScope,
                 "ai-gateway-access-policy-created" => ListEventTypeReplacedByItem.AiGatewayAccessPolicyCreated,
                 "ai-gateway-access-policy-deleted" => ListEventTypeReplacedByItem.AiGatewayAccessPolicyDeleted,
                 "ai-gateway-access-policy-member-added" => ListEventTypeReplacedByItem.AiGatewayAccessPolicyMemberAdded,
                 "ai-gateway-access-policy-member-removed" => ListEventTypeReplacedByItem.AiGatewayAccessPolicyMemberRemoved,
                 "ai-gateway-access-policy-updated" => ListEventTypeReplacedByItem.AiGatewayAccessPolicyUpdated,
+                "ai-gateway-ai-tracing-retention-updated" => ListEventTypeReplacedByItem.AiGatewayAiTracingRetentionUpdated,
                 "ai-gateway-api-key-created" => ListEventTypeReplacedByItem.AiGatewayApiKeyCreated,
                 "ai-gateway-api-key-deleted" => ListEventTypeReplacedByItem.AiGatewayApiKeyDeleted,
                 "ai-gateway-api-key-quota-updated" => ListEventTypeReplacedByItem.AiGatewayApiKeyQuotaUpdated,
                 "ai-gateway-auto-reload-updated" => ListEventTypeReplacedByItem.AiGatewayAutoReloadUpdated,
+                "ai-gateway-auto-router-created" => ListEventTypeReplacedByItem.AiGatewayAutoRouterCreated,
+                "ai-gateway-auto-router-deleted" => ListEventTypeReplacedByItem.AiGatewayAutoRouterDeleted,
+                "ai-gateway-auto-router-updated" => ListEventTypeReplacedByItem.AiGatewayAutoRouterUpdated,
                 "ai-gateway-budget-default-updated" => ListEventTypeReplacedByItem.AiGatewayBudgetDefaultUpdated,
                 "ai-gateway-byok-credential-created" => ListEventTypeReplacedByItem.AiGatewayByokCredentialCreated,
                 "ai-gateway-byok-credential-deleted" => ListEventTypeReplacedByItem.AiGatewayByokCredentialDeleted,
@@ -4026,11 +4659,23 @@ namespace Vercel
                 "ai-gateway-guardrails-updated" => ListEventTypeReplacedByItem.AiGatewayGuardrailsUpdated,
                 "ai-gateway-headquarters-updated" => ListEventTypeReplacedByItem.AiGatewayHeadquartersUpdated,
                 "ai-gateway-hipaa-compliance-toggled" => ListEventTypeReplacedByItem.AiGatewayHipaaComplianceToggled,
+                "ai-gateway-inference-hooks-consent-given" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksConsentGiven,
+                "ai-gateway-inference-hooks-endpoint-updated" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksEndpointUpdated,
+                "ai-gateway-inference-hooks-headers-cleared" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksHeadersCleared,
+                "ai-gateway-inference-hooks-headers-updated" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksHeadersUpdated,
+                "ai-gateway-inference-hooks-option-changed" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksOptionChanged,
+                "ai-gateway-inference-hooks-previous-signing-secret-retired" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksPreviousSigningSecretRetired,
+                "ai-gateway-inference-hooks-removed" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksRemoved,
+                "ai-gateway-inference-hooks-settings-updated" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksSettingsUpdated,
+                "ai-gateway-inference-hooks-signing-secret-created" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksSigningSecretCreated,
+                "ai-gateway-inference-hooks-signing-secret-rotated" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksSigningSecretRotated,
+                "ai-gateway-inference-hooks-toggled" => ListEventTypeReplacedByItem.AiGatewayInferenceHooksToggled,
                 "ai-gateway-inference-regions-updated" => ListEventTypeReplacedByItem.AiGatewayInferenceRegionsUpdated,
                 "ai-gateway-member-budget-changes" => ListEventTypeReplacedByItem.AiGatewayMemberBudgetChanges,
                 "ai-gateway-model-allowlist-models-updated" => ListEventTypeReplacedByItem.AiGatewayModelAllowlistModelsUpdated,
                 "ai-gateway-model-allowlist-toggled" => ListEventTypeReplacedByItem.AiGatewayModelAllowlistToggled,
                 "ai-gateway-model-catalog-alert-settings-updated" => ListEventTypeReplacedByItem.AiGatewayModelCatalogAlertSettingsUpdated,
+                "ai-gateway-policy-override-updated" => ListEventTypeReplacedByItem.AiGatewayPolicyOverrideUpdated,
                 "ai-gateway-private-model-created" => ListEventTypeReplacedByItem.AiGatewayPrivateModelCreated,
                 "ai-gateway-private-model-deleted" => ListEventTypeReplacedByItem.AiGatewayPrivateModelDeleted,
                 "ai-gateway-private-model-updated" => ListEventTypeReplacedByItem.AiGatewayPrivateModelUpdated,
@@ -4040,6 +4685,11 @@ namespace Vercel
                 "ai-gateway-prompt-training-opt-out-toggled" => ListEventTypeReplacedByItem.AiGatewayPromptTrainingOptOutToggled,
                 "ai-gateway-provider-allowlist-providers-updated" => ListEventTypeReplacedByItem.AiGatewayProviderAllowlistProvidersUpdated,
                 "ai-gateway-provider-allowlist-toggled" => ListEventTypeReplacedByItem.AiGatewayProviderAllowlistToggled,
+                "ai-gateway-router-archived" => ListEventTypeReplacedByItem.AiGatewayRouterArchived,
+                "ai-gateway-router-created" => ListEventTypeReplacedByItem.AiGatewayRouterCreated,
+                "ai-gateway-router-deleted" => ListEventTypeReplacedByItem.AiGatewayRouterDeleted,
+                "ai-gateway-router-restored" => ListEventTypeReplacedByItem.AiGatewayRouterRestored,
+                "ai-gateway-router-updated" => ListEventTypeReplacedByItem.AiGatewayRouterUpdated,
                 "ai-gateway-rule-created" => ListEventTypeReplacedByItem.AiGatewayRuleCreated,
                 "ai-gateway-rule-deleted" => ListEventTypeReplacedByItem.AiGatewayRuleDeleted,
                 "ai-gateway-rule-updated" => ListEventTypeReplacedByItem.AiGatewayRuleUpdated,
@@ -4058,7 +4708,19 @@ namespace Vercel
                 "ai-gateway-zero-data-retention-toggled" => ListEventTypeReplacedByItem.AiGatewayZeroDataRetentionToggled,
                 "ai-omniagent" => ListEventTypeReplacedByItem.AiOmniagent,
                 "ai-security-review" => ListEventTypeReplacedByItem.AiSecurityReview,
+                "ai-verification" => ListEventTypeReplacedByItem.AiVerification,
+                "alert-group-acknowledged" => ListEventTypeReplacedByItem.AlertGroupAcknowledged,
+                "alert-group-detected" => ListEventTypeReplacedByItem.AlertGroupDetected,
+                "alert-group-investigation-completed" => ListEventTypeReplacedByItem.AlertGroupInvestigationCompleted,
+                "alert-group-investigation-requested" => ListEventTypeReplacedByItem.AlertGroupInvestigationRequested,
+                "alert-group-mute-updated" => ListEventTypeReplacedByItem.AlertGroupMuteUpdated,
+                "alert-group-muted" => ListEventTypeReplacedByItem.AlertGroupMuted,
+                "alert-group-published" => ListEventTypeReplacedByItem.AlertGroupPublished,
+                "alert-group-unacknowledged" => ListEventTypeReplacedByItem.AlertGroupUnacknowledged,
+                "alert-group-unmuted" => ListEventTypeReplacedByItem.AlertGroupUnmuted,
                 "alert-investigation-project-allowlist-updated" => ListEventTypeReplacedByItem.AlertInvestigationProjectAllowlistUpdated,
+                "alert-investigation-severity-scope-updated" => ListEventTypeReplacedByItem.AlertInvestigationSeverityScopeUpdated,
+                "alert-resolved" => ListEventTypeReplacedByItem.AlertResolved,
                 "alert-rule-created" => ListEventTypeReplacedByItem.AlertRuleCreated,
                 "alert-rule-deleted" => ListEventTypeReplacedByItem.AlertRuleDeleted,
                 "alert-rule-updated" => ListEventTypeReplacedByItem.AlertRuleUpdated,
@@ -4078,12 +4740,16 @@ namespace Vercel
                 "alias-user-scoped-access-requested" => ListEventTypeReplacedByItem.AliasUserScopedAccessRequested,
                 "alias-user-scoped-access-revoked" => ListEventTypeReplacedByItem.AliasUserScopedAccessRevoked,
                 "aliases-assigned" => ListEventTypeReplacedByItem.AliasesAssigned,
+                "api-key-updated" => ListEventTypeReplacedByItem.ApiKeyUpdated,
                 "attack-mode-disabled" => ListEventTypeReplacedByItem.AttackModeDisabled,
                 "attack-mode-enabled" => ListEventTypeReplacedByItem.AttackModeEnabled,
                 "audit-log-export-downloaded" => ListEventTypeReplacedByItem.AuditLogExportDownloaded,
                 "audit-log-export-requested" => ListEventTypeReplacedByItem.AuditLogExportRequested,
+                "authorization-session-created" => ListEventTypeReplacedByItem.AuthorizationSessionCreated,
+                "authorization-session-revoked" => ListEventTypeReplacedByItem.AuthorizationSessionRevoked,
                 "authorize-git-deployment" => ListEventTypeReplacedByItem.AuthorizeGitDeployment,
                 "auto-expose-system-envs" => ListEventTypeReplacedByItem.AutoExposeSystemEnvs,
+                "automation-approval-changed" => ListEventTypeReplacedByItem.AutomationApprovalChanged,
                 "avatar" => ListEventTypeReplacedByItem.Avatar,
                 "billing-settings-updated" => ListEventTypeReplacedByItem.BillingSettingsUpdated,
                 "bulk-redirects-settings-updated" => ListEventTypeReplacedByItem.BulkRedirectsSettingsUpdated,
@@ -4097,11 +4763,13 @@ namespace Vercel
                 "cert-renew" => ListEventTypeReplacedByItem.CertRenew,
                 "cert-replace" => ListEventTypeReplacedByItem.CertReplace,
                 "cert-system-create" => ListEventTypeReplacedByItem.CertSystemCreate,
+                "code-owners-assume-owners" => ListEventTypeReplacedByItem.CodeOwnersAssumeOwners,
                 "code-owners-config-updated" => ListEventTypeReplacedByItem.CodeOwnersConfigUpdated,
                 "compliance-document-downloaded" => ListEventTypeReplacedByItem.ComplianceDocumentDownloaded,
                 "compliance-document-previewed" => ListEventTypeReplacedByItem.ComplianceDocumentPreviewed,
                 "compliance-documents-bulk-downloaded" => ListEventTypeReplacedByItem.ComplianceDocumentsBulkDownloaded,
                 "concurrent-builds-update" => ListEventTypeReplacedByItem.ConcurrentBuildsUpdate,
+                "connect-approve-connector-request" => ListEventTypeReplacedByItem.ConnectApproveConnectorRequest,
                 "connect-attach-project" => ListEventTypeReplacedByItem.ConnectAttachProject,
                 "connect-bitbucket" => ListEventTypeReplacedByItem.ConnectBitbucket,
                 "connect-bitbucket-app" => ListEventTypeReplacedByItem.ConnectBitbucketApp,
@@ -4116,6 +4784,7 @@ namespace Vercel
                 "connect-create-connector" => ListEventTypeReplacedByItem.ConnectCreateConnector,
                 "connect-create-mcp-event-subscription" => ListEventTypeReplacedByItem.ConnectCreateMcpEventSubscription,
                 "connect-delete-connector" => ListEventTypeReplacedByItem.ConnectDeleteConnector,
+                "connect-delete-connector-request" => ListEventTypeReplacedByItem.ConnectDeleteConnectorRequest,
                 "connect-delete-installation" => ListEventTypeReplacedByItem.ConnectDeleteInstallation,
                 "connect-detach-project" => ListEventTypeReplacedByItem.ConnectDetachProject,
                 "connect-github" => ListEventTypeReplacedByItem.ConnectGithub,
@@ -4124,10 +4793,15 @@ namespace Vercel
                 "connect-gitlab" => ListEventTypeReplacedByItem.ConnectGitlab,
                 "connect-gitlab-app" => ListEventTypeReplacedByItem.ConnectGitlabApp,
                 "connect-import-tokens" => ListEventTypeReplacedByItem.ConnectImportTokens,
+                "connect-provision-connector-request" => ListEventTypeReplacedByItem.ConnectProvisionConnectorRequest,
+                "connect-reject-connector-request" => ListEventTypeReplacedByItem.ConnectRejectConnectorRequest,
                 "connect-revoke-all-tokens" => ListEventTypeReplacedByItem.ConnectRevokeAllTokens,
+                "connect-submit-connector-request" => ListEventTypeReplacedByItem.ConnectSubmitConnectorRequest,
                 "connect-update-connector" => ListEventTypeReplacedByItem.ConnectUpdateConnector,
+                "connect-update-connector-request" => ListEventTypeReplacedByItem.ConnectUpdateConnectorRequest,
                 "connect-update-trigger-destinations" => ListEventTypeReplacedByItem.ConnectUpdateTriggerDestinations,
                 "connect-upsert-installation" => ListEventTypeReplacedByItem.ConnectUpsertInstallation,
+                "connect-withdraw-connector-request" => ListEventTypeReplacedByItem.ConnectWithdrawConnectorRequest,
                 "custom-alert-created" => ListEventTypeReplacedByItem.CustomAlertCreated,
                 "custom-alert-deleted" => ListEventTypeReplacedByItem.CustomAlertDeleted,
                 "custom-alert-updated" => ListEventTypeReplacedByItem.CustomAlertUpdated,
@@ -4157,6 +4831,8 @@ namespace Vercel
                 "deployment-undeleted" => ListEventTypeReplacedByItem.DeploymentUndeleted,
                 "disabled-integration-installation-removed" => ListEventTypeReplacedByItem.DisabledIntegrationInstallationRemoved,
                 "disconnect-bitbucket-app" => ListEventTypeReplacedByItem.DisconnectBitbucketApp,
+                "disconnect-entire" => ListEventTypeReplacedByItem.DisconnectEntire,
+                "disconnect-entire-installation" => ListEventTypeReplacedByItem.DisconnectEntireInstallation,
                 "disconnect-github" => ListEventTypeReplacedByItem.DisconnectGithub,
                 "disconnect-github-custom-host" => ListEventTypeReplacedByItem.DisconnectGithubCustomHost,
                 "disconnect-github-limited" => ListEventTypeReplacedByItem.DisconnectGithubLimited,
@@ -4254,6 +4930,9 @@ namespace Vercel
                 "flags-connection-created" => ListEventTypeReplacedByItem.FlagsConnectionCreated,
                 "flags-connection-deleted" => ListEventTypeReplacedByItem.FlagsConnectionDeleted,
                 "flags-explorer-subscription" => ListEventTypeReplacedByItem.FlagsExplorerSubscription,
+                "flags-layer-created" => ListEventTypeReplacedByItem.FlagsLayerCreated,
+                "flags-layer-deleted" => ListEventTypeReplacedByItem.FlagsLayerDeleted,
+                "flags-layer-updated" => ListEventTypeReplacedByItem.FlagsLayerUpdated,
                 "flags-overrides-signed" => ListEventTypeReplacedByItem.FlagsOverridesSigned,
                 "flags-sdk-key" => ListEventTypeReplacedByItem.FlagsSdkKey,
                 "flags-sdk-key-added" => ListEventTypeReplacedByItem.FlagsSdkKeyAdded,
@@ -4263,7 +4942,9 @@ namespace Vercel
                 "flags-settings" => ListEventTypeReplacedByItem.FlagsSettings,
                 "flags-transferred" => ListEventTypeReplacedByItem.FlagsTransferred,
                 "flat-rate-cdn-auto-upgrade-consent" => ListEventTypeReplacedByItem.FlatRateCdnAutoUpgradeConsent,
+                "flat-rate-cdn-migration-opt-out" => ListEventTypeReplacedByItem.FlatRateCdnMigrationOptOut,
                 "git-integration-repo-push" => ListEventTypeReplacedByItem.GitIntegrationRepoPush,
+                "git-repository-claim-updated" => ListEventTypeReplacedByItem.GitRepositoryClaimUpdated,
                 "git_account_integration_link_added" => ListEventTypeReplacedByItem.GitAccountIntegrationLinkAdded,
                 "global-config-backup-restored" => ListEventTypeReplacedByItem.GlobalConfigBackupRestored,
                 "global-config-created" => ListEventTypeReplacedByItem.GlobalConfigCreated,
@@ -4292,10 +4973,15 @@ namespace Vercel
                 "integration-previous-secret-revoked" => ListEventTypeReplacedByItem.IntegrationPreviousSecretRevoked,
                 "integration-resource-redis-command-executed" => ListEventTypeReplacedByItem.IntegrationResourceRedisCommandExecuted,
                 "integration-resource-sql-query-executed" => ListEventTypeReplacedByItem.IntegrationResourceSqlQueryExecuted,
+                "integration-resource-token-minted" => ListEventTypeReplacedByItem.IntegrationResourceTokenMinted,
+                "integration-resource-token-rotation-policy-updated" => ListEventTypeReplacedByItem.IntegrationResourceTokenRotationPolicyUpdated,
+                "integration-resource-token-signing-key-activated" => ListEventTypeReplacedByItem.IntegrationResourceTokenSigningKeyActivated,
+                "integration-resource-token-signing-key-rotated" => ListEventTypeReplacedByItem.IntegrationResourceTokenSigningKeyRotated,
                 "integration-scope-changed" => ListEventTypeReplacedByItem.IntegrationScopeChanged,
                 "integration-secret-rotated" => ListEventTypeReplacedByItem.IntegrationSecretRotated,
                 "invoice-modified" => ListEventTypeReplacedByItem.InvoiceModified,
                 "invoice-refunded" => ListEventTypeReplacedByItem.InvoiceRefunded,
+                "invoice-reissued" => ListEventTypeReplacedByItem.InvoiceReissued,
                 "kms-issuer-created" => ListEventTypeReplacedByItem.KmsIssuerCreated,
                 "kms-issuer-deleted" => ListEventTypeReplacedByItem.KmsIssuerDeleted,
                 "kms-issuer-key-activated" => ListEventTypeReplacedByItem.KmsIssuerKeyActivated,
@@ -4313,6 +4999,8 @@ namespace Vercel
                 "login" => ListEventTypeReplacedByItem.Login,
                 "login-connection-linked" => ListEventTypeReplacedByItem.LoginConnectionLinked,
                 "login-connection-unlinked" => ListEventTypeReplacedByItem.LoginConnectionUnlinked,
+                "managed-project-config-updated" => ListEventTypeReplacedByItem.ManagedProjectConfigUpdated,
+                "managed-project-request-token-created" => ListEventTypeReplacedByItem.ManagedProjectRequestTokenCreated,
                 "manual-deployment-promotion-created" => ListEventTypeReplacedByItem.ManualDeploymentPromotionCreated,
                 "marketplace-auto-card-collection-updated" => ListEventTypeReplacedByItem.MarketplaceAutoCardCollectionUpdated,
                 "marketplace-billing-collection-updated" => ListEventTypeReplacedByItem.MarketplaceBillingCollectionUpdated,
@@ -4321,23 +5009,33 @@ namespace Vercel
                 "messageboard-channel-created" => ListEventTypeReplacedByItem.MessageboardChannelCreated,
                 "messageboard-channel-updated" => ListEventTypeReplacedByItem.MessageboardChannelUpdated,
                 "messageboard-created" => ListEventTypeReplacedByItem.MessageboardCreated,
+                "messageboard-deleted" => ListEventTypeReplacedByItem.MessageboardDeleted,
                 "messageboard-grant-created" => ListEventTypeReplacedByItem.MessageboardGrantCreated,
                 "messageboard-grant-revoked" => ListEventTypeReplacedByItem.MessageboardGrantRevoked,
                 "messageboard-grant-updated" => ListEventTypeReplacedByItem.MessageboardGrantUpdated,
                 "messageboard-private-channel-created" => ListEventTypeReplacedByItem.MessageboardPrivateChannelCreated,
                 "messageboard-private-channel-updated" => ListEventTypeReplacedByItem.MessageboardPrivateChannelUpdated,
                 "messageboard-private-created" => ListEventTypeReplacedByItem.MessageboardPrivateCreated,
+                "messageboard-private-deleted" => ListEventTypeReplacedByItem.MessageboardPrivateDeleted,
                 "messageboard-private-grant-created" => ListEventTypeReplacedByItem.MessageboardPrivateGrantCreated,
                 "messageboard-private-grant-revoked" => ListEventTypeReplacedByItem.MessageboardPrivateGrantRevoked,
                 "messageboard-private-grant-updated" => ListEventTypeReplacedByItem.MessageboardPrivateGrantUpdated,
                 "messageboard-private-project-granted" => ListEventTypeReplacedByItem.MessageboardPrivateProjectGranted,
                 "messageboard-private-project-revoked" => ListEventTypeReplacedByItem.MessageboardPrivateProjectRevoked,
+                "messageboard-private-restored" => ListEventTypeReplacedByItem.MessageboardPrivateRestored,
+                "messageboard-private-sync-created" => ListEventTypeReplacedByItem.MessageboardPrivateSyncCreated,
+                "messageboard-private-sync-removed" => ListEventTypeReplacedByItem.MessageboardPrivateSyncRemoved,
+                "messageboard-private-updated" => ListEventTypeReplacedByItem.MessageboardPrivateUpdated,
                 "messageboard-project-channel-created" => ListEventTypeReplacedByItem.MessageboardProjectChannelCreated,
                 "messageboard-project-created" => ListEventTypeReplacedByItem.MessageboardProjectCreated,
                 "messageboard-project-granted" => ListEventTypeReplacedByItem.MessageboardProjectGranted,
                 "messageboard-project-private-channel-created" => ListEventTypeReplacedByItem.MessageboardProjectPrivateChannelCreated,
                 "messageboard-project-revoked" => ListEventTypeReplacedByItem.MessageboardProjectRevoked,
+                "messageboard-restored" => ListEventTypeReplacedByItem.MessageboardRestored,
                 "messageboard-schema-registered" => ListEventTypeReplacedByItem.MessageboardSchemaRegistered,
+                "messageboard-sync-created" => ListEventTypeReplacedByItem.MessageboardSyncCreated,
+                "messageboard-sync-removed" => ListEventTypeReplacedByItem.MessageboardSyncRemoved,
+                "messageboard-updated" => ListEventTypeReplacedByItem.MessageboardUpdated,
                 "messageboard-visibility-updated" => ListEventTypeReplacedByItem.MessageboardVisibilityUpdated,
                 "microfrontend-group-added" => ListEventTypeReplacedByItem.MicrofrontendGroupAdded,
                 "microfrontend-group-deleted" => ListEventTypeReplacedByItem.MicrofrontendGroupDeleted,
@@ -4365,12 +5063,18 @@ namespace Vercel
                 "oidc-policy-deleted" => ListEventTypeReplacedByItem.OidcPolicyDeleted,
                 "oidc-policy-updated" => ListEventTypeReplacedByItem.OidcPolicyUpdated,
                 "oidc-policy-used-to-obtain-app-token" => ListEventTypeReplacedByItem.OidcPolicyUsedToObtainAppToken,
+                "org-firewall-config-modified" => ListEventTypeReplacedByItem.OrgFirewallConfigModified,
+                "org-firewall-config-promoted" => ListEventTypeReplacedByItem.OrgFirewallConfigPromoted,
+                "organization-admin-grant" => ListEventTypeReplacedByItem.OrganizationAdminGrant,
+                "organization-admin-invite-revoked" => ListEventTypeReplacedByItem.OrganizationAdminInviteRevoked,
+                "organization-admin-removed" => ListEventTypeReplacedByItem.OrganizationAdminRemoved,
                 "organization-avatar-update" => ListEventTypeReplacedByItem.OrganizationAvatarUpdate,
                 "organization-create" => ListEventTypeReplacedByItem.OrganizationCreate,
                 "organization-delete" => ListEventTypeReplacedByItem.OrganizationDelete,
                 "organization-domain-verification-created" => ListEventTypeReplacedByItem.OrganizationDomainVerificationCreated,
                 "organization-domain-verification-deleted" => ListEventTypeReplacedByItem.OrganizationDomainVerificationDeleted,
                 "organization-domain-verification-verified" => ListEventTypeReplacedByItem.OrganizationDomainVerificationVerified,
+                "organization-dsync-activate" => ListEventTypeReplacedByItem.OrganizationDsyncActivate,
                 "organization-dsync-delete" => ListEventTypeReplacedByItem.OrganizationDsyncDelete,
                 "organization-dsync-group-delete" => ListEventTypeReplacedByItem.OrganizationDsyncGroupDelete,
                 "organization-dsync-group-upsert" => ListEventTypeReplacedByItem.OrganizationDsyncGroupUpsert,
@@ -4378,8 +5082,10 @@ namespace Vercel
                 "organization-emu-domains-merged" => ListEventTypeReplacedByItem.OrganizationEmuDomainsMerged,
                 "organization-emu-team-updated" => ListEventTypeReplacedByItem.OrganizationEmuTeamUpdated,
                 "organization-emu-updated" => ListEventTypeReplacedByItem.OrganizationEmuUpdated,
+                "organization-mfa-updated" => ListEventTypeReplacedByItem.OrganizationMfaUpdated,
                 "organization-name-update" => ListEventTypeReplacedByItem.OrganizationNameUpdate,
                 "organization-slug-update" => ListEventTypeReplacedByItem.OrganizationSlugUpdate,
+                "organization-sso-adopted" => ListEventTypeReplacedByItem.OrganizationSsoAdopted,
                 "organization-sso-deleted" => ListEventTypeReplacedByItem.OrganizationSsoDeleted,
                 "organization-sso-enforced" => ListEventTypeReplacedByItem.OrganizationSsoEnforced,
                 "organization-sso-new-teams-update" => ListEventTypeReplacedByItem.OrganizationSsoNewTeamsUpdate,
@@ -4412,13 +5118,23 @@ namespace Vercel
                 "payment-method-added" => ListEventTypeReplacedByItem.PaymentMethodAdded,
                 "payment-method-default-updated" => ListEventTypeReplacedByItem.PaymentMethodDefaultUpdated,
                 "payment-method-removed" => ListEventTypeReplacedByItem.PaymentMethodRemoved,
+                "perimeter-created" => ListEventTypeReplacedByItem.PerimeterCreated,
+                "perimeter-deleted" => ListEventTypeReplacedByItem.PerimeterDeleted,
+                "perimeter-renamed" => ListEventTypeReplacedByItem.PerimeterRenamed,
+                "perimeter-rolled-back" => ListEventTypeReplacedByItem.PerimeterRolledBack,
+                "perimeter-updated" => ListEventTypeReplacedByItem.PerimeterUpdated,
                 "plan" => ListEventTypeReplacedByItem.Plan,
+                "plan-cancelation-scheduled" => ListEventTypeReplacedByItem.PlanCancelationScheduled,
+                "plan-cancelation-unscheduled" => ListEventTypeReplacedByItem.PlanCancelationUnscheduled,
                 "preview-deployment-suffix-disabled" => ListEventTypeReplacedByItem.PreviewDeploymentSuffixDisabled,
                 "preview-deployment-suffix-enabled" => ListEventTypeReplacedByItem.PreviewDeploymentSuffixEnabled,
                 "preview-deployment-suffix-update" => ListEventTypeReplacedByItem.PreviewDeploymentSuffixUpdate,
                 "privatelink-endpoint-created" => ListEventTypeReplacedByItem.PrivatelinkEndpointCreated,
                 "privatelink-endpoint-deleted" => ListEventTypeReplacedByItem.PrivatelinkEndpointDeleted,
+                "privatelink-endpoint-reconciled" => ListEventTypeReplacedByItem.PrivatelinkEndpointReconciled,
                 "privatelink-endpoint-updated" => ListEventTypeReplacedByItem.PrivatelinkEndpointUpdated,
+                "product-paused" => ListEventTypeReplacedByItem.ProductPaused,
+                "product-resumed" => ListEventTypeReplacedByItem.ProductResumed,
                 "production-branch-updated" => ListEventTypeReplacedByItem.ProductionBranchUpdated,
                 "project-add-alias" => ListEventTypeReplacedByItem.ProjectAddAlias,
                 "project-add-redirect" => ListEventTypeReplacedByItem.ProjectAddRedirect,
@@ -4432,6 +5148,7 @@ namespace Vercel
                 "project-avatar-update" => ListEventTypeReplacedByItem.ProjectAvatarUpdate,
                 "project-build-command-updated" => ListEventTypeReplacedByItem.ProjectBuildCommandUpdated,
                 "project-build-logs-and-source-protection-updated" => ListEventTypeReplacedByItem.ProjectBuildLogsAndSourceProtectionUpdated,
+                "project-build-machine-architecture-updated" => ListEventTypeReplacedByItem.ProjectBuildMachineArchitectureUpdated,
                 "project-build-machine-updated" => ListEventTypeReplacedByItem.ProjectBuildMachineUpdated,
                 "project-card-widget-preference-updated" => ListEventTypeReplacedByItem.ProjectCardWidgetPreferenceUpdated,
                 "project-client-cert-delete" => ListEventTypeReplacedByItem.ProjectClientCertDelete,
@@ -4516,6 +5233,7 @@ namespace Vercel
                 "project-prioritize-production-builds-updated" => ListEventTypeReplacedByItem.ProjectPrioritizeProductionBuildsUpdated,
                 "project-program-enrollment-changed" => ListEventTypeReplacedByItem.ProjectProgramEnrollmentChanged,
                 "project-protected-sourcemaps-updated" => ListEventTypeReplacedByItem.ProjectProtectedSourcemapsUpdated,
+                "project-remove-vercel-request-headers-updated" => ListEventTypeReplacedByItem.ProjectRemoveVercelRequestHeadersUpdated,
                 "project-rollback-description-updated" => ListEventTypeReplacedByItem.ProjectRollbackDescriptionUpdated,
                 "project-rolling-release-aborted" => ListEventTypeReplacedByItem.ProjectRollingReleaseAborted,
                 "project-rolling-release-approved" => ListEventTypeReplacedByItem.ProjectRollingReleaseApproved,
@@ -4526,7 +5244,6 @@ namespace Vercel
                 "project-rolling-release-enabled" => ListEventTypeReplacedByItem.ProjectRollingReleaseEnabled,
                 "project-rolling-release-paused" => ListEventTypeReplacedByItem.ProjectRollingReleasePaused,
                 "project-rolling-release-started" => ListEventTypeReplacedByItem.ProjectRollingReleaseStarted,
-                "project-rolling-release-suggested-actions-generated" => ListEventTypeReplacedByItem.ProjectRollingReleaseSuggestedActionsGenerated,
                 "project-rolling-release-timer" => ListEventTypeReplacedByItem.ProjectRollingReleaseTimer,
                 "project-root-directory-updated" => ListEventTypeReplacedByItem.ProjectRootDirectoryUpdated,
                 "project-routes-version-promoted" => ListEventTypeReplacedByItem.ProjectRoutesVersionPromoted,
@@ -4542,6 +5259,11 @@ namespace Vercel
                 "project-speed-insights-free-data-started" => ListEventTypeReplacedByItem.ProjectSpeedInsightsFreeDataStarted,
                 "project-sso-protection" => ListEventTypeReplacedByItem.ProjectSsoProtection,
                 "project-static-ips-updated" => ListEventTypeReplacedByItem.ProjectStaticIpsUpdated,
+                "project-transfer-request-accepted" => ListEventTypeReplacedByItem.ProjectTransferRequestAccepted,
+                "project-transfer-request-canceled" => ListEventTypeReplacedByItem.ProjectTransferRequestCanceled,
+                "project-transfer-request-created" => ListEventTypeReplacedByItem.ProjectTransferRequestCreated,
+                "project-transfer-request-rejected" => ListEventTypeReplacedByItem.ProjectTransferRequestRejected,
+                "project-transfer-request-rejected-by-destination" => ListEventTypeReplacedByItem.ProjectTransferRequestRejectedByDestination,
                 "project-trusted-ips" => ListEventTypeReplacedByItem.ProjectTrustedIps,
                 "project-trusted-sources" => ListEventTypeReplacedByItem.ProjectTrustedSources,
                 "project-unpaused" => ListEventTypeReplacedByItem.ProjectUnpaused,
@@ -4555,13 +5277,22 @@ namespace Vercel
                 "runtime-cache-purge-all" => ListEventTypeReplacedByItem.RuntimeCachePurgeAll,
                 "saml-connection-created" => ListEventTypeReplacedByItem.SamlConnectionCreated,
                 "saml-connection-deleted" => ListEventTypeReplacedByItem.SamlConnectionDeleted,
+                "saml-idp-material-deleted" => ListEventTypeReplacedByItem.SamlIdpMaterialDeleted,
+                "saml-idp-material-pending-set" => ListEventTypeReplacedByItem.SamlIdpMaterialPendingSet,
+                "saml-idp-material-set" => ListEventTypeReplacedByItem.SamlIdpMaterialSet,
+                "saml-idp-material-system-deleted" => ListEventTypeReplacedByItem.SamlIdpMaterialSystemDeleted,
+                "saml-idp-material-system-set" => ListEventTypeReplacedByItem.SamlIdpMaterialSystemSet,
+                "saml-login-provider-changed" => ListEventTypeReplacedByItem.SamlLoginProviderChanged,
+                "sandbox-ai-gateway-credentials-configured" => ListEventTypeReplacedByItem.SandboxAiGatewayCredentialsConfigured,
                 "sandbox-alias-assigned" => ListEventTypeReplacedByItem.SandboxAliasAssigned,
                 "sandbox-alias-delete" => ListEventTypeReplacedByItem.SandboxAliasDelete,
                 "sandbox-drive-created" => ListEventTypeReplacedByItem.SandboxDriveCreated,
                 "sandbox-drive-deleted" => ListEventTypeReplacedByItem.SandboxDriveDeleted,
                 "sandbox-drive-snapshot-created" => ListEventTypeReplacedByItem.SandboxDriveSnapshotCreated,
                 "sandbox-drive-snapshot-deleted" => ListEventTypeReplacedByItem.SandboxDriveSnapshotDeleted,
+                "sandbox-expiry-notification-lead-time-updated" => ListEventTypeReplacedByItem.SandboxExpiryNotificationLeadTimeUpdated,
                 "sandbox-npm-credentials-configured" => ListEventTypeReplacedByItem.SandboxNpmCredentialsConfigured,
+                "sandbox-processes-updated" => ListEventTypeReplacedByItem.SandboxProcessesUpdated,
                 "sandbox-signed-commit-identity-configured" => ListEventTypeReplacedByItem.SandboxSignedCommitIdentityConfigured,
                 "sandbox-snapshot-regions-updated" => ListEventTypeReplacedByItem.SandboxSnapshotRegionsUpdated,
                 "scale" => ListEventTypeReplacedByItem.Scale,
@@ -4571,6 +5302,7 @@ namespace Vercel
                 "schedule-disabled" => ListEventTypeReplacedByItem.ScheduleDisabled,
                 "schedule-enabled" => ListEventTypeReplacedByItem.ScheduleEnabled,
                 "schedule-invoked" => ListEventTypeReplacedByItem.ScheduleInvoked,
+                "schedule-payload-read" => ListEventTypeReplacedByItem.SchedulePayloadRead,
                 "schedule-updated" => ListEventTypeReplacedByItem.ScheduleUpdated,
                 "secondary-email-added" => ListEventTypeReplacedByItem.SecondaryEmailAdded,
                 "secondary-email-removed" => ListEventTypeReplacedByItem.SecondaryEmailRemoved,
@@ -4731,6 +5463,7 @@ namespace Vercel
                 "v0-shared-pool-credit-limit-default-updated" => ListEventTypeReplacedByItem.V0SharedPoolCreditLimitDefaultUpdated,
                 "v0-shared-pool-credit-limit-updated" => ListEventTypeReplacedByItem.V0SharedPoolCreditLimitUpdated,
                 "vcr-image-deleted" => ListEventTypeReplacedByItem.VcrImageDeleted,
+                "vcr-image-pulled" => ListEventTypeReplacedByItem.VcrImagePulled,
                 "vcr-image-pushed" => ListEventTypeReplacedByItem.VcrImagePushed,
                 "vcr-repository-created" => ListEventTypeReplacedByItem.VcrRepositoryCreated,
                 "vcr-repository-deleted" => ListEventTypeReplacedByItem.VcrRepositoryDeleted,
@@ -4739,11 +5472,17 @@ namespace Vercel
                 "vcr-repository-permissions-cleared" => ListEventTypeReplacedByItem.VcrRepositoryPermissionsCleared,
                 "vcr-repository-visibility-changed" => ListEventTypeReplacedByItem.VcrRepositoryVisibilityChanged,
                 "vercel-agent-elevated-permissions-approved" => ListEventTypeReplacedByItem.VercelAgentElevatedPermissionsApproved,
+                "vercel-agent-elevated-permissions-closed" => ListEventTypeReplacedByItem.VercelAgentElevatedPermissionsClosed,
+                "vercel-agent-elevated-permissions-denied" => ListEventTypeReplacedByItem.VercelAgentElevatedPermissionsDenied,
                 "vercel-agent-elevated-permissions-requested" => ListEventTypeReplacedByItem.VercelAgentElevatedPermissionsRequested,
+                "vercel-agent-security-finding-closed" => ListEventTypeReplacedByItem.VercelAgentSecurityFindingClosed,
                 "vercel-agent-security-finding-created" => ListEventTypeReplacedByItem.VercelAgentSecurityFindingCreated,
                 "vercel-agent-security-finding-dismissed" => ListEventTypeReplacedByItem.VercelAgentSecurityFindingDismissed,
+                "vercel-agent-security-finding-fix-applied" => ListEventTypeReplacedByItem.VercelAgentSecurityFindingFixApplied,
                 "vercel-agent-security-finding-reopened" => ListEventTypeReplacedByItem.VercelAgentSecurityFindingReopened,
                 "vercel-agent-security-finding-resolved" => ListEventTypeReplacedByItem.VercelAgentSecurityFindingResolved,
+                "vercel-agent-security-review-policy-deleted" => ListEventTypeReplacedByItem.VercelAgentSecurityReviewPolicyDeleted,
+                "vercel-agent-security-review-policy-updated" => ListEventTypeReplacedByItem.VercelAgentSecurityReviewPolicyUpdated,
                 "vercel-agent-session-created" => ListEventTypeReplacedByItem.VercelAgentSessionCreated,
                 "vercel-agent-team-trial-credits-applied" => ListEventTypeReplacedByItem.VercelAgentTeamTrialCreditsApplied,
                 "vercel-app-installation-request-dismissed" => ListEventTypeReplacedByItem.VercelAppInstallationRequestDismissed,
@@ -4752,7 +5491,17 @@ namespace Vercel
                 "vercel-app-installed" => ListEventTypeReplacedByItem.VercelAppInstalled,
                 "vercel-app-tokens-revoked" => ListEventTypeReplacedByItem.VercelAppTokensRevoked,
                 "vercel-app-uninstalled" => ListEventTypeReplacedByItem.VercelAppUninstalled,
+                "vercel-ci-repository-github-runners-updated" => ListEventTypeReplacedByItem.VercelCiRepositoryGithubRunnersUpdated,
                 "vercel-ci-repository-settings-updated" => ListEventTypeReplacedByItem.VercelCiRepositorySettingsUpdated,
+                "vercel-ci-run-approved" => ListEventTypeReplacedByItem.VercelCiRunApproved,
+                "vercel-ci-run-canceled" => ListEventTypeReplacedByItem.VercelCiRunCanceled,
+                "vercel-ci-task-analysis-created" => ListEventTypeReplacedByItem.VercelCiTaskAnalysisCreated,
+                "vercel-postgres-connection-limit-changed" => ListEventTypeReplacedByItem.VercelPostgresConnectionLimitChanged,
+                "vercel-postgres-database-created" => ListEventTypeReplacedByItem.VercelPostgresDatabaseCreated,
+                "vercel-postgres-database-deleted" => ListEventTypeReplacedByItem.VercelPostgresDatabaseDeleted,
+                "vercel-postgres-database-token-created" => ListEventTypeReplacedByItem.VercelPostgresDatabaseTokenCreated,
+                "vercel-postgres-pool-tier-changed" => ListEventTypeReplacedByItem.VercelPostgresPoolTierChanged,
+                "vercel-postgres-sql-query-executed" => ListEventTypeReplacedByItem.VercelPostgresSqlQueryExecuted,
                 "vercel-toolbar" => ListEventTypeReplacedByItem.VercelToolbar,
                 "vpc-peering-connection-accepted" => ListEventTypeReplacedByItem.VpcPeeringConnectionAccepted,
                 "vpc-peering-connection-deleted" => ListEventTypeReplacedByItem.VpcPeeringConnectionDeleted,
@@ -4765,6 +5514,7 @@ namespace Vercel
                 "webhook-deleted" => ListEventTypeReplacedByItem.WebhookDeleted,
                 "webhook-updated" => ListEventTypeReplacedByItem.WebhookUpdated,
                 "workflow-deployment-key-accessed" => ListEventTypeReplacedByItem.WorkflowDeploymentKeyAccessed,
+                "workflow-run-reenqueued" => ListEventTypeReplacedByItem.WorkflowRunReenqueued,
                 "xaa-updated" => ListEventTypeReplacedByItem.XaaUpdated,
                 _ => null,
             };

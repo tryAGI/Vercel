@@ -23,6 +23,12 @@ namespace Vercel
         public required string CreatedAt { get; set; }
 
         /// <summary>
+        /// When the team started leaving the organization's Directory Sync. Present only while the memberships the directory grants are being written as stored rows; `dsyncMode` stays `organization` until that finishes.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("dsyncExitStartedAt")]
+        public string? DsyncExitStartedAt { get; set; }
+
+        /// <summary>
         /// Whether the organization's Directory Sync manages the team's memberships.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("dsyncMode")]
@@ -79,6 +85,9 @@ namespace Vercel
         /// <param name="billingPlan">
         /// The child team's billing profile within the organization. Optional: links created before this attribute existed have no stored value.
         /// </param>
+        /// <param name="dsyncExitStartedAt">
+        /// When the team started leaving the organization's Directory Sync. Present only while the memberships the directory grants are being written as stored rows; `dsyncMode` stays `organization` until that finishes.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -89,10 +98,12 @@ namespace Vercel
             global::Vercel.OrganizationTeamSsoMode ssoMode,
             string teamId,
             string updatedAt,
-            global::Vercel.OrganizationTeamBillingPlan? billingPlan)
+            global::Vercel.OrganizationTeamBillingPlan? billingPlan,
+            string? dsyncExitStartedAt)
         {
             this.BillingPlan = billingPlan;
             this.CreatedAt = createdAt ?? throw new global::System.ArgumentNullException(nameof(createdAt));
+            this.DsyncExitStartedAt = dsyncExitStartedAt;
             this.DsyncMode = dsyncMode;
             this.OrganizationId = organizationId ?? throw new global::System.ArgumentNullException(nameof(organizationId));
             this.SsoMode = ssoMode;

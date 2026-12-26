@@ -12,8 +12,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("networkPolicy")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared9296e9c5692fbba2JsonConverter))]
-        public global::Vercel.AutoSDKShared9296e9c5692fbba2? NetworkPolicy { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared2c08ecd56617c020JsonConverter))]
+        public global::Vercel.AutoSDKShared2c08ecd56617c020? NetworkPolicy { get; set; }
 
         /// <summary>
         /// Resources to define the VM
@@ -106,6 +106,14 @@ namespace Vercel
         public global::Vercel.OneOf<object, int?>? SnapshotExpiration { get; set; }
 
         /// <summary>
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. Defaults to the source sandbox setting.<br/>
+        /// Example: 300000
+        /// </summary>
+        /// <example>300000</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("expiryNotificationLeadTime")]
+        public int? ExpiryNotificationLeadTime { get; set; }
+
+        /// <summary>
         /// Protect the N most recent snapshots with different expiration/deletion behavior.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("keepLastSnapshots")]
@@ -174,6 +182,10 @@ namespace Vercel
         /// Default snapshot expiration time in milliseconds. Set to 0 to disable expiration. When set, this value is used as the default expiration for all snapshots created for this sandbox.<br/>
         /// Example: 604800000
         /// </param>
+        /// <param name="expiryNotificationLeadTime">
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. Defaults to the source sandbox setting.<br/>
+        /// Example: 300000
+        /// </param>
         /// <param name="keepLastSnapshots">
         /// Protect the N most recent snapshots with different expiration/deletion behavior.
         /// </param>
@@ -185,7 +197,7 @@ namespace Vercel
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateSandboxesByNameForkV2Request(
-            global::Vercel.AutoSDKShared9296e9c5692fbba2? networkPolicy,
+            global::Vercel.AutoSDKShared2c08ecd56617c020? networkPolicy,
             global::Vercel.CreateSandboxesByNameForkV2RequestResources? resources,
             global::System.Collections.Generic.IList<int>? ports,
             string? image,
@@ -198,6 +210,7 @@ namespace Vercel
             string? name,
             bool? persistent,
             global::Vercel.OneOf<object, int?>? snapshotExpiration,
+            int? expiryNotificationLeadTime,
             global::Vercel.CreateSandboxesByNameForkV2RequestKeepLastSnapshots? keepLastSnapshots,
             global::System.Collections.Generic.Dictionary<string, string>? tags)
         {
@@ -214,6 +227,7 @@ namespace Vercel
             this.Name = name;
             this.Persistent = persistent;
             this.SnapshotExpiration = snapshotExpiration;
+            this.ExpiryNotificationLeadTime = expiryNotificationLeadTime;
             this.KeepLastSnapshots = keepLastSnapshots;
             this.Tags = tags;
         }

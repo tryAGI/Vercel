@@ -6,7 +6,7 @@ namespace Vercel
     {
         /// <summary>
         /// Get contact info schema<br/>
-        /// Some TLDs require additional contact information. Use this endpoint to get the schema for the tld-specific contact information for a domain.
+        /// Some TLDs require additional contact information. Use this endpoint to get the schema for the tld-specific contact information for a domain. When buying the domain, send the values in `contactInformation.additional`, keyed by the TLD without the leading dot.
         /// </summary>
         /// <param name="domain">
         /// A valid domain name
@@ -24,7 +24,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Get contact info schema<br/>
-        /// Some TLDs require additional contact information. Use this endpoint to get the schema for the tld-specific contact information for a domain.
+        /// Some TLDs require additional contact information. Use this endpoint to get the schema for the tld-specific contact information for a domain. When buying the domain, send the values in `contactInformation.additional`, keyed by the TLD without the leading dot.
         /// </summary>
         /// <param name="domain">
         /// A valid domain name

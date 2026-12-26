@@ -109,6 +109,12 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("aliases")]
+        public global::System.Collections.Generic.IList<string>? Aliases { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("integration")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::Vercel.CreateIntegrationStoreDirectResponseStoreProductIntegration Integration { get; set; }
@@ -174,6 +180,7 @@ namespace Vercel
         /// <param name="tags"></param>
         /// <param name="repl"></param>
         /// <param name="guides"></param>
+        /// <param name="aliases"></param>
         /// <param name="logDrainStatus"></param>
         /// <param name="primaryProtocol"></param>
 #if NET7_0_OR_GREATER
@@ -199,6 +206,7 @@ namespace Vercel
             global::System.Collections.Generic.IList<global::Vercel.CreateIntegrationStoreDirectResponseStoreProductTag>? tags,
             global::Vercel.CreateIntegrationStoreDirectResponseStoreProductRepl? repl,
             global::System.Collections.Generic.IList<global::Vercel.CreateIntegrationStoreDirectResponseStoreProductGuide>? guides,
+            global::System.Collections.Generic.IList<string>? aliases,
             global::Vercel.CreateIntegrationStoreDirectResponseStoreProductLogDrainStatus? logDrainStatus,
             global::Vercel.CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol? primaryProtocol)
         {
@@ -218,6 +226,7 @@ namespace Vercel
             this.Tags = tags;
             this.Repl = repl;
             this.Guides = guides;
+            this.Aliases = aliases;
             this.Integration = integration ?? throw new global::System.ArgumentNullException(nameof(integration));
             this.IntegrationConfigurationId = integrationConfigurationId ?? throw new global::System.ArgumentNullException(nameof(integrationConfigurationId));
             this.LogDrainStatus = logDrainStatus;

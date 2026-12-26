@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Vercel combines the best developer experience with an obsessive focus on end-user performance. Our platform enables frontend teams to do their best work.<br/>
+    /// The Vercel REST API provides programmatic access to build, deploy, observe, and manage applications and resources on Vercel.<br/>
     /// If no httpClient is provided, a new one will be created.<br/>
     /// If no baseUri is provided, the default baseUri from OpenAPI spec will be used.
     /// </summary>
@@ -312,6 +312,15 @@ namespace Vercel
         ///
         /// </summary>
         public OrganizationsClient Organizations => new OrganizationsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+        };
+
+        /// <summary>
+        ///
+        /// </summary>
+        public PerimetersClient Perimeters => new PerimetersClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
         {
             ReadResponseAsString = ReadResponseAsString,
             JsonSerializerContextProvider = JsonSerializerContextProvider,

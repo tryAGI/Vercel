@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        DomainMismatch,
+        ClaimsRequired,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                GetOrderResponseErrorVariant6Code.DomainMismatch => "domain-mismatch",
+                GetOrderResponseErrorVariant6Code.ClaimsRequired => "claims-required",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "domain-mismatch" => GetOrderResponseErrorVariant6Code.DomainMismatch,
+                "claims-required" => GetOrderResponseErrorVariant6Code.ClaimsRequired,
                 _ => null,
             };
         }

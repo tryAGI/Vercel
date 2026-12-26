@@ -17,6 +17,18 @@ namespace Vercel
         public required global::Vercel.TeamDeploymentStorageRolloutCohort Cohort { get; set; }
 
         /// <summary>
+        /// When a temporary 100% storage discount was applied ahead of metering.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("discountAppliedAt")]
+        public double? DiscountAppliedAt { get; set; }
+
+        /// <summary>
+        /// How many days that discount was granted for.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("discountDays")]
+        public double? DiscountDays { get; set; }
+
+        /// <summary>
         /// When team-wide metering was recorded for this rollout.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("meteredAt")]
@@ -51,6 +63,12 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="TeamDeploymentStorageRollout" /> class.
         /// </summary>
         /// <param name="cohort"></param>
+        /// <param name="discountAppliedAt">
+        /// When a temporary 100% storage discount was applied ahead of metering.
+        /// </param>
+        /// <param name="discountDays">
+        /// How many days that discount was granted for.
+        /// </param>
         /// <param name="meteredAt">
         /// When team-wide metering was recorded for this rollout.
         /// </param>
@@ -66,12 +84,16 @@ namespace Vercel
 #endif
         public TeamDeploymentStorageRollout(
             global::Vercel.TeamDeploymentStorageRolloutCohort cohort,
+            double? discountAppliedAt,
+            double? discountDays,
             double? meteredAt,
             global::Vercel.TeamDeploymentStorageRolloutMeterReason? meterReason,
             double? retentionAppliedAt,
             double? retentionOptOutAt)
         {
             this.Cohort = cohort;
+            this.DiscountAppliedAt = discountAppliedAt;
+            this.DiscountDays = discountDays;
             this.MeteredAt = meteredAt;
             this.MeterReason = meterReason;
             this.RetentionAppliedAt = retentionAppliedAt;

@@ -44,6 +44,12 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("oidcResourceTokens")]
+        public global::Vercel.CreateIntegrationStoreDirectResponseStoreProductIntegrationOidcResourceTokens? OidcResourceTokens { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("slug")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string Slug { get; set; }
@@ -69,6 +75,7 @@ namespace Vercel
         /// <param name="slug"></param>
         /// <param name="capabilities"></param>
         /// <param name="flags"></param>
+        /// <param name="oidcResourceTokens"></param>
         /// <param name="supportsInstallationBillingPlans"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -80,6 +87,7 @@ namespace Vercel
             string slug,
             global::Vercel.CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilities? capabilities,
             global::System.Collections.Generic.IList<string>? flags,
+            global::Vercel.CreateIntegrationStoreDirectResponseStoreProductIntegrationOidcResourceTokens? oidcResourceTokens,
             bool? supportsInstallationBillingPlans)
         {
             this.Capabilities = capabilities;
@@ -87,6 +95,7 @@ namespace Vercel
             this.Icon = icon ?? throw new global::System.ArgumentNullException(nameof(icon));
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
+            this.OidcResourceTokens = oidcResourceTokens;
             this.Slug = slug ?? throw new global::System.ArgumentNullException(nameof(slug));
             this.SupportsInstallationBillingPlans = supportsInstallationBillingPlans;
         }

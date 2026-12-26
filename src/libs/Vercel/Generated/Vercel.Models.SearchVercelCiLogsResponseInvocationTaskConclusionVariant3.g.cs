@@ -23,6 +23,12 @@ namespace Vercel
         public required string Reason { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("message")]
+        public string? Message { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -33,15 +39,18 @@ namespace Vercel
         /// </summary>
         /// <param name="result"></param>
         /// <param name="reason"></param>
+        /// <param name="message"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public SearchVercelCiLogsResponseInvocationTaskConclusionVariant3(
             string result,
-            string reason)
+            string reason,
+            string? message)
         {
             this.Result = result ?? throw new global::System.ArgumentNullException(nameof(result));
             this.Reason = reason ?? throw new global::System.ArgumentNullException(nameof(reason));
+            this.Message = message;
         }
 
         /// <summary>

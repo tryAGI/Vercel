@@ -12,8 +12,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("created")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.CreateProjectEnvResponseCreated, global::System.Collections.Generic.IList<global::Vercel.CreateProjectEnvResponseCreatedItem>>))]
-        public global::Vercel.OneOf<global::Vercel.CreateProjectEnvResponseCreated, global::System.Collections.Generic.IList<global::Vercel.CreateProjectEnvResponseCreatedItem>>? Created { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.OneOfJsonConverter<global::Vercel.AutoSDKShared6dd2226d42ecbe40, global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared6dd2226d42ecbe40>>))]
+        public global::Vercel.OneOf<global::Vercel.AutoSDKShared6dd2226d42ecbe40, global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared6dd2226d42ecbe40>>? Created { get; set; }
 
         /// <summary>
         ///
@@ -38,7 +38,7 @@ namespace Vercel
 #endif
         public CreateProjectEnvResponse(
             global::System.Collections.Generic.IList<global::Vercel.CreateProjectEnvResponseFailedItem> failed,
-            global::Vercel.OneOf<global::Vercel.CreateProjectEnvResponseCreated, global::System.Collections.Generic.IList<global::Vercel.CreateProjectEnvResponseCreatedItem>>? created)
+            global::Vercel.OneOf<global::Vercel.AutoSDKShared6dd2226d42ecbe40, global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared6dd2226d42ecbe40>>? created)
         {
             this.Created = created;
             this.Failed = failed ?? throw new global::System.ArgumentNullException(nameof(failed));

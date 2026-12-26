@@ -16,11 +16,12 @@ namespace Vercel
         public required string ProjectId { get; set; }
 
         /// <summary>
-        ///
+        /// Default Value: false
         /// </summary>
+        /// <default>false</default>
         [global::System.Text.Json.Serialization.JsonPropertyName("attackModeEnabled")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required bool AttackModeEnabled { get; set; }
+        public required bool AttackModeEnabled { get; set; } = false;
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -32,7 +33,9 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="UpdateAttackChallengeModeRequestVariant2" /> class.
         /// </summary>
         /// <param name="projectId"></param>
-        /// <param name="attackModeEnabled"></param>
+        /// <param name="attackModeEnabled">
+        /// Default Value: false
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif

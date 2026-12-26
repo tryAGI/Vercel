@@ -47,6 +47,14 @@ namespace Vercel
         public global::Vercel.OneOf<object, int?>? SnapshotExpiration { get; set; }
 
         /// <summary>
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. It affects only that webhook. When a deadline is closer than the lead time, the webhook is sent right away: at the start of a session whose timeout is shorter, and after each extension that leaves the deadline within the lead time. Defaults to 1 minute. Takes effect from the next session.<br/>
+        /// Example: 300000
+        /// </summary>
+        /// <example>300000</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("expiryNotificationLeadTime")]
+        public int? ExpiryNotificationLeadTime { get; set; }
+
+        /// <summary>
         /// Protect the N most recent snapshots with different expiration/deletion behavior. Set to null to clear.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("keepLastSnapshots")]
@@ -57,8 +65,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("networkPolicy")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared9296e9c5692fbba2JsonConverter))]
-        public global::Vercel.AutoSDKShared9296e9c5692fbba2? NetworkPolicy { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared2c08ecd56617c020JsonConverter))]
+        public global::Vercel.AutoSDKShared2c08ecd56617c020? NetworkPolicy { get; set; }
 
         /// <summary>
         /// The Vercel region in which to create the sandbox.<br/>
@@ -146,6 +154,10 @@ namespace Vercel
         /// Default snapshot expiration time in milliseconds. Set to 0 to disable expiration. When set, this value is used as the default expiration for all snapshots created for this sandbox.<br/>
         /// Example: 604800000
         /// </param>
+        /// <param name="expiryNotificationLeadTime">
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. It affects only that webhook. When a deadline is closer than the lead time, the webhook is sent right away: at the start of a session whose timeout is shorter, and after each extension that leaves the deadline within the lead time. Defaults to 1 minute. Takes effect from the next session.<br/>
+        /// Example: 300000
+        /// </param>
         /// <param name="keepLastSnapshots">
         /// Protect the N most recent snapshots with different expiration/deletion behavior. Set to null to clear.
         /// </param>
@@ -188,8 +200,9 @@ namespace Vercel
             int? timeout,
             bool? persistent,
             global::Vercel.OneOf<object, int?>? snapshotExpiration,
+            int? expiryNotificationLeadTime,
             global::Vercel.OneOf<string, global::Vercel.UpdateSandboxRequestKeepLastSnapshots>? keepLastSnapshots,
-            global::Vercel.AutoSDKShared9296e9c5692fbba2? networkPolicy,
+            global::Vercel.AutoSDKShared2c08ecd56617c020? networkPolicy,
             global::Vercel.UpdateSandboxRequestRegion? region,
             global::System.Collections.Generic.IList<global::Vercel.UpdateSandboxRequestFailoverRegion>? failoverRegions,
             global::System.Collections.Generic.Dictionary<string, global::Vercel.UpdateSandboxRequestMounts2>? mounts,
@@ -204,6 +217,7 @@ namespace Vercel
             this.Timeout = timeout;
             this.Persistent = persistent;
             this.SnapshotExpiration = snapshotExpiration;
+            this.ExpiryNotificationLeadTime = expiryNotificationLeadTime;
             this.KeepLastSnapshots = keepLastSnapshots;
             this.NetworkPolicy = networkPolicy;
             this.Region = region;

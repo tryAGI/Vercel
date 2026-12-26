@@ -56,6 +56,9 @@ namespace Vercel
         /// <param name="customClaims">
         /// Custom claims embedded in the resource tokens Vercel mints for this resource.
         /// </param>
+        /// <param name="callerClaims">
+        /// Claims that can be set when minting a resource token with a user token. A claim set by the caller replaces the value given by custom claims. Never applies to tokens minted with a deployment or project OIDC token.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -72,6 +75,7 @@ namespace Vercel
             object? extras = default,
             global::System.Collections.Generic.IList<global::Vercel.ImportResourceRequestSecret>? secrets = default,
             global::Vercel.ImportResourceRequestCustomClaims? customClaims = default,
+            global::Vercel.ImportResourceRequestCallerClaims? callerClaims = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }
