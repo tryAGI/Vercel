@@ -29,6 +29,12 @@ namespace Vercel
         public required string CreatedAt { get; set; }
 
         /// <summary>
+        /// When the team started leaving the organization's Directory Sync. Present only while the memberships the directory grants are being written as stored rows; `dsyncMode` stays `organization` until that finishes.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("dsyncExitStartedAt")]
+        public string? DsyncExitStartedAt { get; set; }
+
+        /// <summary>
         /// Whether the organization's Directory Sync manages the team's memberships.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("dsyncMode")]
@@ -54,6 +60,18 @@ namespace Vercel
         [global::System.Text.Json.Serialization.JsonPropertyName("organizationId")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string OrganizationId { get; set; }
+
+        /// <summary>
+        /// Whether the caller would need to authenticate again when opening this child team. Omitted unless requested by an OrgAdmin and the status is known.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("requiresAuthentication")]
+        public bool? RequiresAuthentication { get; set; }
+
+        /// <summary>
+        /// The team's own SAML Single Sign-On configuration. Absent when the team has none. A team can keep its own configuration while `ssoMode` or `dsyncMode` is `organization`.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("saml")]
+        public global::Vercel.OrganizationTeamListItemSaml? Saml { get; set; }
 
         /// <summary>
         /// The Team's slug, unique across Vercel.
@@ -118,11 +136,20 @@ namespace Vercel
         /// <param name="billingPlan">
         /// Billing profile of the organization link: how this team settles within the organization. This is not the team's billing.plan or planIteration. Links with `enterprise` billing participate in organization-level billing and usage rollups. This field is optional for legacy links that have no stored profile.
         /// </param>
+        /// <param name="dsyncExitStartedAt">
+        /// When the team started leaving the organization's Directory Sync. Present only while the memberships the directory grants are being written as stored rows; `dsyncMode` stays `organization` until that finishes.
+        /// </param>
         /// <param name="memberCount">
         /// Present only when the request sets `includeMemberCount=true`. Number of members on the Team, including pending memberships and organization Directory Sync grants. Excludes suppressed memberships and email invitations that do not have a membership record.
         /// </param>
         /// <param name="name">
         /// The Team's display name, or `null` if none has been set.
+        /// </param>
+        /// <param name="requiresAuthentication">
+        /// Whether the caller would need to authenticate again when opening this child team. Omitted unless requested by an OrgAdmin and the status is known.
+        /// </param>
+        /// <param name="saml">
+        /// The team's own SAML Single Sign-On configuration. Absent when the team has none. A team can keep its own configuration while `ssoMode` or `dsyncMode` is `organization`.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -137,16 +164,22 @@ namespace Vercel
             string updatedAt,
             string? avatar,
             global::Vercel.OrganizationTeamListItemBillingPlan? billingPlan,
+            string? dsyncExitStartedAt,
             double? memberCount,
-            string? name)
+            string? name,
+            bool? requiresAuthentication,
+            global::Vercel.OrganizationTeamListItemSaml? saml)
         {
             this.Avatar = avatar;
             this.BillingPlan = billingPlan;
             this.CreatedAt = createdAt ?? throw new global::System.ArgumentNullException(nameof(createdAt));
+            this.DsyncExitStartedAt = dsyncExitStartedAt;
             this.DsyncMode = dsyncMode;
             this.MemberCount = memberCount;
             this.Name = name;
             this.OrganizationId = organizationId ?? throw new global::System.ArgumentNullException(nameof(organizationId));
+            this.RequiresAuthentication = requiresAuthentication;
+            this.Saml = saml;
             this.Slug = slug ?? throw new global::System.ArgumentNullException(nameof(slug));
             this.SsoMode = ssoMode;
             this.TeamId = teamId ?? throw new global::System.ArgumentNullException(nameof(teamId));

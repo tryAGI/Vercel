@@ -84,6 +84,12 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("project_tier")]
+        public string? ProjectTier { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("scope")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string Scope { get; set; }
@@ -117,6 +123,7 @@ namespace Vercel
         /// <param name="deploymentId"></param>
         /// <param name="mfeGroupIds"></param>
         /// <param name="plan"></param>
+        /// <param name="projectTier"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -133,7 +140,8 @@ namespace Vercel
             string? customEnvironmentId,
             string? deploymentId,
             global::System.Collections.Generic.IList<string>? mfeGroupIds,
-            string? plan)
+            string? plan,
+            string? projectTier)
         {
             this.Aud = aud ?? throw new global::System.ArgumentNullException(nameof(aud));
             this.CustomEnvironmentId = customEnvironmentId;
@@ -146,6 +154,7 @@ namespace Vercel
             this.Plan = plan;
             this.Project = project ?? throw new global::System.ArgumentNullException(nameof(project));
             this.ProjectId = projectId ?? throw new global::System.ArgumentNullException(nameof(projectId));
+            this.ProjectTier = projectTier;
             this.Scope = scope ?? throw new global::System.ArgumentNullException(nameof(scope));
             this.Sub = sub ?? throw new global::System.ArgumentNullException(nameof(sub));
         }

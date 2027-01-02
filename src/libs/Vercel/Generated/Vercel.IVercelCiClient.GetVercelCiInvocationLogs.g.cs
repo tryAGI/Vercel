@@ -8,7 +8,9 @@ namespace Vercel
         /// Get log lines for an invocation attempt<br/>
         /// Get Invocation Logs
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="level">
         /// Only return log lines with one of these levels.
@@ -34,7 +36,9 @@ namespace Vercel
         /// Get log lines for an invocation attempt<br/>
         /// Get Invocation Logs
         /// </summary>
-        /// <param name="invocationId"></param>
+        /// <param name="invocationId">
+        /// Invocation ID, with or without the `invo1_` prefix (for example, the ID from a `vercel.com/&lt;team&gt;/~/ci/&lt;id&gt;` URL).
+        /// </param>
         /// <param name="attempt"></param>
         /// <param name="level">
         /// Only return log lines with one of these levels.

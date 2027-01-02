@@ -130,7 +130,7 @@ namespace Vercel
         public bool? Test { get; set; }
 
         /// <summary>
-        /// Invoice total amount. A dollar-based decimal string.
+        /// Vercel's computed pre-tax USD invoice total (sum of cent-rounded items minus sum of cent-rounded discounts), formatted to two decimal places.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("total")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -171,7 +171,7 @@ namespace Vercel
         /// Invoice state. Reports the payment state of the invoice; refund progress is reported separately via "refundedTotal" and "pendingRefundTotal". The states "refunded" and "refund_requested" only appear when the payment state cannot be determined.
         /// </param>
         /// <param name="total">
-        /// Invoice total amount. A dollar-based decimal string.
+        /// Vercel's computed pre-tax USD invoice total (sum of cent-rounded items minus sum of cent-rounded discounts), formatted to two decimal places.
         /// </param>
         /// <param name="updated">
         /// System update date. ISO 8601 timestamp.

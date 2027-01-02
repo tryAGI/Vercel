@@ -11,6 +11,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Canceled,
+        /// <summary>
+        ///
+        /// </summary>
         Failed,
         /// <summary>
         ///
@@ -34,6 +38,7 @@ namespace Vercel
         {
             return value switch
             {
+                ListVercelCiInvocationsConclusionItem.Canceled => "canceled",
                 ListVercelCiInvocationsConclusionItem.Failed => "failed",
                 ListVercelCiInvocationsConclusionItem.Skipped => "skipped",
                 ListVercelCiInvocationsConclusionItem.Succeeded => "succeeded",
@@ -47,6 +52,7 @@ namespace Vercel
         {
             return value switch
             {
+                "canceled" => ListVercelCiInvocationsConclusionItem.Canceled,
                 "failed" => ListVercelCiInvocationsConclusionItem.Failed,
                 "skipped" => ListVercelCiInvocationsConclusionItem.Skipped,
                 "succeeded" => ListVercelCiInvocationsConclusionItem.Succeeded,

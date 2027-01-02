@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Enable a managed rule
+    /// Toggle bot ID
     /// </summary>
     public sealed partial class UpdateFirewallConfigRequestVariant15
     {
@@ -12,23 +12,22 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("action")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Action { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant15ActionJsonConverter))]
+        public global::Vercel.UpdateFirewallConfigRequestVariant15Action Action { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant15IdJsonConverter))]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.UpdateFirewallConfigRequestVariant15Id Id { get; set; }
+        public global::Vercel.UpdateFirewallConfigRequestVariant15Id? Id { get; set; }
 
         /// <summary>
-        ///
+        /// Set to true for Deep Analysis (requires Pro or Enterprise) or false for Basic BotID (available on all plans).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("value")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.UpdateFirewallConfigRequestVariant15Value Value { get; set; }
+        public required bool Value { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -39,20 +38,22 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant15" /> class.
         /// </summary>
+        /// <param name="value">
+        /// Set to true for Deep Analysis (requires Pro or Enterprise) or false for Basic BotID (available on all plans).
+        /// </param>
         /// <param name="action"></param>
         /// <param name="id"></param>
-        /// <param name="value"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateFirewallConfigRequestVariant15(
-            string action,
-            global::Vercel.UpdateFirewallConfigRequestVariant15Id id,
-            global::Vercel.UpdateFirewallConfigRequestVariant15Value value)
+            bool value,
+            global::Vercel.UpdateFirewallConfigRequestVariant15Action action,
+            global::Vercel.UpdateFirewallConfigRequestVariant15Id? id)
         {
-            this.Action = action ?? throw new global::System.ArgumentNullException(nameof(action));
+            this.Action = action;
             this.Id = id;
-            this.Value = value ?? throw new global::System.ArgumentNullException(nameof(value));
+            this.Value = value;
         }
 
         /// <summary>

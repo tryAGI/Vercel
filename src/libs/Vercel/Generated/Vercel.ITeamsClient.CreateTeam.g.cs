@@ -6,7 +6,7 @@ namespace Vercel
     {
         /// <summary>
         /// Create a Team<br/>
-        /// Create a new Team under your account. You need to send a POST request with the desired Team slug, and optionally the Team name.
+        /// Create a new Team under your account. You need to send a POST request with the desired Team slug, and optionally the Team name. To create a team in an organization, use `POST /v1/organizations/{organizationId}/teams`.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -19,7 +19,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create a Team<br/>
-        /// Create a new Team under your account. You need to send a POST request with the desired Team slug, and optionally the Team name.
+        /// Create a new Team under your account. You need to send a POST request with the desired Team slug, and optionally the Team name. To create a team in an organization, use `POST /v1/organizations/{organizationId}/teams`.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -32,7 +32,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create a Team<br/>
-        /// Create a new Team under your account. You need to send a POST request with the desired Team slug, and optionally the Team name.
+        /// Create a new Team under your account. You need to send a POST request with the desired Team slug, and optionally the Team name. To create a team in an organization, use `POST /v1/organizations/{organizationId}/teams`.
         /// </summary>
         /// <param name="slug">
         /// The desired slug for the Team<br/>

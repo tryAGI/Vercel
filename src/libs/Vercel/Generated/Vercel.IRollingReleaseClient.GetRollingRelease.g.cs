@@ -23,7 +23,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShared24441ee6c19033d7> GetRollingReleaseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShared24921207a5b4fdcd> GetRollingReleaseAsync(
             string idOrName,
             global::Vercel.GetRollingReleaseState? state = default,
             string? teamId = default,
@@ -49,7 +49,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShared24441ee6c19033d7>> GetRollingReleaseAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShared24921207a5b4fdcd>> GetRollingReleaseAsResponseAsync(
             string idOrName,
             global::Vercel.GetRollingReleaseState? state = default,
             string? teamId = default,

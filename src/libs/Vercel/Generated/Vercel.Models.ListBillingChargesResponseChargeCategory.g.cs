@@ -4,7 +4,8 @@
 namespace Vercel
 {
     /// <summary>
-    /// Classification of the charge. `Usage` for measured consumption; `Purchase` for flat-fee or licensed charges without a consumption unit.
+    /// Classification of the charge. `Usage` for measured consumption; `Purchase` for flat-fee or licensed charges without a consumption unit.<br/>
+    /// Example: Usage
     /// </summary>
     public enum ListBillingChargesResponseChargeCategory
     {

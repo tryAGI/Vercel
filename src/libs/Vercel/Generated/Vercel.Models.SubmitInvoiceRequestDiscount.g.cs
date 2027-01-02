@@ -47,7 +47,7 @@ namespace Vercel
         public string? Details { get; set; }
 
         /// <summary>
-        /// Currency amount as a decimal string.
+        /// Non-negative discount amount in USD as a decimal string. Rounded independently to integer cents (`Math.round(amount * 100)`) and subtracted from the sum of rounded items. Whole cents are recommended.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("amount")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -67,7 +67,7 @@ namespace Vercel
         /// </param>
         /// <param name="name"></param>
         /// <param name="amount">
-        /// Currency amount as a decimal string.
+        /// Non-negative discount amount in USD as a decimal string. Rounded independently to integer cents (`Math.round(amount * 100)`) and subtracted from the sum of rounded items. Whole cents are recommended.
         /// </param>
         /// <param name="resourceId">
         /// Partner's resource ID.

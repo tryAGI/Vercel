@@ -15,6 +15,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Adonisjs,
+        /// <summary>
+        ///
+        /// </summary>
         Angular,
         /// <summary>
         ///
@@ -319,6 +323,7 @@ namespace Vercel
             return value switch
             {
                 GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.ActixWeb => "actix-web",
+                GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.Adonisjs => "adonisjs",
                 GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.Angular => "angular",
                 GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.Ash => "ash",
                 GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.Astro => "astro",
@@ -403,6 +408,7 @@ namespace Vercel
             return value switch
             {
                 "actix-web" => GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.ActixWeb,
+                "adonisjs" => GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.Adonisjs,
                 "angular" => GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.Angular,
                 "ash" => GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.Ash,
                 "astro" => GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.Astro,

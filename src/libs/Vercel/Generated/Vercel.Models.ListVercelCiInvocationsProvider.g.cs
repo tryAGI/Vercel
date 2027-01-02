@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Repository provider (e.g., \"github\").
+    /// Repository provider (e.g., "github").
     /// </summary>
     public enum ListVercelCiInvocationsProvider
     {
@@ -12,6 +12,14 @@ namespace Vercel
         ///
         /// </summary>
         Bitbucket,
+        /// <summary>
+        ///
+        /// </summary>
+        CursorOrigin,
+        /// <summary>
+        ///
+        /// </summary>
+        Entire,
         /// <summary>
         ///
         /// </summary>
@@ -39,6 +47,8 @@ namespace Vercel
             return value switch
             {
                 ListVercelCiInvocationsProvider.Bitbucket => "bitbucket",
+                ListVercelCiInvocationsProvider.CursorOrigin => "cursor-origin",
+                ListVercelCiInvocationsProvider.Entire => "entire",
                 ListVercelCiInvocationsProvider.Github => "github",
                 ListVercelCiInvocationsProvider.Gitlab => "gitlab",
                 ListVercelCiInvocationsProvider.Vercel => "vercel",
@@ -53,6 +63,8 @@ namespace Vercel
             return value switch
             {
                 "bitbucket" => ListVercelCiInvocationsProvider.Bitbucket,
+                "cursor-origin" => ListVercelCiInvocationsProvider.CursorOrigin,
+                "entire" => ListVercelCiInvocationsProvider.Entire,
                 "github" => ListVercelCiInvocationsProvider.Github,
                 "gitlab" => ListVercelCiInvocationsProvider.Gitlab,
                 "vercel" => ListVercelCiInvocationsProvider.Vercel,

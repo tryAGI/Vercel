@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Whether to create a new team under the organization (\"create\") or link an existing one (\"link\").
+    /// Whether to create a new team under the organization ("create") or link an existing one ("link").
     /// </summary>
     public enum AddOrganizationTeamRequestMode
     {

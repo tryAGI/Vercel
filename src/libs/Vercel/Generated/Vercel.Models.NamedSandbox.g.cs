@@ -25,6 +25,14 @@ namespace Vercel
         public required double CreatedAt { get; set; }
 
         /// <summary>
+        /// The Vercel managed credentials the sandbox has configured. Absent when it has none.<br/>
+        /// Example: {"npm":true}
+        /// </summary>
+        /// <example>{"npm":true}</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("credentials")]
+        public global::Vercel.NamedSandboxCredentials? Credentials { get; set; }
+
+        /// <summary>
         /// Current session ID the sandbox is pointing to.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("currentSessionId")]
@@ -52,6 +60,15 @@ namespace Vercel
         /// <example>1750344801629L</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("expiresAt")]
         public double? ExpiresAt { get; set; }
+
+        /// <summary>
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. It affects only that webhook. When a deadline is closer than the lead time, the webhook is sent right away: at the start of a session whose timeout is shorter, and after each extension that leaves the deadline within the lead time.<br/>
+        /// Example: 60000
+        /// </summary>
+        /// <example>60000</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("expiryNotificationLeadTime")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required double ExpiryNotificationLeadTime { get; set; }
 
         /// <summary>
         /// The regions the sandbox fails over to. Empty when it does not fail over.<br/>
@@ -250,6 +267,10 @@ namespace Vercel
         /// <param name="currentSessionId">
         /// Current session ID the sandbox is pointing to.
         /// </param>
+        /// <param name="expiryNotificationLeadTime">
+        /// How long before a session expires, in milliseconds, the `sandbox.session.expiring` webhook is sent. It affects only that webhook. When a deadline is closer than the lead time, the webhook is sent right away: at the start of a session whose timeout is shorter, and after each extension that leaves the deadline within the lead time.<br/>
+        /// Example: 60000
+        /// </param>
         /// <param name="name">
         /// The unique identifier of the sandbox.<br/>
         /// Example: my-sandbox
@@ -272,6 +293,10 @@ namespace Vercel
         /// </param>
         /// <param name="architecture">
         /// CPU architecture of the sandbox. This value does not change.
+        /// </param>
+        /// <param name="credentials">
+        /// The Vercel managed credentials the sandbox has configured. Absent when it has none.<br/>
+        /// Example: {"npm":true}
         /// </param>
         /// <param name="currentSnapshotId">
         /// Current snapshot ID that the named sandbox is pointing to.
@@ -357,12 +382,14 @@ namespace Vercel
         public NamedSandbox(
             double createdAt,
             string currentSessionId,
+            double expiryNotificationLeadTime,
             string name,
             bool persistent,
             global::Vercel.NamedSandboxStatus status,
             double statusUpdatedAt,
             double updatedAt,
             global::Vercel.NamedSandboxArchitecture? architecture,
+            global::Vercel.NamedSandboxCredentials? credentials,
             string? currentSnapshotId,
             string? cwd,
             double? expiresAt,
@@ -387,10 +414,12 @@ namespace Vercel
         {
             this.Architecture = architecture;
             this.CreatedAt = createdAt;
+            this.Credentials = credentials;
             this.CurrentSessionId = currentSessionId ?? throw new global::System.ArgumentNullException(nameof(currentSessionId));
             this.CurrentSnapshotId = currentSnapshotId;
             this.Cwd = cwd;
             this.ExpiresAt = expiresAt;
+            this.ExpiryNotificationLeadTime = expiryNotificationLeadTime;
             this.FailoverRegions = failoverRegions;
             this.Image = image;
             this.KeepLastSnapshots = keepLastSnapshots;

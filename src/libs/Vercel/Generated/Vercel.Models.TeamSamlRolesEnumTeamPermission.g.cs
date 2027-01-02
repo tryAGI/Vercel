@@ -35,7 +35,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiTranscriptsFromTeamViewer,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectorManager,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectorProjectDeveloper,
         /// <summary>
         ///
         /// </summary>
@@ -104,7 +112,9 @@ namespace Vercel
                 TeamSamlRolesEnumTeamPermission.AiGatewayTranscriptsManager => "AiGatewayTranscriptsManager",
                 TeamSamlRolesEnumTeamPermission.AiGatewayTranscriptsViewer => "AiGatewayTranscriptsViewer",
                 TeamSamlRolesEnumTeamPermission.AiGatewayUser => "AiGatewayUser",
+                TeamSamlRolesEnumTeamPermission.AiTranscriptsFromTeamViewer => "AiTranscriptsFromTeamViewer",
                 TeamSamlRolesEnumTeamPermission.ConnectorManager => "ConnectorManager",
+                TeamSamlRolesEnumTeamPermission.ConnectorProjectDeveloper => "ConnectorProjectDeveloper",
                 TeamSamlRolesEnumTeamPermission.CreateProject => "CreateProject",
                 TeamSamlRolesEnumTeamPermission.EnvVariableManager => "EnvVariableManager",
                 TeamSamlRolesEnumTeamPermission.EnvironmentManager => "EnvironmentManager",
@@ -133,7 +143,9 @@ namespace Vercel
                 "AiGatewayTranscriptsManager" => TeamSamlRolesEnumTeamPermission.AiGatewayTranscriptsManager,
                 "AiGatewayTranscriptsViewer" => TeamSamlRolesEnumTeamPermission.AiGatewayTranscriptsViewer,
                 "AiGatewayUser" => TeamSamlRolesEnumTeamPermission.AiGatewayUser,
+                "AiTranscriptsFromTeamViewer" => TeamSamlRolesEnumTeamPermission.AiTranscriptsFromTeamViewer,
                 "ConnectorManager" => TeamSamlRolesEnumTeamPermission.ConnectorManager,
+                "ConnectorProjectDeveloper" => TeamSamlRolesEnumTeamPermission.ConnectorProjectDeveloper,
                 "CreateProject" => TeamSamlRolesEnumTeamPermission.CreateProject,
                 "EnvVariableManager" => TeamSamlRolesEnumTeamPermission.EnvVariableManager,
                 "EnvironmentManager" => TeamSamlRolesEnumTeamPermission.EnvironmentManager,

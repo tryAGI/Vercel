@@ -21,6 +21,12 @@ namespace Vercel
         public global::System.Collections.Generic.IList<string>? Environment { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("user_role")]
+        public global::System.Collections.Generic.IList<global::Vercel.ImportResourceRequestCustomClaimsClaimRuleWhenUserRoleItem>? UserRole { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -35,15 +41,18 @@ namespace Vercel
         /// <param name="environment">
         /// Applies only when the token is minted for one of these environments: `production`, `preview`, `development`, or a custom environment slug. A custom environment also matches `preview`.
         /// </param>
+        /// <param name="userRole"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public ImportResourceRequestCustomClaimsClaimRuleWhen(
             global::System.Collections.Generic.IList<string>? role,
-            global::System.Collections.Generic.IList<string>? environment)
+            global::System.Collections.Generic.IList<string>? environment,
+            global::System.Collections.Generic.IList<global::Vercel.ImportResourceRequestCustomClaimsClaimRuleWhenUserRoleItem>? userRole)
         {
             this.Role = role;
             this.Environment = environment;
+            this.UserRole = userRole;
         }
 
         /// <summary>

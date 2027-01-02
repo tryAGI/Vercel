@@ -15,6 +15,13 @@ namespace Vercel
         public bool? Alive { get; set; }
 
         /// <summary>
+        /// CPU architecture at launch. Defaults to amd64.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("architecture")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetProjectBoxesResponseDaemonInstancesItemArchitectureJsonConverter))]
+        public global::Vercel.GetProjectBoxesResponseDaemonInstancesItemArchitecture? Architecture { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
@@ -78,6 +85,9 @@ namespace Vercel
         /// <param name="region"></param>
         /// <param name="startedAt"></param>
         /// <param name="alive"></param>
+        /// <param name="architecture">
+        /// CPU architecture at launch. Defaults to amd64.
+        /// </param>
         /// <param name="image"></param>
         /// <param name="lastCheckedAt"></param>
         /// <param name="memoryMiB"></param>
@@ -93,6 +103,7 @@ namespace Vercel
             string region,
             string startedAt,
             bool? alive,
+            global::Vercel.GetProjectBoxesResponseDaemonInstancesItemArchitecture? architecture,
             string? image,
             string? lastCheckedAt,
             double? memoryMiB,
@@ -100,6 +111,7 @@ namespace Vercel
             string? stoppedAt)
         {
             this.Alive = alive;
+            this.Architecture = architecture;
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Image = image;
             this.LastCheckedAt = lastCheckedAt;

@@ -27,6 +27,7 @@ namespace Vercel
             };
         partial void PreparePatchEdgeConfigItemsArguments(
             global::System.Net.Http.HttpClient httpClient,
+            ref string? ifMatch,
             ref string edgeConfigId,
             ref string? teamId,
             ref string? slug,
@@ -34,6 +35,7 @@ namespace Vercel
         partial void PreparePatchEdgeConfigItemsRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
+            string? ifMatch,
             string edgeConfigId,
             string? teamId,
             string? slug,
@@ -49,8 +51,11 @@ namespace Vercel
 
         /// <summary>
         /// Update Global Config items in batch<br/>
-        /// Update multiple Global Config Items in batch.
+        /// Update multiple Global Config items in a single request. Use `If-Match` to avoid overwriting changes made since your read. The response includes the digest for the resulting items, even if the update changed nothing. The digest covers item keys and values. Description changes leave it unchanged. Empty batches require permission to read the Global Config.
         /// </summary>
+        /// <param name="ifMatch">
+        /// A single store digest in double quotes. Get the `digest` from `GET /v1/global-config/{edgeConfigId}` before reading the items you plan to change. If your changes build on a previous PATCH, use the `digest` from that response. The item list's `ETag` is a cache validator. Omit `If-Match` for an unconditional update.
+        /// </param>
         /// <param name="edgeConfigId"></param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -66,6 +71,7 @@ namespace Vercel
             string edgeConfigId,
 
             global::Vercel.PatchEdgeConfigItemsRequest request,
+            string? ifMatch = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
@@ -75,6 +81,7 @@ namespace Vercel
                 edgeConfigId: edgeConfigId,
 
                 request: request,
+                ifMatch: ifMatch,
                 teamId: teamId,
                 slug: slug,
                 requestOptions: requestOptions,
@@ -85,8 +92,11 @@ namespace Vercel
         }
         /// <summary>
         /// Update Global Config items in batch<br/>
-        /// Update multiple Global Config Items in batch.
+        /// Update multiple Global Config items in a single request. Use `If-Match` to avoid overwriting changes made since your read. The response includes the digest for the resulting items, even if the update changed nothing. The digest covers item keys and values. Description changes leave it unchanged. Empty batches require permission to read the Global Config.
         /// </summary>
+        /// <param name="ifMatch">
+        /// A single store digest in double quotes. Get the `digest` from `GET /v1/global-config/{edgeConfigId}` before reading the items you plan to change. If your changes build on a previous PATCH, use the `digest` from that response. The item list's `ETag` is a cache validator. Omit `If-Match` for an unconditional update.
+        /// </param>
         /// <param name="edgeConfigId"></param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -102,6 +112,7 @@ namespace Vercel
             string edgeConfigId,
 
             global::Vercel.PatchEdgeConfigItemsRequest request,
+            string? ifMatch = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
@@ -113,6 +124,7 @@ namespace Vercel
                 client: HttpClient);
             PreparePatchEdgeConfigItemsArguments(
                 httpClient: HttpClient,
+                ifMatch: ref ifMatch,
                 edgeConfigId: ref edgeConfigId,
                 teamId: ref teamId,
                 slug: ref slug,
@@ -177,6 +189,12 @@ namespace Vercel
                     __httpRequest.Headers.Add(__authorization.Name, __authorization.Value);
                 }
             }
+
+            if (ifMatch != default)
+            {
+                __httpRequest.Headers.TryAddWithoutValidation("If-Match", ifMatch.ToString());
+            }
+
                             var __httpRequestContentBody = request.ToJson(JsonSerializerContext);
                             var __httpRequestContent = new global::System.Net.Http.StringContent(
                                 content: __httpRequestContentBody,
@@ -194,6 +212,7 @@ namespace Vercel
                 PreparePatchEdgeConfigItemsRequest(
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
+                    ifMatch: ifMatch,
                     edgeConfigId: edgeConfigId,
                     teamId: teamId,
                     slug: slug,
@@ -234,7 +253,7 @@ namespace Vercel
                     {
                         __response = await HttpClient.SendAsync(
                 request: __httpRequest,
-                completionOption: global::System.Net.Http.HttpCompletionOption.ResponseContentRead,
+                completionOption: global::Vercel.AutoSDKRequestOptionsSupport.GetCompletionOption(clientOptions: Options, requestOptions: requestOptions, fallbackValue: global::System.Net.Http.HttpCompletionOption.ResponseContentRead),
                 cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
                     }
                     catch (global::System.Net.Http.HttpRequestException __exception)
@@ -275,6 +294,26 @@ namespace Vercel
                             retryDelay: __retryDelay,
                             cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
                         continue;
+                    }
+
+                    if (__response != null &&
+                        (requestOptions?.OnResponseHeadersAsync is not null ||
+                         Options.OnResponseHeadersAsync is not null))
+                    {
+                        try
+                        {
+                            await global::Vercel.AutoSDKRequestOptionsSupport.OnResponseHeadersAsync(
+                                clientOptions: Options,
+                                requestOptions: requestOptions,
+                                response: __response,
+                                cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
+                        }
+                        catch
+                        {
+                            __response.Dispose();
+                            __response = null;
+                            throw;
+                        }
                     }
 
                     if (__response != null &&
@@ -400,7 +439,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_400 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_400,
                                     responseBody: __content_400,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -432,7 +471,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_401 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_401 is { Length: > 0 } ? __content_401 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_401,
                                     responseBody: __content_401,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -464,7 +503,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_402 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_402 is { Length: > 0 } ? __content_402 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_402,
                                     responseBody: __content_402,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -496,7 +535,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_403 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
                                     responseBody: __content_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -528,7 +567,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_404 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
                                     responseBody: __content_404,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -560,7 +599,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_409 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_409 is { Length: > 0 } ? __content_409 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_409,
                                     responseBody: __content_409,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -592,7 +631,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_410 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_410 is { Length: > 0 } ? __content_410 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_410,
                                     responseBody: __content_410,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -624,7 +663,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_412 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_412 is { Length: > 0 } ? __content_412 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_412,
                                     responseBody: __content_412,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -666,7 +705,7 @@ namespace Vercel
                                 {
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -711,7 +750,7 @@ namespace Vercel
 
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -730,8 +769,11 @@ namespace Vercel
         }
         /// <summary>
         /// Update Global Config items in batch<br/>
-        /// Update multiple Global Config Items in batch.
+        /// Update multiple Global Config items in a single request. Use `If-Match` to avoid overwriting changes made since your read. The response includes the digest for the resulting items, even if the update changed nothing. The digest covers item keys and values. Description changes leave it unchanged. Empty batches require permission to read the Global Config.
         /// </summary>
+        /// <param name="ifMatch">
+        /// A single store digest in double quotes. Get the `digest` from `GET /v1/global-config/{edgeConfigId}` before reading the items you plan to change. If your changes build on a previous PATCH, use the `digest` from that response. The item list's `ETag` is a cache validator. Omit `If-Match` for an unconditional update.
+        /// </param>
         /// <param name="edgeConfigId"></param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -746,6 +788,7 @@ namespace Vercel
         public async global::System.Threading.Tasks.Task<global::Vercel.PatchEdgeConfigItemsResponse> PatchEdgeConfigItemsAsync(
             string edgeConfigId,
             global::System.Collections.Generic.IList<global::Vercel.PatchEdgeConfigItemsRequestItem> items,
+            string? ifMatch = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
@@ -757,6 +800,7 @@ namespace Vercel
             };
 
             return await PatchEdgeConfigItemsAsync(
+                ifMatch: ifMatch,
                 edgeConfigId: edgeConfigId,
                 teamId: teamId,
                 slug: slug,

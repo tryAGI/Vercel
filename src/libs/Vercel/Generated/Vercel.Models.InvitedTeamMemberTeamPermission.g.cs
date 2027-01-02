@@ -36,7 +36,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiTranscriptsFromTeamViewer,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectorManager,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectorProjectDeveloper,
         /// <summary>
         ///
         /// </summary>
@@ -105,7 +113,9 @@ namespace Vercel
                 InvitedTeamMemberTeamPermission.AiGatewayTranscriptsManager => "AiGatewayTranscriptsManager",
                 InvitedTeamMemberTeamPermission.AiGatewayTranscriptsViewer => "AiGatewayTranscriptsViewer",
                 InvitedTeamMemberTeamPermission.AiGatewayUser => "AiGatewayUser",
+                InvitedTeamMemberTeamPermission.AiTranscriptsFromTeamViewer => "AiTranscriptsFromTeamViewer",
                 InvitedTeamMemberTeamPermission.ConnectorManager => "ConnectorManager",
+                InvitedTeamMemberTeamPermission.ConnectorProjectDeveloper => "ConnectorProjectDeveloper",
                 InvitedTeamMemberTeamPermission.CreateProject => "CreateProject",
                 InvitedTeamMemberTeamPermission.EnvVariableManager => "EnvVariableManager",
                 InvitedTeamMemberTeamPermission.EnvironmentManager => "EnvironmentManager",
@@ -134,7 +144,9 @@ namespace Vercel
                 "AiGatewayTranscriptsManager" => InvitedTeamMemberTeamPermission.AiGatewayTranscriptsManager,
                 "AiGatewayTranscriptsViewer" => InvitedTeamMemberTeamPermission.AiGatewayTranscriptsViewer,
                 "AiGatewayUser" => InvitedTeamMemberTeamPermission.AiGatewayUser,
+                "AiTranscriptsFromTeamViewer" => InvitedTeamMemberTeamPermission.AiTranscriptsFromTeamViewer,
                 "ConnectorManager" => InvitedTeamMemberTeamPermission.ConnectorManager,
+                "ConnectorProjectDeveloper" => InvitedTeamMemberTeamPermission.ConnectorProjectDeveloper,
                 "CreateProject" => InvitedTeamMemberTeamPermission.CreateProject,
                 "EnvVariableManager" => InvitedTeamMemberTeamPermission.EnvVariableManager,
                 "EnvironmentManager" => InvitedTeamMemberTeamPermission.EnvironmentManager,

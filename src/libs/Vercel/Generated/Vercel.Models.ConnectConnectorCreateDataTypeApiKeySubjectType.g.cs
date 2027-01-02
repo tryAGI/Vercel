@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Which subject the connector issues tokens for. Defaults to \"app\" (connector-level keys). \"user\" connectors store no connector-level values; each user supplies their own key during authorization.
+    /// Which subject the connector issues tokens for. Defaults to "app" (connector-level keys). "user" connectors store no connector-level values; each user supplies their own key during authorization.
     /// </summary>
     public enum ConnectConnectorCreateDataTypeApiKeySubjectType
     {

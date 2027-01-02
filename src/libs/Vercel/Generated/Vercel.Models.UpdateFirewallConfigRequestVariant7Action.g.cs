@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        CrsDisable,
+        RulesPriority,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                UpdateFirewallConfigRequestVariant7Action.CrsDisable => "crs.disable",
+                UpdateFirewallConfigRequestVariant7Action.RulesPriority => "rules.priority",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "crs.disable" => UpdateFirewallConfigRequestVariant7Action.CrsDisable,
+                "rules.priority" => UpdateFirewallConfigRequestVariant7Action.RulesPriority,
                 _ => null,
             };
         }

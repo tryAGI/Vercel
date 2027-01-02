@@ -19,6 +19,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Entire,
+        /// <summary>
+        ///
+        /// </summary>
         Github,
         /// <summary>
         ///
@@ -44,6 +48,7 @@ namespace Vercel
             {
                 GetVercelCiRepositorySettingsProvider.Bitbucket => "bitbucket",
                 GetVercelCiRepositorySettingsProvider.CursorOrigin => "cursor-origin",
+                GetVercelCiRepositorySettingsProvider.Entire => "entire",
                 GetVercelCiRepositorySettingsProvider.Github => "github",
                 GetVercelCiRepositorySettingsProvider.Gitlab => "gitlab",
                 GetVercelCiRepositorySettingsProvider.Vercel => "vercel",
@@ -59,6 +64,7 @@ namespace Vercel
             {
                 "bitbucket" => GetVercelCiRepositorySettingsProvider.Bitbucket,
                 "cursor-origin" => GetVercelCiRepositorySettingsProvider.CursorOrigin,
+                "entire" => GetVercelCiRepositorySettingsProvider.Entire,
                 "github" => GetVercelCiRepositorySettingsProvider.Github,
                 "gitlab" => GetVercelCiRepositorySettingsProvider.Gitlab,
                 "vercel" => GetVercelCiRepositorySettingsProvider.Vercel,

@@ -15,7 +15,7 @@ namespace Vercel
         /// The issuer policy kind.
         /// </param>
         /// <param name="policyKey">
-        /// The policy identifier.
+        /// The kind's public ID: the project ID, Connect client ID, App ID, integration ID, or OIDC grant's grantId.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
@@ -45,7 +45,7 @@ namespace Vercel
         /// The issuer policy kind.
         /// </param>
         /// <param name="policyKey">
-        /// The policy identifier.
+        /// The kind's public ID: the project ID, Connect client ID, App ID, integration ID, or OIDC grant's grantId.
         /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l

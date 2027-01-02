@@ -21,6 +21,12 @@ namespace Vercel
         public double? CompletedAt { get; set; }
 
         /// <summary>
+        /// Customer-facing guidance for the first resource variable or action override skipped during integration provisioning due to a reserved or invalid name. This warning alone does not fail the build. Omit names, prefixes, and values.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("envVarWarning")]
+        public string? EnvVarWarning { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("skippedAt")]
@@ -60,6 +66,9 @@ namespace Vercel
         /// <param name="status"></param>
         /// <param name="claimedAt"></param>
         /// <param name="completedAt"></param>
+        /// <param name="envVarWarning">
+        /// Customer-facing guidance for the first resource variable or action override skipped during integration provisioning due to a reserved or invalid name. This warning alone does not fail the build. Omit names, prefixes, and values.
+        /// </param>
         /// <param name="skippedAt"></param>
         /// <param name="skippedBy"></param>
 #if NET7_0_OR_GREATER
@@ -70,11 +79,13 @@ namespace Vercel
             global::Vercel.GetDeploymentResponseVariant2IntegrationsStatus status,
             double? claimedAt,
             double? completedAt,
+            string? envVarWarning,
             double? skippedAt,
             string? skippedBy)
         {
             this.ClaimedAt = claimedAt;
             this.CompletedAt = completedAt;
+            this.EnvVarWarning = envVarWarning;
             this.SkippedAt = skippedAt;
             this.SkippedBy = skippedBy;
             this.StartedAt = startedAt;

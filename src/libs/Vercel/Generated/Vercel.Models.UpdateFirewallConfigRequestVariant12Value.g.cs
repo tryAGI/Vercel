@@ -6,98 +6,34 @@ namespace Vercel
     /// <summary>
     ///
     /// </summary>
-    public sealed partial class UpdateFirewallConfigRequestVariant12Value
+    public enum UpdateFirewallConfigRequestVariant12Value
+    {
+    }
+
+    /// <summary>
+    /// Enum extensions to do fast conversions without the reflection.
+    /// </summary>
+    public static class UpdateFirewallConfigRequestVariant12ValueExtensions
     {
         /// <summary>
-        ///
+        /// Converts an enum to a string.
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("name")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Name { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("description")]
-        public string? Description { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("active")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required bool Active { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("conditionGroup")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::System.Collections.Generic.IList<global::Vercel.UpdateFirewallConfigRequestVariant12ValueConditionGroupItem> ConditionGroup { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("action")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.UpdateFirewallConfigRequestVariant12ValueAction Action { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("valid")]
-        public bool? Valid { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("validationErrors")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<string>, string>))]
-        public global::Vercel.AnyOf<global::System.Collections.Generic.IList<string>, string>? ValidationErrors { get; set; }
-
-        /// <summary>
-        /// Additional properties that are not explicitly defined in the schema
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonExtensionData]
-        public global::System.Collections.Generic.IDictionary<string, object> AdditionalProperties { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
-
-        /// <summary>
-        /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant12Value" /> class.
-        /// </summary>
-        /// <param name="name"></param>
-        /// <param name="active"></param>
-        /// <param name="conditionGroup"></param>
-        /// <param name="action"></param>
-        /// <param name="description"></param>
-        /// <param name="valid"></param>
-        /// <param name="validationErrors"></param>
-#if NET7_0_OR_GREATER
-        [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
-#endif
-        public UpdateFirewallConfigRequestVariant12Value(
-            string name,
-            bool active,
-            global::System.Collections.Generic.IList<global::Vercel.UpdateFirewallConfigRequestVariant12ValueConditionGroupItem> conditionGroup,
-            global::Vercel.UpdateFirewallConfigRequestVariant12ValueAction action,
-            string? description,
-            bool? valid,
-            global::Vercel.AnyOf<global::System.Collections.Generic.IList<string>, string>? validationErrors)
+        public static string ToValueString(this UpdateFirewallConfigRequestVariant12Value value)
         {
-            this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
-            this.Description = description;
-            this.Active = active;
-            this.ConditionGroup = conditionGroup ?? throw new global::System.ArgumentNullException(nameof(conditionGroup));
-            this.Action = action ?? throw new global::System.ArgumentNullException(nameof(action));
-            this.Valid = valid;
-            this.ValidationErrors = validationErrors;
+            return value switch
+            {
+                _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
+            };
         }
-
         /// <summary>
-        /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant12Value" /> class.
+        /// Converts an string to a enum.
         /// </summary>
-        public UpdateFirewallConfigRequestVariant12Value()
+        public static UpdateFirewallConfigRequestVariant12Value? ToEnum(string value)
         {
+            return value switch
+            {
+                _ => null,
+            };
         }
-
     }
 }

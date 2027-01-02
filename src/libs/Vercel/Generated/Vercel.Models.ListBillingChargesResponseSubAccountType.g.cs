@@ -4,7 +4,8 @@
 namespace Vercel
 {
     /// <summary>
-    /// `Team`, or null on Organization (unallocated) rows
+    /// `Team`, or null on Organization (unallocated) rows<br/>
+    /// Example: Team
     /// </summary>
     public enum ListBillingChargesResponseSubAccountType
     {

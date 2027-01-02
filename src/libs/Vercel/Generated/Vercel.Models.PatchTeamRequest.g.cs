@@ -1,4 +1,6 @@
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 #nullable enable
 
 namespace Vercel
@@ -38,7 +40,7 @@ namespace Vercel
         public string? Name { get; set; }
 
         /// <summary>
-        /// Suffix that will be used for all preview deployments.<br/>
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) that will be used for all preview deployments.<br/>
         /// Example: example.dev
         /// </summary>
         /// <example>example.dev</example>
@@ -159,9 +161,10 @@ namespace Vercel
         public global::Vercel.PatchTeamRequestDefaultPassport? DefaultPassport { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated. Use /v1/settings/deployment-retention instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("defaultExpirationSettings")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Vercel.PatchTeamRequestDefaultExpirationSettings? DefaultExpirationSettings { get; set; }
 
         /// <summary>
@@ -239,7 +242,7 @@ namespace Vercel
         /// Example: My Team
         /// </param>
         /// <param name="previewDeploymentSuffix">
-        /// Suffix that will be used for all preview deployments.<br/>
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) that will be used for all preview deployments.<br/>
         /// Example: example.dev
         /// </param>
         /// <param name="regenerateInviteCode">
@@ -296,7 +299,6 @@ namespace Vercel
         /// <param name="defaultPassport">
         /// Default Passport configuration for new projects.
         /// </param>
-        /// <param name="defaultExpirationSettings"></param>
         /// <param name="deploymentPolicy"></param>
         /// <param name="strictDeploymentProtectionSettings">
         /// When enabled, deployment protection settings require stricter permissions (owner-only).
@@ -339,7 +341,6 @@ namespace Vercel
             bool? disableRepositoryDispatchEvents,
             global::Vercel.PatchTeamRequestDefaultDeploymentProtection? defaultDeploymentProtection,
             global::Vercel.PatchTeamRequestDefaultPassport? defaultPassport,
-            global::Vercel.PatchTeamRequestDefaultExpirationSettings? defaultExpirationSettings,
             global::Vercel.AutoSDKShared78fcc629ea8987ed? deploymentPolicy,
             global::Vercel.PatchTeamRequestStrictDeploymentProtectionSettings? strictDeploymentProtectionSettings,
             global::Vercel.PatchTeamRequestStrictShareableLinks? strictShareableLinks,
@@ -369,7 +370,6 @@ namespace Vercel
             this.DisableRepositoryDispatchEvents = disableRepositoryDispatchEvents;
             this.DefaultDeploymentProtection = defaultDeploymentProtection;
             this.DefaultPassport = defaultPassport;
-            this.DefaultExpirationSettings = defaultExpirationSettings;
             this.DeploymentPolicy = deploymentPolicy;
             this.StrictDeploymentProtectionSettings = strictDeploymentProtectionSettings;
             this.StrictShareableLinks = strictShareableLinks;

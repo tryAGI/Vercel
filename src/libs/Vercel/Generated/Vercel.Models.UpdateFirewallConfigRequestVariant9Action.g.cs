@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        IpUpdate,
+        CrsDisable,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                UpdateFirewallConfigRequestVariant9Action.IpUpdate => "ip.update",
+                UpdateFirewallConfigRequestVariant9Action.CrsDisable => "crs.disable",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "ip.update" => UpdateFirewallConfigRequestVariant9Action.IpUpdate,
+                "crs.disable" => UpdateFirewallConfigRequestVariant9Action.CrsDisable,
                 _ => null,
             };
         }

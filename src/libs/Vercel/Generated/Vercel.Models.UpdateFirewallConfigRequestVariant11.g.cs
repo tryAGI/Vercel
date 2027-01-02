@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Add a custom rule
+    /// Update an IP Blocking rule
     /// </summary>
     public sealed partial class UpdateFirewallConfigRequestVariant11
     {
@@ -19,7 +19,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
-        public string? Id { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Id { get; set; }
 
         /// <summary>
         ///
@@ -37,19 +38,19 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant11" /> class.
         /// </summary>
+        /// <param name="id"></param>
         /// <param name="value"></param>
         /// <param name="action"></param>
-        /// <param name="id"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateFirewallConfigRequestVariant11(
+            string id,
             global::Vercel.UpdateFirewallConfigRequestVariant11Value value,
-            global::Vercel.UpdateFirewallConfigRequestVariant11Action action,
-            string? id)
+            global::Vercel.UpdateFirewallConfigRequestVariant11Action action)
         {
             this.Action = action;
-            this.Id = id;
+            this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Value = value ?? throw new global::System.ArgumentNullException(nameof(value));
         }
 

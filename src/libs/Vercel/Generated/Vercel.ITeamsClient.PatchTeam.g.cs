@@ -1,5 +1,7 @@
 #nullable enable
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 namespace Vercel
 {
     public partial interface ITeamsClient
@@ -71,7 +73,7 @@ namespace Vercel
         /// Example: My Team
         /// </param>
         /// <param name="previewDeploymentSuffix">
-        /// Suffix that will be used for all preview deployments.<br/>
+        /// Custom Domain Suffix (formerly Preview Deployment Suffix) that will be used for all preview deployments.<br/>
         /// Example: example.dev
         /// </param>
         /// <param name="regenerateInviteCode">
@@ -128,7 +130,6 @@ namespace Vercel
         /// <param name="defaultPassport">
         /// Default Passport configuration for new projects.
         /// </param>
-        /// <param name="defaultExpirationSettings"></param>
         /// <param name="deploymentPolicy"></param>
         /// <param name="strictDeploymentProtectionSettings">
         /// When enabled, deployment protection settings require stricter permissions (owner-only).
@@ -173,7 +174,6 @@ namespace Vercel
             bool? disableRepositoryDispatchEvents = default,
             global::Vercel.PatchTeamRequestDefaultDeploymentProtection? defaultDeploymentProtection = default,
             global::Vercel.PatchTeamRequestDefaultPassport? defaultPassport = default,
-            global::Vercel.PatchTeamRequestDefaultExpirationSettings? defaultExpirationSettings = default,
             global::Vercel.AutoSDKShared78fcc629ea8987ed? deploymentPolicy = default,
             global::Vercel.PatchTeamRequestStrictDeploymentProtectionSettings? strictDeploymentProtectionSettings = default,
             global::Vercel.PatchTeamRequestStrictShareableLinks? strictShareableLinks = default,

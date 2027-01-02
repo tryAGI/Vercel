@@ -35,7 +35,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiTranscriptsFromTeamViewer,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectorManager,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectorProjectDeveloper,
         /// <summary>
         ///
         /// </summary>
@@ -104,7 +112,9 @@ namespace Vercel
                 GetTeamMembersResponseEmailInviteCodeTeamPermission.AiGatewayTranscriptsManager => "AiGatewayTranscriptsManager",
                 GetTeamMembersResponseEmailInviteCodeTeamPermission.AiGatewayTranscriptsViewer => "AiGatewayTranscriptsViewer",
                 GetTeamMembersResponseEmailInviteCodeTeamPermission.AiGatewayUser => "AiGatewayUser",
+                GetTeamMembersResponseEmailInviteCodeTeamPermission.AiTranscriptsFromTeamViewer => "AiTranscriptsFromTeamViewer",
                 GetTeamMembersResponseEmailInviteCodeTeamPermission.ConnectorManager => "ConnectorManager",
+                GetTeamMembersResponseEmailInviteCodeTeamPermission.ConnectorProjectDeveloper => "ConnectorProjectDeveloper",
                 GetTeamMembersResponseEmailInviteCodeTeamPermission.CreateProject => "CreateProject",
                 GetTeamMembersResponseEmailInviteCodeTeamPermission.EnvVariableManager => "EnvVariableManager",
                 GetTeamMembersResponseEmailInviteCodeTeamPermission.EnvironmentManager => "EnvironmentManager",
@@ -133,7 +143,9 @@ namespace Vercel
                 "AiGatewayTranscriptsManager" => GetTeamMembersResponseEmailInviteCodeTeamPermission.AiGatewayTranscriptsManager,
                 "AiGatewayTranscriptsViewer" => GetTeamMembersResponseEmailInviteCodeTeamPermission.AiGatewayTranscriptsViewer,
                 "AiGatewayUser" => GetTeamMembersResponseEmailInviteCodeTeamPermission.AiGatewayUser,
+                "AiTranscriptsFromTeamViewer" => GetTeamMembersResponseEmailInviteCodeTeamPermission.AiTranscriptsFromTeamViewer,
                 "ConnectorManager" => GetTeamMembersResponseEmailInviteCodeTeamPermission.ConnectorManager,
+                "ConnectorProjectDeveloper" => GetTeamMembersResponseEmailInviteCodeTeamPermission.ConnectorProjectDeveloper,
                 "CreateProject" => GetTeamMembersResponseEmailInviteCodeTeamPermission.CreateProject,
                 "EnvVariableManager" => GetTeamMembersResponseEmailInviteCodeTeamPermission.EnvVariableManager,
                 "EnvironmentManager" => GetTeamMembersResponseEmailInviteCodeTeamPermission.EnvironmentManager,

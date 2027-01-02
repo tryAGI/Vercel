@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Update a named condition
+    /// Remove a custom rule
     /// </summary>
     public sealed partial class UpdateFirewallConfigRequestVariant6
     {
@@ -26,8 +26,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("value")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.UpdateFirewallConfigRequestVariant6Value Value { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant6ValueJsonConverter))]
+        public global::Vercel.UpdateFirewallConfigRequestVariant6Value? Value { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -39,19 +39,19 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant6" /> class.
         /// </summary>
         /// <param name="id"></param>
-        /// <param name="value"></param>
         /// <param name="action"></param>
+        /// <param name="value"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateFirewallConfigRequestVariant6(
             string id,
-            global::Vercel.UpdateFirewallConfigRequestVariant6Value value,
-            global::Vercel.UpdateFirewallConfigRequestVariant6Action action)
+            global::Vercel.UpdateFirewallConfigRequestVariant6Action action,
+            global::Vercel.UpdateFirewallConfigRequestVariant6Value? value)
         {
             this.Action = action;
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
-            this.Value = value ?? throw new global::System.ArgumentNullException(nameof(value));
+            this.Value = value;
         }
 
         /// <summary>

@@ -9,7 +9,7 @@ namespace Vercel
     public sealed partial class BuyCreditsResponseVariant2
     {
         /// <summary>
-        /// The created purchase intent
+        ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("purchaseIntent")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -24,9 +24,7 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="BuyCreditsResponseVariant2" /> class.
         /// </summary>
-        /// <param name="purchaseIntent">
-        /// The created purchase intent
-        /// </param>
+        /// <param name="purchaseIntent"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif

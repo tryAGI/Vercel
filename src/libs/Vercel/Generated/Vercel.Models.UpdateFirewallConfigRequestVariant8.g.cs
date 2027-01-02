@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Set the action for a consumed ruleset (project scope)
+    /// Enable a managed rule
     /// </summary>
     public sealed partial class UpdateFirewallConfigRequestVariant8
     {
@@ -19,7 +19,9 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
-        public object? Id { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant8IdJsonConverter))]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Vercel.UpdateFirewallConfigRequestVariant8Id Id { get; set; }
 
         /// <summary>
         ///
@@ -37,16 +39,16 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant8" /> class.
         /// </summary>
+        /// <param name="id"></param>
         /// <param name="value"></param>
         /// <param name="action"></param>
-        /// <param name="id"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateFirewallConfigRequestVariant8(
+            global::Vercel.UpdateFirewallConfigRequestVariant8Id id,
             global::Vercel.UpdateFirewallConfigRequestVariant8Value value,
-            global::Vercel.UpdateFirewallConfigRequestVariant8Action action,
-            object? id)
+            global::Vercel.UpdateFirewallConfigRequestVariant8Action action)
         {
             this.Action = action;
             this.Id = id;

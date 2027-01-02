@@ -11,14 +11,6 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        Allow,
-        /// <summary>
-        ///
-        /// </summary>
-        Challenge,
-        /// <summary>
-        ///
-        /// </summary>
         Deny,
         /// <summary>
         ///
@@ -38,8 +30,6 @@ namespace Vercel
         {
             return value switch
             {
-                UpdateFirewallConfigRequestVariant8ValueAction.Allow => "allow",
-                UpdateFirewallConfigRequestVariant8ValueAction.Challenge => "challenge",
                 UpdateFirewallConfigRequestVariant8ValueAction.Deny => "deny",
                 UpdateFirewallConfigRequestVariant8ValueAction.Log => "log",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -52,8 +42,6 @@ namespace Vercel
         {
             return value switch
             {
-                "allow" => UpdateFirewallConfigRequestVariant8ValueAction.Allow,
-                "challenge" => UpdateFirewallConfigRequestVariant8ValueAction.Challenge,
                 "deny" => UpdateFirewallConfigRequestVariant8ValueAction.Deny,
                 "log" => UpdateFirewallConfigRequestVariant8ValueAction.Log,
                 _ => null,

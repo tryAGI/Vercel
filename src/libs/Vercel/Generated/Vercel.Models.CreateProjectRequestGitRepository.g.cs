@@ -9,7 +9,7 @@ namespace Vercel
     public sealed partial class CreateProjectRequestGitRepository
     {
         /// <summary>
-        /// The name of the git repository. For example: \"vercel/next.js\"
+        /// The name of the git repository. For example: "vercel/next.js"
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("repo")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -33,7 +33,7 @@ namespace Vercel
         /// Initializes a new instance of the <see cref="CreateProjectRequestGitRepository" /> class.
         /// </summary>
         /// <param name="repo">
-        /// The name of the git repository. For example: \"vercel/next.js\"
+        /// The name of the git repository. For example: "vercel/next.js"
         /// </param>
         /// <param name="type">
         /// The Git Provider of the repository

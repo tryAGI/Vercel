@@ -10,11 +10,8 @@ namespace Vercel
         /// </summary>
         /// <param name="projectId"></param>
         /// <param name="projectIdOrName"></param>
-        /// <param name="includeMetadata">
-        /// Default Value: false
-        /// </param>
-        /// <param name="includeDeliveryStats">
-        /// Include `deliveryStats` with the delivery health of each drain over the last 24 hours. Ignored for teams without drain delivery metrics.<br/>
+        /// <param name="includeSecrets">
+        /// Return the endpoint, header values and signing secret of the drain in clear. Needs permission to update drains, and never applies to the values of a drain connected to a Marketplace store.<br/>
         /// Default Value: false
         /// </param>
         /// <param name="teamId">
@@ -26,11 +23,10 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>> GetAllLogDrainsAsync(
+        global::System.Threading.Tasks.Task<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>> GetAllLogDrainsAsync(
             string? projectId = default,
             string? projectIdOrName = default,
-            bool? includeMetadata = default,
-            bool? includeDeliveryStats = default,
+            bool? includeSecrets = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
@@ -41,11 +37,8 @@ namespace Vercel
         /// </summary>
         /// <param name="projectId"></param>
         /// <param name="projectIdOrName"></param>
-        /// <param name="includeMetadata">
-        /// Default Value: false
-        /// </param>
-        /// <param name="includeDeliveryStats">
-        /// Include `deliveryStats` with the delivery health of each drain over the last 24 hours. Ignored for teams without drain delivery metrics.<br/>
+        /// <param name="includeSecrets">
+        /// Return the endpoint, header values and signing secret of the drain in clear. Needs permission to update drains, and never applies to the values of a drain connected to a Marketplace store.<br/>
         /// Default Value: false
         /// </param>
         /// <param name="teamId">
@@ -57,11 +50,10 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseVariant1Item>, global::Vercel.AutoSDKSharedfc4bd5d7b0e51454>>> GetAllLogDrainsAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::System.Collections.Generic.IList<global::Vercel.GetAllLogDrainsResponseItem>>> GetAllLogDrainsAsResponseAsync(
             string? projectId = default,
             string? projectIdOrName = default,
-            bool? includeMetadata = default,
-            bool? includeDeliveryStats = default,
+            bool? includeSecrets = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,

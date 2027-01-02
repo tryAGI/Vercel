@@ -15,6 +15,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Adonisjs,
+        /// <summary>
+        ///
+        /// </summary>
         Angular,
         /// <summary>
         ///
@@ -319,6 +323,7 @@ namespace Vercel
             return value switch
             {
                 CreateDeploymentRequestProjectSettingsFramework.ActixWeb => "actix-web",
+                CreateDeploymentRequestProjectSettingsFramework.Adonisjs => "adonisjs",
                 CreateDeploymentRequestProjectSettingsFramework.Angular => "angular",
                 CreateDeploymentRequestProjectSettingsFramework.Ash => "ash",
                 CreateDeploymentRequestProjectSettingsFramework.Astro => "astro",
@@ -403,6 +408,7 @@ namespace Vercel
             return value switch
             {
                 "actix-web" => CreateDeploymentRequestProjectSettingsFramework.ActixWeb,
+                "adonisjs" => CreateDeploymentRequestProjectSettingsFramework.Adonisjs,
                 "angular" => CreateDeploymentRequestProjectSettingsFramework.Angular,
                 "ash" => CreateDeploymentRequestProjectSettingsFramework.Ash,
                 "astro" => CreateDeploymentRequestProjectSettingsFramework.Astro,
