@@ -19,6 +19,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Entire,
+        /// <summary>
+        ///
+        /// </summary>
         Github,
         /// <summary>
         ///
@@ -48,6 +52,7 @@ namespace Vercel
             {
                 CreateProjectRequestGitRepositoryType.Bitbucket => "bitbucket",
                 CreateProjectRequestGitRepositoryType.CursorOrigin => "cursor-origin",
+                CreateProjectRequestGitRepositoryType.Entire => "entire",
                 CreateProjectRequestGitRepositoryType.Github => "github",
                 CreateProjectRequestGitRepositoryType.GithubLimited => "github-limited",
                 CreateProjectRequestGitRepositoryType.Gitlab => "gitlab",
@@ -64,6 +69,7 @@ namespace Vercel
             {
                 "bitbucket" => CreateProjectRequestGitRepositoryType.Bitbucket,
                 "cursor-origin" => CreateProjectRequestGitRepositoryType.CursorOrigin,
+                "entire" => CreateProjectRequestGitRepositoryType.Entire,
                 "github" => CreateProjectRequestGitRepositoryType.Github,
                 "github-limited" => CreateProjectRequestGitRepositoryType.GithubLimited,
                 "gitlab" => CreateProjectRequestGitRepositoryType.Gitlab,

@@ -1,4 +1,6 @@
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 #nullable enable
 
 namespace Vercel
@@ -20,7 +22,7 @@ namespace Vercel
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("alias")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared29b35dda7b3e47c4> Alias { get; set; }
+        public required global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharede7d820d8c55cab0c> Alias { get; set; }
 
         /// <summary>
         ///
@@ -144,14 +146,14 @@ namespace Vercel
         public global::Vercel.GetProjectResponseDataCache? DataCache { get; set; }
 
         /// <summary>
-        ///
+        /// Project resource config returned by the API. `buildMachineType` is a fixed machine type or `elastic`; the active Elastic machine is reported through `elasticBuildMachine`.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("defaultResourceConfig")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.AutoSDKSharedbbf450e6ecd4e724 DefaultResourceConfig { get; set; }
+        public required global::Vercel.AutoSDKShared46d8fc1952afeead DefaultResourceConfig { get; set; }
 
         /// <summary>
-        /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of this at the team level as a default policy that gets applied to new projects.
+        /// Deprecated. Use /v1/settings/deployment-retention instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("deploymentExpiration")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -321,14 +323,14 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("latestDeployments")]
-        public global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedbca3e7a986162538>? LatestDeployments { get; set; }
+        public global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedf83a09363d44de97>? LatestDeployments { get; set; }
 
         /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("link")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKSharede0f9d68fc63cf31dJsonConverter))]
-        public global::Vercel.AutoSDKSharede0f9d68fc63cf31d? Link { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKSharedf5e90e9e158b0eadJsonConverter))]
+        public global::Vercel.AutoSDKSharedf5e90e9e158b0ead? Link { get; set; }
 
         /// <summary>
         ///
@@ -340,8 +342,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("microfrontends")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared7ff9e6410c724535JsonConverter))]
-        public global::Vercel.AutoSDKShared7ff9e6410c724535? Microfrontends { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared93f9fea1f3483204JsonConverter))]
+        public global::Vercel.AutoSDKShared93f9fea1f3483204? Microfrontends { get; set; }
 
         /// <summary>
         ///
@@ -404,7 +406,19 @@ namespace Vercel
         /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain a broader, non-authoritative permission summary.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("permissions")]
-        public global::Vercel.AutoSDKShared9e6492646a60c627? Permissions { get; set; }
+        public global::Vercel.AutoSDKShared5200ab6bec4887b3? Permissions { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("previewDeploymentsDisabled")]
+        public bool? PreviewDeploymentsDisabled { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("previewDeploymentSuffix")]
+        public string? PreviewDeploymentSuffix { get; set; }
 
         /// <summary>
         ///
@@ -431,11 +445,11 @@ namespace Vercel
         public global::Vercel.GetProjectResponseProtectionConfig? ProtectionConfig { get; set; }
 
         /// <summary>
-        ///
+        /// Project resource config returned by the API. `buildMachineType` is a fixed machine type or `elastic`; the active Elastic machine is reported through `elasticBuildMachine`.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("resourceConfig")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.AutoSDKSharedbbf450e6ecd4e724 ResourceConfig { get; set; }
+        public required global::Vercel.AutoSDKShared46d8fc1952afeead ResourceConfig { get; set; }
 
         /// <summary>
         /// Description of why a project was rolled back, and by whom. Note that lastAliasRequest contains the from/to details of the rollback.
@@ -447,7 +461,7 @@ namespace Vercel
         /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("rollingRelease")]
-        public global::Vercel.AutoSDKSharedce0c7f50e384322c? RollingRelease { get; set; }
+        public global::Vercel.GetProjectResponseRollingRelease? RollingRelease { get; set; }
 
         /// <summary>
         ///
@@ -465,7 +479,13 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("security")]
-        public global::Vercel.AutoSDKShared25e1e81cf9eecd30? Security { get; set; }
+        public global::Vercel.AutoSDKShared03d33be0e43013fd? Security { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("serverlessFunctionRegion")]
+        public string? ServerlessFunctionRegion { get; set; }
 
         /// <summary>
         ///
@@ -531,7 +551,7 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("targets")]
-        public global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKShared8422af433e1bf486?>? Targets { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKShared4eeb2998202898cf?>? Targets { get; set; }
 
         /// <summary>
         ///
@@ -630,15 +650,19 @@ namespace Vercel
         /// </summary>
         /// <param name="accountId"></param>
         /// <param name="alias"></param>
-        /// <param name="defaultResourceConfig"></param>
+        /// <param name="defaultResourceConfig">
+        /// Project resource config returned by the API. `buildMachineType` is a fixed machine type or `elastic`; the active Elastic machine is reported through `elasticBuildMachine`.
+        /// </param>
         /// <param name="deploymentExpiration">
-        /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of this at the team level as a default policy that gets applied to new projects.
+        /// Deprecated. Use /v1/settings/deployment-retention instead.
         /// </param>
         /// <param name="directoryListing"></param>
         /// <param name="id"></param>
         /// <param name="name"></param>
         /// <param name="nodeVersion"></param>
-        /// <param name="resourceConfig"></param>
+        /// <param name="resourceConfig">
+        /// Project resource config returned by the API. `buildMachineType` is a fixed machine type or `elastic`; the active Elastic machine is reported through `elasticBuildMachine`.
+        /// </param>
         /// <param name="analytics"></param>
         /// <param name="appliedCve55182Migration"></param>
         /// <param name="autoAssignCustomDomains"></param>
@@ -705,6 +729,8 @@ namespace Vercel
         /// <param name="permissions">
         /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain a broader, non-authoritative permission summary.
         /// </param>
+        /// <param name="previewDeploymentsDisabled"></param>
+        /// <param name="previewDeploymentSuffix"></param>
         /// <param name="productionDeploymentsFastLane"></param>
         /// <param name="protectedSourcemaps"></param>
         /// <param name="protectionBypass"></param>
@@ -718,6 +744,7 @@ namespace Vercel
         /// <param name="rootDirectory"></param>
         /// <param name="sandbox"></param>
         /// <param name="security"></param>
+        /// <param name="serverlessFunctionRegion"></param>
         /// <param name="serverlessFunctionZeroConfigFailover"></param>
         /// <param name="services"></param>
         /// <param name="skewProtectionAllowedDomains"></param>
@@ -748,14 +775,14 @@ namespace Vercel
 #endif
         public GetProjectResponse(
             string accountId,
-            global::System.Collections.Generic.IList<global::Vercel.AutoSDKShared29b35dda7b3e47c4> alias,
-            global::Vercel.AutoSDKSharedbbf450e6ecd4e724 defaultResourceConfig,
+            global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharede7d820d8c55cab0c> alias,
+            global::Vercel.AutoSDKShared46d8fc1952afeead defaultResourceConfig,
             global::Vercel.GetProjectResponseDeploymentExpiration deploymentExpiration,
             bool directoryListing,
             string id,
             string name,
             global::Vercel.GetProjectResponseNodeVersion nodeVersion,
-            global::Vercel.AutoSDKSharedbbf450e6ecd4e724 resourceConfig,
+            global::Vercel.AutoSDKShared46d8fc1952afeead resourceConfig,
             global::Vercel.GetProjectResponseAnalytics? analytics,
             bool? appliedCve55182Migration,
             bool? autoAssignCustomDomains,
@@ -800,10 +827,10 @@ namespace Vercel
             global::Vercel.GetProjectResponseJobs? jobs,
             global::Vercel.GetProjectResponseLastAliasRequest? lastAliasRequest,
             object? lastRollbackTarget,
-            global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedbca3e7a986162538>? latestDeployments,
-            global::Vercel.AutoSDKSharede0f9d68fc63cf31d? link,
+            global::System.Collections.Generic.IList<global::Vercel.AutoSDKSharedf83a09363d44de97>? latestDeployments,
+            global::Vercel.AutoSDKSharedf5e90e9e158b0ead? link,
             bool? live,
-            global::Vercel.AutoSDKShared7ff9e6410c724535? microfrontends,
+            global::Vercel.AutoSDKShared93f9fea1f3483204? microfrontends,
             global::Vercel.GetProjectResponseOidcTokenConfig? oidcTokenConfig,
             global::Vercel.GetProjectResponseOptionsAllowlist? optionsAllowlist,
             string? outputDirectory,
@@ -811,16 +838,19 @@ namespace Vercel
             global::Vercel.GetProjectResponsePassport? passport,
             global::Vercel.GetProjectResponsePasswordProtection? passwordProtection,
             bool? paused,
-            global::Vercel.AutoSDKShared9e6492646a60c627? permissions,
+            global::Vercel.AutoSDKShared5200ab6bec4887b3? permissions,
+            bool? previewDeploymentsDisabled,
+            string? previewDeploymentSuffix,
             bool? productionDeploymentsFastLane,
             bool? protectedSourcemaps,
             object? protectionBypass,
             global::Vercel.GetProjectResponseProtectionConfig? protectionConfig,
             global::Vercel.AutoSDKShared15ac57d28c37cbda? rollbackDescription,
-            global::Vercel.AutoSDKSharedce0c7f50e384322c? rollingRelease,
+            global::Vercel.GetProjectResponseRollingRelease? rollingRelease,
             string? rootDirectory,
             global::Vercel.GetProjectResponseSandbox? sandbox,
-            global::Vercel.AutoSDKShared25e1e81cf9eecd30? security,
+            global::Vercel.AutoSDKShared03d33be0e43013fd? security,
+            string? serverlessFunctionRegion,
             bool? serverlessFunctionZeroConfigFailover,
             global::System.Collections.Generic.IList<global::Vercel.GetProjectResponseService>? services,
             global::System.Collections.Generic.IList<string>? skewProtectionAllowedDomains,
@@ -831,7 +861,7 @@ namespace Vercel
             global::Vercel.GetProjectResponseSpeedInsights? speedInsights,
             global::Vercel.GetProjectResponseSsoProtection? ssoProtection,
             global::Vercel.GetProjectResponseStaticIps? staticIps,
-            global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKShared8422af433e1bf486?>? targets,
+            global::System.Collections.Generic.Dictionary<string, global::Vercel.AutoSDKShared4eeb2998202898cf?>? targets,
             global::Vercel.GetProjectResponseTier? tier,
             global::Vercel.GetProjectResponseTracing? tracing,
             double? transferCompletedAt,
@@ -911,6 +941,8 @@ namespace Vercel
             this.PasswordProtection = passwordProtection;
             this.Paused = paused;
             this.Permissions = permissions;
+            this.PreviewDeploymentsDisabled = previewDeploymentsDisabled;
+            this.PreviewDeploymentSuffix = previewDeploymentSuffix;
             this.ProductionDeploymentsFastLane = productionDeploymentsFastLane;
             this.ProtectedSourcemaps = protectedSourcemaps;
             this.ProtectionBypass = protectionBypass;
@@ -921,6 +953,7 @@ namespace Vercel
             this.RootDirectory = rootDirectory;
             this.Sandbox = sandbox;
             this.Security = security;
+            this.ServerlessFunctionRegion = serverlessFunctionRegion;
             this.ServerlessFunctionZeroConfigFailover = serverlessFunctionZeroConfigFailover;
             this.Services = services;
             this.SkewProtectionAllowedDomains = skewProtectionAllowedDomains;

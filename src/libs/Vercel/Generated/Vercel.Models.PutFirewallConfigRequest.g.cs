@@ -47,7 +47,7 @@ namespace Vercel
         public global::System.Collections.Generic.IList<global::Vercel.PutFirewallConfigRequestIp>? Ips { get; set; }
 
         /// <summary>
-        ///
+        /// Enable BotID Deep Analysis on Pro or Enterprise. When omitted, the existing setting is preserved. This field is ignored on Hobby, where Basic BotID is available.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("botIdEnabled")]
         public bool? BotIdEnabled { get; set; }
@@ -76,7 +76,9 @@ namespace Vercel
         /// <param name="rules"></param>
         /// <param name="rulesets"></param>
         /// <param name="ips"></param>
-        /// <param name="botIdEnabled"></param>
+        /// <param name="botIdEnabled">
+        /// Enable BotID Deep Analysis on Pro or Enterprise. When omitted, the existing setting is preserved. This field is ignored on Hobby, where Basic BotID is available.
+        /// </param>
         /// <param name="logHeaders"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

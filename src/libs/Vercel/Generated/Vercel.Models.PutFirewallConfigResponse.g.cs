@@ -13,7 +13,7 @@ namespace Vercel
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("active")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.AutoSDKSharedeb5fe0ead5db865c Active { get; set; }
+        public required global::Vercel.AutoSDKShared2586402c61a23706 Active { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -29,7 +29,7 @@ namespace Vercel
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public PutFirewallConfigResponse(
-            global::Vercel.AutoSDKSharedeb5fe0ead5db865c active)
+            global::Vercel.AutoSDKShared2586402c61a23706 active)
         {
             this.Active = active ?? throw new global::System.ArgumentNullException(nameof(active));
         }

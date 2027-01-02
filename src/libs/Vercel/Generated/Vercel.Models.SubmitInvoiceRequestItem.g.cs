@@ -47,7 +47,7 @@ namespace Vercel
         public string? Details { get; set; }
 
         /// <summary>
-        /// Currency amount as a decimal string.
+        /// Non-negative unit price in USD as a decimal string. Fractional cents are accepted; Vercel computes the billed line amount from unrounded `price * quantity` and then rounds that line total to integer cents (`Math.round(price * quantity * 100)`).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("price")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -68,7 +68,7 @@ namespace Vercel
         public required string Units { get; set; }
 
         /// <summary>
-        /// Currency amount as a decimal string.
+        /// Expected line item total in USD as a decimal string. Must match `price * quantity` within $0.01 (`|price * quantity - total| &lt;= 0.01`). Billed line totals are computed from `price * quantity` rounded to integer cents, not from this field.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("total")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -88,12 +88,12 @@ namespace Vercel
         /// </param>
         /// <param name="name"></param>
         /// <param name="price">
-        /// Currency amount as a decimal string.
+        /// Non-negative unit price in USD as a decimal string. Fractional cents are accepted; Vercel computes the billed line amount from unrounded `price * quantity` and then rounds that line total to integer cents (`Math.round(price * quantity * 100)`).
         /// </param>
         /// <param name="quantity"></param>
         /// <param name="units"></param>
         /// <param name="total">
-        /// Currency amount as a decimal string.
+        /// Expected line item total in USD as a decimal string. Must match `price * quantity` within $0.01 (`|price * quantity - total| &lt;= 0.01`). Billed line totals are computed from `price * quantity` rounded to integer cents, not from this field.
         /// </param>
         /// <param name="resourceId">
         /// Partner's resource ID.

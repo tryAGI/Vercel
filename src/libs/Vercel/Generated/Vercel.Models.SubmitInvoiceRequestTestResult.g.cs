@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    ///
+    /// Optional simulated payment outcome webhook to emit after `marketplace.invoice.created` (delivering `marketplace.invoice.overdue` requires overdue webhooks to be enabled for the integration).
     /// </summary>
     public enum SubmitInvoiceRequestTestResult
     {

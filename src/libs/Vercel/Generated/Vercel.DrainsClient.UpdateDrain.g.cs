@@ -28,6 +28,7 @@ namespace Vercel
         partial void PrepareUpdateDrainArguments(
             global::System.Net.Http.HttpClient httpClient,
             ref string id,
+            ref bool? includeSecrets,
             ref string? teamId,
             ref string? slug,
             global::Vercel.UpdateDrainRequest request);
@@ -35,6 +36,7 @@ namespace Vercel
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string id,
+            bool? includeSecrets,
             string? teamId,
             string? slug,
             global::Vercel.UpdateDrainRequest request);
@@ -49,9 +51,13 @@ namespace Vercel
 
         /// <summary>
         /// Update an existing Drain<br/>
-        /// Update the configuration of an existing drain.
+        /// Update the configuration of an existing drain. Masked values in `delivery` that match what the API returned keep the stored values; other masked values are rejected, and only a drain connected to a Marketplace store can take its delivery from it. Endpoint and header values of a drain connected to a Marketplace store are masked for every caller.
         /// </summary>
         /// <param name="id"></param>
+        /// <param name="includeSecrets">
+        /// Return the endpoint, header values and signing secret of the drain in clear. Needs permission to update drains, and never applies to the values of a drain connected to a Marketplace store.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
         /// </param>
@@ -62,10 +68,11 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShareda7f579f4cee9d4f4> UpdateDrainAsync(
+        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShared07d0d14a14feab16> UpdateDrainAsync(
             string id,
 
             global::Vercel.UpdateDrainRequest request,
+            bool? includeSecrets = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
@@ -75,6 +82,7 @@ namespace Vercel
                 id: id,
 
                 request: request,
+                includeSecrets: includeSecrets,
                 teamId: teamId,
                 slug: slug,
                 requestOptions: requestOptions,
@@ -85,9 +93,13 @@ namespace Vercel
         }
         /// <summary>
         /// Update an existing Drain<br/>
-        /// Update the configuration of an existing drain.
+        /// Update the configuration of an existing drain. Masked values in `delivery` that match what the API returned keep the stored values; other masked values are rejected, and only a drain connected to a Marketplace store can take its delivery from it. Endpoint and header values of a drain connected to a Marketplace store are masked for every caller.
         /// </summary>
         /// <param name="id"></param>
+        /// <param name="includeSecrets">
+        /// Return the endpoint, header values and signing secret of the drain in clear. Needs permission to update drains, and never applies to the values of a drain connected to a Marketplace store.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
         /// </param>
@@ -98,10 +110,11 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShareda7f579f4cee9d4f4>> UpdateDrainAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShared07d0d14a14feab16>> UpdateDrainAsResponseAsync(
             string id,
 
             global::Vercel.UpdateDrainRequest request,
+            bool? includeSecrets = default,
             string? teamId = default,
             string? slug = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
@@ -114,6 +127,7 @@ namespace Vercel
             PrepareUpdateDrainArguments(
                 httpClient: HttpClient,
                 id: ref id,
+                includeSecrets: ref includeSecrets,
                 teamId: ref teamId,
                 slug: ref slug,
                 request: request);
@@ -145,6 +159,7 @@ namespace Vercel
                                 path: $"/v1/drains/{id}",
                                 baseUri: HttpClient.BaseAddress);
                             __pathBuilder
+                                .AddOptionalParameter("includeSecrets", includeSecrets?.ToString().ToLowerInvariant())
                                 .AddOptionalParameter("teamId", teamId)
                                 .AddOptionalParameter("slug", slug)
                                 ;
@@ -195,6 +210,7 @@ namespace Vercel
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
                     id: id,
+                    includeSecrets: includeSecrets,
                     teamId: teamId,
                     slug: slug,
                     request: request);
@@ -234,7 +250,7 @@ namespace Vercel
                     {
                         __response = await HttpClient.SendAsync(
                 request: __httpRequest,
-                completionOption: global::System.Net.Http.HttpCompletionOption.ResponseContentRead,
+                completionOption: global::Vercel.AutoSDKRequestOptionsSupport.GetCompletionOption(clientOptions: Options, requestOptions: requestOptions, fallbackValue: global::System.Net.Http.HttpCompletionOption.ResponseContentRead),
                 cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
                     }
                     catch (global::System.Net.Http.HttpRequestException __exception)
@@ -275,6 +291,26 @@ namespace Vercel
                             retryDelay: __retryDelay,
                             cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
                         continue;
+                    }
+
+                    if (__response != null &&
+                        (requestOptions?.OnResponseHeadersAsync is not null ||
+                         Options.OnResponseHeadersAsync is not null))
+                    {
+                        try
+                        {
+                            await global::Vercel.AutoSDKRequestOptionsSupport.OnResponseHeadersAsync(
+                                clientOptions: Options,
+                                requestOptions: requestOptions,
+                                response: __response,
+                                cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
+                        }
+                        catch
+                        {
+                            __response.Dispose();
+                            __response = null;
+                            throw;
+                        }
                     }
 
                     if (__response != null &&
@@ -400,7 +436,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_400 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_400,
                                     responseBody: __content_400,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -432,7 +468,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_401 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_401 is { Length: > 0 } ? __content_401 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_401,
                                     responseBody: __content_401,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -464,7 +500,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_402 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_402 is { Length: > 0 } ? __content_402 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_402,
                                     responseBody: __content_402,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -496,7 +532,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_403 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
                                     responseBody: __content_403,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -528,7 +564,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_404 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
                                     responseBody: __content_404,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -560,7 +596,7 @@ namespace Vercel
 
                                 throw global::Vercel.ApiException.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_410 ?? __response.ReasonPhrase ?? string.Empty,
+                                    message: __content_410 is { Length: > 0 } ? __content_410 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_410,
                                     responseBody: __content_410,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -590,9 +626,9 @@ namespace Vercel
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                                    var __value = global::Vercel.AutoSDKShareda7f579f4cee9d4f4.FromJson(__content, JsonSerializerContext) ??
+                                    var __value = global::Vercel.AutoSDKShared07d0d14a14feab16.FromJson(__content, JsonSerializerContext) ??
                                         throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
-                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShareda7f579f4cee9d4f4>(
+                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShared07d0d14a14feab16>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Vercel.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -602,7 +638,7 @@ namespace Vercel
                                 {
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -622,9 +658,9 @@ namespace Vercel
                 #endif
                                     ).ConfigureAwait(false);
 
-                                    var __value = await global::Vercel.AutoSDKShareda7f579f4cee9d4f4.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                    var __value = await global::Vercel.AutoSDKShared07d0d14a14feab16.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
                                         throw new global::System.InvalidOperationException("Response deserialization failed.");
-                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShareda7f579f4cee9d4f4>(
+                                    return new global::Vercel.AutoSDKHttpResponse<global::Vercel.AutoSDKShared07d0d14a14feab16>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Vercel.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -647,7 +683,7 @@ namespace Vercel
 
                                     throw global::Vercel.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -666,9 +702,13 @@ namespace Vercel
         }
         /// <summary>
         /// Update an existing Drain<br/>
-        /// Update the configuration of an existing drain.
+        /// Update the configuration of an existing drain. Masked values in `delivery` that match what the API returned keep the stored values; other masked values are rejected, and only a drain connected to a Marketplace store can take its delivery from it. Endpoint and header values of a drain connected to a Marketplace store are masked for every caller.
         /// </summary>
         /// <param name="id"></param>
+        /// <param name="includeSecrets">
+        /// Return the endpoint, header values and signing secret of the drain in clear. Needs permission to update drains, and never applies to the values of a drain connected to a Marketplace store.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="teamId">
         /// Example: team_1a2b3c4d5e6f7g8h9i0j1k2l
         /// </param>
@@ -685,11 +725,15 @@ namespace Vercel
         /// <param name="transforms"></param>
         /// <param name="status"></param>
         /// <param name="source"></param>
+        /// <param name="enableAutoPause">
+        /// Whether Vercel may pause the drain when most of its deliveries keep failing for 3 days. Defaults to `true`. Failure emails are sent either way.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShareda7f579f4cee9d4f4> UpdateDrainAsync(
+        public async global::System.Threading.Tasks.Task<global::Vercel.AutoSDKShared07d0d14a14feab16> UpdateDrainAsync(
             string id,
+            bool? includeSecrets = default,
             string? teamId = default,
             string? slug = default,
             string? name = default,
@@ -697,11 +741,12 @@ namespace Vercel
             global::System.Collections.Generic.IList<string>? projectIds = default,
             global::Vercel.OneOf<string, global::Vercel.UpdateDrainRequestFilter>? filter = default,
             global::System.Collections.Generic.Dictionary<string, global::Vercel.UpdateDrainRequestSchemas2>? schemas = default,
-            global::Vercel.OneOf<global::Vercel.UpdateDrainRequestDeliveryVariant1, global::Vercel.UpdateDrainRequestDeliveryVariant2, global::Vercel.UpdateDrainRequestDeliveryVariant3>? delivery = default,
+            global::Vercel.AutoSDKSharedbcd2cac592a87bb7? delivery = default,
             global::System.Collections.Generic.IList<global::Vercel.UpdateDrainRequestSamplingItem>? sampling = default,
             global::System.Collections.Generic.IList<global::Vercel.UpdateDrainRequestTransform>? transforms = default,
             global::Vercel.UpdateDrainRequestStatus? status = default,
             global::Vercel.OneOf<global::Vercel.OneOf<global::Vercel.UpdateDrainRequestSourceVariant1, global::Vercel.UpdateDrainRequestSourceVariant2, global::Vercel.UpdateDrainRequestSourceVariant3>?, global::Vercel.UpdateDrainRequestSource2>? source = default,
+            bool? enableAutoPause = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -717,10 +762,12 @@ namespace Vercel
                 Transforms = transforms,
                 Status = status,
                 Source = source,
+                EnableAutoPause = enableAutoPause,
             };
 
             return await UpdateDrainAsync(
                 id: id,
+                includeSecrets: includeSecrets,
                 teamId: teamId,
                 slug: slug,
                 request: __request,

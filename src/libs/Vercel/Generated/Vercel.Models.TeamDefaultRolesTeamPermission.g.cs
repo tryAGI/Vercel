@@ -35,7 +35,15 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        AiTranscriptsFromTeamViewer,
+        /// <summary>
+        ///
+        /// </summary>
         ConnectorManager,
+        /// <summary>
+        ///
+        /// </summary>
+        ConnectorProjectDeveloper,
         /// <summary>
         ///
         /// </summary>
@@ -104,7 +112,9 @@ namespace Vercel
                 TeamDefaultRolesTeamPermission.AiGatewayTranscriptsManager => "AiGatewayTranscriptsManager",
                 TeamDefaultRolesTeamPermission.AiGatewayTranscriptsViewer => "AiGatewayTranscriptsViewer",
                 TeamDefaultRolesTeamPermission.AiGatewayUser => "AiGatewayUser",
+                TeamDefaultRolesTeamPermission.AiTranscriptsFromTeamViewer => "AiTranscriptsFromTeamViewer",
                 TeamDefaultRolesTeamPermission.ConnectorManager => "ConnectorManager",
+                TeamDefaultRolesTeamPermission.ConnectorProjectDeveloper => "ConnectorProjectDeveloper",
                 TeamDefaultRolesTeamPermission.CreateProject => "CreateProject",
                 TeamDefaultRolesTeamPermission.EnvVariableManager => "EnvVariableManager",
                 TeamDefaultRolesTeamPermission.EnvironmentManager => "EnvironmentManager",
@@ -133,7 +143,9 @@ namespace Vercel
                 "AiGatewayTranscriptsManager" => TeamDefaultRolesTeamPermission.AiGatewayTranscriptsManager,
                 "AiGatewayTranscriptsViewer" => TeamDefaultRolesTeamPermission.AiGatewayTranscriptsViewer,
                 "AiGatewayUser" => TeamDefaultRolesTeamPermission.AiGatewayUser,
+                "AiTranscriptsFromTeamViewer" => TeamDefaultRolesTeamPermission.AiTranscriptsFromTeamViewer,
                 "ConnectorManager" => TeamDefaultRolesTeamPermission.ConnectorManager,
+                "ConnectorProjectDeveloper" => TeamDefaultRolesTeamPermission.ConnectorProjectDeveloper,
                 "CreateProject" => TeamDefaultRolesTeamPermission.CreateProject,
                 "EnvVariableManager" => TeamDefaultRolesTeamPermission.EnvVariableManager,
                 "EnvironmentManager" => TeamDefaultRolesTeamPermission.EnvironmentManager,

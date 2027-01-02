@@ -13,7 +13,9 @@ namespace Vercel
         /// </param>
         /// <param name="idOrName"></param>
         /// <param name="limit"></param>
-        /// <param name="cursor"></param>
+        /// <param name="cursor">
+        /// Opaque pagination cursor returned by a previous list response.
+        /// </param>
         /// <param name="sortBy">
         /// Field to sort the non-pinned tags by.<br/>
         /// Default Value: updatedAt
@@ -51,7 +53,9 @@ namespace Vercel
         /// </param>
         /// <param name="idOrName"></param>
         /// <param name="limit"></param>
-        /// <param name="cursor"></param>
+        /// <param name="cursor">
+        /// Opaque pagination cursor returned by a previous list response.
+        /// </param>
         /// <param name="sortBy">
         /// Field to sort the non-pinned tags by.<br/>
         /// Default Value: updatedAt

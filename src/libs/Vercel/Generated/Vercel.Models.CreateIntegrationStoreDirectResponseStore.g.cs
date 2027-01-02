@@ -124,6 +124,12 @@ namespace Vercel
         public global::Vercel.CreateIntegrationStoreDirectResponseStoreProtocolSettings? ProtocolSettings { get; set; }
 
         /// <summary>
+        /// Metadata about the OIDC resource tokens Vercel can mint for this resource.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("resourceTokenMetadata")]
+        public global::Vercel.CreateIntegrationStoreDirectResponseStoreResourceTokenMetadata? ResourceTokenMetadata { get; set; }
+
+        /// <summary>
         /// The timestamp when secret rotation was completed.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("secretRotationCompletedAt")]
@@ -200,6 +206,9 @@ namespace Vercel
         /// The ID of the parent resource. Used to establish a parent-child relationship between resources, such as sandbox resources linking to their owner account resource.
         /// </param>
         /// <param name="protocolSettings"></param>
+        /// <param name="resourceTokenMetadata">
+        /// Metadata about the OIDC resource tokens Vercel can mint for this resource.
+        /// </param>
         /// <param name="secretRotationCompletedAt">
         /// The timestamp when secret rotation was completed.
         /// </param>
@@ -239,6 +248,7 @@ namespace Vercel
             global::Vercel.CreateIntegrationStoreDirectResponseStoreOwnership? ownership,
             string? parentId,
             global::Vercel.CreateIntegrationStoreDirectResponseStoreProtocolSettings? protocolSettings,
+            global::Vercel.CreateIntegrationStoreDirectResponseStoreResourceTokenMetadata? resourceTokenMetadata,
             double? secretRotationCompletedAt,
             double? secretRotationRequestedAt,
             string? secretRotationRequestedBy,
@@ -264,6 +274,7 @@ namespace Vercel
             this.ParentId = parentId;
             this.Product = product ?? throw new global::System.ArgumentNullException(nameof(product));
             this.ProtocolSettings = protocolSettings;
+            this.ResourceTokenMetadata = resourceTokenMetadata;
             this.SecretRotationCompletedAt = secretRotationCompletedAt;
             this.SecretRotationRequestedAt = secretRotationRequestedAt;
             this.SecretRotationRequestedBy = secretRotationRequestedBy;

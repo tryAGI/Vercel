@@ -33,6 +33,14 @@ namespace Vercel
         public string? GitlabLogin { get; set; }
 
         /// <summary>
+        /// The display name of an app or integration creator. Not set for users; use `username`.<br/>
+        /// Example: Vercel CLI
+        /// </summary>
+        /// <example>Vercel CLI</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("name")]
+        public string? Name { get; set; }
+
+        /// <summary>
         /// Principal type of the deployment creator. Defaults to `"user"` if absent (legacy deployments created before principal attribution was recorded).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
@@ -81,6 +89,10 @@ namespace Vercel
         /// The GitLab login of the user.<br/>
         /// Example: johndoe
         /// </param>
+        /// <param name="name">
+        /// The display name of an app or integration creator. Not set for users; use `username`.<br/>
+        /// Example: Vercel CLI
+        /// </param>
         /// <param name="type">
         /// Principal type of the deployment creator. Defaults to `"user"` if absent (legacy deployments created before principal attribution was recorded).
         /// </param>
@@ -96,12 +108,14 @@ namespace Vercel
             string? email,
             string? githubLogin,
             string? gitlabLogin,
+            string? name,
             global::Vercel.GetDeploymentsResponseDeploymentCreatorType? type,
             string? username)
         {
             this.Email = email;
             this.GithubLogin = githubLogin;
             this.GitlabLogin = gitlabLogin;
+            this.Name = name;
             this.Type = type;
             this.Uid = uid ?? throw new global::System.ArgumentNullException(nameof(uid));
             this.Username = username;

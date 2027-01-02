@@ -9,7 +9,7 @@ namespace Vercel
     public sealed partial class GetStorageStoresByIdResponse
     {
         /// <summary>
-        ///
+        /// The requested store.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("store")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -24,7 +24,9 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="GetStorageStoresByIdResponse" /> class.
         /// </summary>
-        /// <param name="store"></param>
+        /// <param name="store">
+        /// The requested store.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif

@@ -108,7 +108,7 @@ namespace Vercel
         /// Values for the selected connection method's template fields. Requires connectionMethod.
         /// </param>
         /// <param name="target">
-        /// Which of the service's targets this connector is for. Requires \"connectionMethod\" and must be one that method serves. Optional.
+        /// Which of the service's targets this connector is for. Requires "connectionMethod" and must be one that method serves. Optional.
         /// </param>
         /// <param name="uid">
         /// Optional team-scoped unique identifier for the connector. If omitted or empty, Connect generates a value.

@@ -4,7 +4,8 @@
 namespace Vercel
 {
     /// <summary>
-    /// Charge metadata including the Vercel ProjectId and ProjectName information
+    /// Charge metadata including the Vercel ProjectId and ProjectName information<br/>
+    /// Example: {"ProjectId":"prj_12HKQaOmR5t5Uy6vdcQsNIiZgHGB","ProjectName":"my-app"}
     /// </summary>
     public sealed partial class ListBillingChargesResponseTags
     {

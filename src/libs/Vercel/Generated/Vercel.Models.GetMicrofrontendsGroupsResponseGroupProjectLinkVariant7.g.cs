@@ -1,0 +1,131 @@
+
+#nullable enable
+
+namespace Vercel
+{
+    /// <summary>
+    ///
+    /// </summary>
+    public sealed partial class GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7
+    {
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("createdAt")]
+        public double? CreatedAt { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("deployHooks")]
+        public global::System.Collections.Generic.IList<global::Vercel.GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7DeployHook>? DeployHooks { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("gitCredentialId")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string GitCredentialId { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("org")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Org { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("productionBranch")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string ProductionBranch { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("repo")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Repo { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("repoId")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string RepoId { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("sourceless")]
+        public bool? Sourceless { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("type")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7TypeJsonConverter))]
+        public global::Vercel.GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7Type Type { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("updatedAt")]
+        public double? UpdatedAt { get; set; }
+
+        /// <summary>
+        /// Additional properties that are not explicitly defined in the schema
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonExtensionData]
+        public global::System.Collections.Generic.IDictionary<string, object> AdditionalProperties { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7" /> class.
+        /// </summary>
+        /// <param name="gitCredentialId"></param>
+        /// <param name="org"></param>
+        /// <param name="productionBranch"></param>
+        /// <param name="repo"></param>
+        /// <param name="repoId"></param>
+        /// <param name="createdAt"></param>
+        /// <param name="deployHooks"></param>
+        /// <param name="sourceless"></param>
+        /// <param name="type"></param>
+        /// <param name="updatedAt"></param>
+#if NET7_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
+#endif
+        public GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7(
+            string gitCredentialId,
+            string org,
+            string productionBranch,
+            string repo,
+            string repoId,
+            double? createdAt,
+            global::System.Collections.Generic.IList<global::Vercel.GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7DeployHook>? deployHooks,
+            bool? sourceless,
+            global::Vercel.GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7Type type,
+            double? updatedAt)
+        {
+            this.CreatedAt = createdAt;
+            this.DeployHooks = deployHooks;
+            this.GitCredentialId = gitCredentialId ?? throw new global::System.ArgumentNullException(nameof(gitCredentialId));
+            this.Org = org ?? throw new global::System.ArgumentNullException(nameof(org));
+            this.ProductionBranch = productionBranch ?? throw new global::System.ArgumentNullException(nameof(productionBranch));
+            this.Repo = repo ?? throw new global::System.ArgumentNullException(nameof(repo));
+            this.RepoId = repoId ?? throw new global::System.ArgumentNullException(nameof(repoId));
+            this.Sourceless = sourceless;
+            this.Type = type;
+            this.UpdatedAt = updatedAt;
+        }
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7" /> class.
+        /// </summary>
+        public GetMicrofrontendsGroupsResponseGroupProjectLinkVariant7()
+        {
+        }
+
+    }
+}

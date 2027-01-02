@@ -4,7 +4,8 @@
 namespace Vercel
 {
     /// <summary>
-    ///
+    /// Pricing currency (ISO 4217). Always `USD`, including when `PricingUnit` is `MIUs`.<br/>
+    /// Example: USD
     /// </summary>
     public enum ListBillingChargesResponsePricingCurrency
     {

@@ -30,11 +30,11 @@ namespace Vercel
         public required double ExpectedPrice { get; set; }
 
         /// <summary>
-        /// The contact information for the domain. Some TLDs require additional contact information. Use the [Get contact info schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema) endpoint to retrieve the required fields.
+        /// The contact information for the domain. Some TLDs require additional contact information, which is sent in `additional`. Use the [Get contact info schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema) endpoint to retrieve the required fields.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("contactInformation")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.BuySingleDomainRequestContactInformation ContactInformation { get; set; }
+        public required global::Vercel.AutoSDKShared3b3db00d710e39e9 ContactInformation { get; set; }
 
         /// <summary>
         /// The language code for the domain. For punycode domains, this must be provided. The list of supported language codes for a TLD can be retrieved from the [Get TLD](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-tld) endpoint.
@@ -59,7 +59,7 @@ namespace Vercel
         /// </param>
         /// <param name="expectedPrice"></param>
         /// <param name="contactInformation">
-        /// The contact information for the domain. Some TLDs require additional contact information. Use the [Get contact info schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema) endpoint to retrieve the required fields.
+        /// The contact information for the domain. Some TLDs require additional contact information, which is sent in `additional`. Use the [Get contact info schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema) endpoint to retrieve the required fields.
         /// </param>
         /// <param name="languageCode">
         /// The language code for the domain. For punycode domains, this must be provided. The list of supported language codes for a TLD can be retrieved from the [Get TLD](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-tld) endpoint.
@@ -71,7 +71,7 @@ namespace Vercel
             bool autoRenew,
             double years,
             double expectedPrice,
-            global::Vercel.BuySingleDomainRequestContactInformation contactInformation,
+            global::Vercel.AutoSDKShared3b3db00d710e39e9 contactInformation,
             string? languageCode)
         {
             this.AutoRenew = autoRenew;

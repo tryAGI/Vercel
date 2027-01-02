@@ -69,7 +69,9 @@ namespace Vercel
         /// <param name="rules"></param>
         /// <param name="rulesets"></param>
         /// <param name="ips"></param>
-        /// <param name="botIdEnabled"></param>
+        /// <param name="botIdEnabled">
+        /// Enable BotID Deep Analysis on Pro or Enterprise. When omitted, the existing setting is preserved. This field is ignored on Hobby, where Basic BotID is available.
+        /// </param>
         /// <param name="logHeaders"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

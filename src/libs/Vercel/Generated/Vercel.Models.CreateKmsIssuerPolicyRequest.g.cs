@@ -30,7 +30,7 @@ namespace Vercel
         public required global::System.Collections.Generic.IList<string> Environments { get; set; }
 
         /// <summary>
-        /// The claims that KMS should include in signed JWTs for this policy.
+        /// The claims that KMS should include in signed JWTs for this policy. At most 16 KiB as JSON.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tokenClaims")]
         public object? TokenClaims { get; set; }
@@ -52,7 +52,7 @@ namespace Vercel
         /// </param>
         /// <param name="kind"></param>
         /// <param name="tokenClaims">
-        /// The claims that KMS should include in signed JWTs for this policy.
+        /// The claims that KMS should include in signed JWTs for this policy. At most 16 KiB as JSON.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

@@ -15,6 +15,10 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        Adonisjs,
+        /// <summary>
+        ///
+        /// </summary>
         Angular,
         /// <summary>
         ///
@@ -319,6 +323,7 @@ namespace Vercel
             return value switch
             {
                 GetConfigurableLogDrainResponseProjectsMetadataItemFramework.ActixWeb => "actix-web",
+                GetConfigurableLogDrainResponseProjectsMetadataItemFramework.Adonisjs => "adonisjs",
                 GetConfigurableLogDrainResponseProjectsMetadataItemFramework.Angular => "angular",
                 GetConfigurableLogDrainResponseProjectsMetadataItemFramework.Ash => "ash",
                 GetConfigurableLogDrainResponseProjectsMetadataItemFramework.Astro => "astro",
@@ -403,6 +408,7 @@ namespace Vercel
             return value switch
             {
                 "actix-web" => GetConfigurableLogDrainResponseProjectsMetadataItemFramework.ActixWeb,
+                "adonisjs" => GetConfigurableLogDrainResponseProjectsMetadataItemFramework.Adonisjs,
                 "angular" => GetConfigurableLogDrainResponseProjectsMetadataItemFramework.Angular,
                 "ash" => GetConfigurableLogDrainResponseProjectsMetadataItemFramework.Ash,
                 "astro" => GetConfigurableLogDrainResponseProjectsMetadataItemFramework.Astro,

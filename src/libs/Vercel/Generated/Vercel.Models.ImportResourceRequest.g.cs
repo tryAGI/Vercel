@@ -74,6 +74,12 @@ namespace Vercel
         public global::Vercel.ImportResourceRequestCustomClaims? CustomClaims { get; set; }
 
         /// <summary>
+        /// Claims that can be set when minting a resource token with a user token. A claim set by the caller replaces the value given by custom claims. Never applies to tokens minted with a deployment or project OIDC token.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("callerClaims")]
+        public global::Vercel.ImportResourceRequestCallerClaims? CallerClaims { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -94,6 +100,9 @@ namespace Vercel
         /// <param name="customClaims">
         /// Custom claims embedded in the resource tokens Vercel mints for this resource.
         /// </param>
+        /// <param name="callerClaims">
+        /// Claims that can be set when minting a resource token with a user token. A claim set by the caller replaces the value given by custom claims. Never applies to tokens minted with a deployment or project OIDC token.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -107,7 +116,8 @@ namespace Vercel
             global::Vercel.ImportResourceRequestNotification? notification,
             object? extras,
             global::System.Collections.Generic.IList<global::Vercel.ImportResourceRequestSecret>? secrets,
-            global::Vercel.ImportResourceRequestCustomClaims? customClaims)
+            global::Vercel.ImportResourceRequestCustomClaims? customClaims,
+            global::Vercel.ImportResourceRequestCallerClaims? callerClaims)
         {
             this.Ownership = ownership;
             this.ProductId = productId ?? throw new global::System.ArgumentNullException(nameof(productId));
@@ -119,6 +129,7 @@ namespace Vercel
             this.Extras = extras;
             this.Secrets = secrets;
             this.CustomClaims = customClaims;
+            this.CallerClaims = callerClaims;
         }
 
         /// <summary>

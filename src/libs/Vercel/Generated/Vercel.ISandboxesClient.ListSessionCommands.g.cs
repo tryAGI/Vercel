@@ -6,7 +6,7 @@ namespace Vercel
     {
         /// <summary>
         /// List commands<br/>
-        /// Retrieves a list of all commands that have been executed in a session, including their current status, exit codes, and execution times, ordered from the most recent to the oldest.
+        /// Retrieves up to 50 commands executed in a session, including their status, exit codes, and execution times. Commands are selected in command ID order and the returned commands are sorted by start time, newest first.
         /// </summary>
         /// <param name="sessionId">
         /// The unique identifier of the session to list commands for.<br/>
@@ -29,7 +29,7 @@ namespace Vercel
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// List commands<br/>
-        /// Retrieves a list of all commands that have been executed in a session, including their current status, exit codes, and execution times, ordered from the most recent to the oldest.
+        /// Retrieves up to 50 commands executed in a session, including their status, exit codes, and execution times. Commands are selected in command ID order and the returned commands are sorted by start time, newest first.
         /// </summary>
         /// <param name="sessionId">
         /// The unique identifier of the session to list commands for.<br/>

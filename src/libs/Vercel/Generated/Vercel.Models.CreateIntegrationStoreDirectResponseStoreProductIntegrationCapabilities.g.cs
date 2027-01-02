@@ -77,6 +77,12 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("multipleConnectedAccounts")]
+        public bool? MultipleConnectedAccounts { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("nativeImportResource")]
         public bool? NativeImportResource { get; set; }
 
@@ -149,6 +155,7 @@ namespace Vercel
         /// <param name="mcp"></param>
         /// <param name="mcpConfiguration"></param>
         /// <param name="mcpReadonly"></param>
+        /// <param name="multipleConnectedAccounts"></param>
         /// <param name="nativeImportResource"></param>
         /// <param name="provisioning"></param>
         /// <param name="requiresBrowserInstall"></param>
@@ -173,6 +180,7 @@ namespace Vercel
             bool? mcp,
             bool? mcpConfiguration,
             bool? mcpReadonly,
+            bool? multipleConnectedAccounts,
             bool? nativeImportResource,
             bool? provisioning,
             bool? requiresBrowserInstall,
@@ -194,6 +202,7 @@ namespace Vercel
             this.Mcp = mcp;
             this.McpConfiguration = mcpConfiguration;
             this.McpReadonly = mcpReadonly;
+            this.MultipleConnectedAccounts = multipleConnectedAccounts;
             this.NativeImportResource = nativeImportResource;
             this.Provisioning = provisioning;
             this.RequiresBrowserInstall = requiresBrowserInstall;

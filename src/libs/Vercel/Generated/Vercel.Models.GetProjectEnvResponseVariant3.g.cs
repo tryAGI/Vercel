@@ -103,8 +103,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("target")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<string>, global::Vercel.GetProjectEnvResponseVariant3Target?>))]
-        public global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.GetProjectEnvResponseVariant3Target?>? Target { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::Vercel.GetProjectEnvResponseVariant3TargetItem>, global::Vercel.GetProjectEnvResponseVariant3Target?>))]
+        public global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetProjectEnvResponseVariant3TargetItem>, global::Vercel.GetProjectEnvResponseVariant3Target?>? Target { get; set; }
 
         /// <summary>
         ///
@@ -201,7 +201,7 @@ namespace Vercel
             global::Vercel.GetProjectEnvResponseVariant3InternalContentHint? internalContentHint,
             string? legacyValue,
             string? sunsetSecretId,
-            global::Vercel.OneOf<global::System.Collections.Generic.IList<string>, global::Vercel.GetProjectEnvResponseVariant3Target?>? target,
+            global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.GetProjectEnvResponseVariant3TargetItem>, global::Vercel.GetProjectEnvResponseVariant3Target?>? target,
             double? updatedAt,
             string? updatedBy,
             global::Vercel.GetProjectEnvResponseVariant3Visibility? visibility)

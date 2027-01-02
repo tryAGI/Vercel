@@ -38,6 +38,8 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreProjectsMetadataItemDeploymentsAction))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework), TypeInfoPropertyName = "GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreStatus), TypeInfoPropertyName = "GetStorageStoresByIdResponseStoreStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreBillingState), TypeInfoPropertyName = "GetStorageStoresByIdResponseStoreBillingState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreType), TypeInfoPropertyName = "GetStorageStoresByIdResponseStoreType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStore))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreProjectFilter))]
@@ -55,14 +57,22 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreAccess), TypeInfoPropertyName = "CreateStorageStoresBlobResponseStoreAccess2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreKind), TypeInfoPropertyName = "CreateStorageStoresBlobResponseStoreKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreRegion), TypeInfoPropertyName = "CreateStorageStoresBlobResponseStoreRegion2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreBillingState), TypeInfoPropertyName = "CreateStorageStoresBlobResponseStoreBillingState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreType), TypeInfoPropertyName = "CreateStorageStoresBlobResponseStoreType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.DeleteStorageStoresBlobByIdResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, double>), TypeInfoPropertyName = "DictionaryStringDouble_System_Collections_Generic_Dictionary_string_double")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int?>), TypeInfoPropertyName = "DictionaryStringInt32_System_Collections_Generic_Dictionary_string_int_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string?>), TypeInfoPropertyName = "DictionaryStringString_System_Collections_Generic_Dictionary_string_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, double?>), TypeInfoPropertyName = "DictionaryStringDouble_System_Collections_Generic_Dictionary_string_double_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobRequestRegion?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobRequestRegion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobRequestAccess?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobRequestAccess2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreProjectFilterGitProvider?), TypeInfoPropertyName = "NullableGetStorageStoresByIdResponseStoreProjectFilterGitProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreProjectFilterGitProviders?), TypeInfoPropertyName = "NullableGetStorageStoresByIdResponseStoreProjectFilterGitProviders2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework?), TypeInfoPropertyName = "NullableGetStorageStoresByIdResponseStoreProjectsMetadataItemFramework2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreStatus?), TypeInfoPropertyName = "NullableGetStorageStoresByIdResponseStoreStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreBillingState?), TypeInfoPropertyName = "NullableGetStorageStoresByIdResponseStoreBillingState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.GetStorageStoresByIdResponseStoreType?), TypeInfoPropertyName = "NullableGetStorageStoresByIdResponseStoreType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreProjectFilterGitProvider?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobResponseStoreProjectFilterGitProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreProjectFilterGitProviders?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobResponseStoreProjectFilterGitProviders2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreProjectsMetadataItemFramework?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobResponseStoreProjectsMetadataItemFramework2")]
@@ -70,6 +80,8 @@ namespace Vercel
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreAccess?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobResponseStoreAccess2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreKind?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobResponseStoreKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreRegion?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobResponseStoreRegion2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreBillingState?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobResponseStoreBillingState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Vercel.CreateStorageStoresBlobResponseStoreType?), TypeInfoPropertyName = "NullableCreateStorageStoresBlobResponseStoreType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetStorageStoresByIdResponseStoreProjectFilterGitProvider>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetStorageStoresByIdResponseStoreProjectsMetadataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Vercel.GetStorageStoresByIdResponseStoreProjectsMetadataItemDeploymentsAction>))]
@@ -171,6 +183,14 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreStatus?)
 
+                    || typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreBillingState)
+
+                    || typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreBillingState?)
+
+                    || typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreType)
+
+                    || typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreType?)
+
                     || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreProjectFilterGitProvider)
 
                     || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreProjectFilterGitProvider?)
@@ -197,7 +217,15 @@ namespace Vercel
 
                     || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreRegion)
 
-                    || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreRegion?);
+                    || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreRegion?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreBillingState)
+
+                    || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreBillingState?)
+
+                    || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreType)
+
+                    || typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreType?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -262,6 +290,26 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreStatus?))
                 {
                     return new global::Vercel.JsonConverters.GetStorageStoresByIdResponseStoreStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreBillingState))
+                {
+                    return new global::Vercel.JsonConverters.GetStorageStoresByIdResponseStoreBillingStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreBillingState?))
+                {
+                    return new global::Vercel.JsonConverters.GetStorageStoresByIdResponseStoreBillingStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreType))
+                {
+                    return new global::Vercel.JsonConverters.GetStorageStoresByIdResponseStoreTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.GetStorageStoresByIdResponseStoreType?))
+                {
+                    return new global::Vercel.JsonConverters.GetStorageStoresByIdResponseStoreTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreProjectFilterGitProvider))
@@ -332,6 +380,26 @@ namespace Vercel
                 if (typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreRegion?))
                 {
                     return new global::Vercel.JsonConverters.CreateStorageStoresBlobResponseStoreRegionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreBillingState))
+                {
+                    return new global::Vercel.JsonConverters.CreateStorageStoresBlobResponseStoreBillingStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreBillingState?))
+                {
+                    return new global::Vercel.JsonConverters.CreateStorageStoresBlobResponseStoreBillingStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreType))
+                {
+                    return new global::Vercel.JsonConverters.CreateStorageStoresBlobResponseStoreTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Vercel.CreateStorageStoresBlobResponseStoreType?))
+                {
+                    return new global::Vercel.JsonConverters.CreateStorageStoresBlobResponseStoreTypeNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

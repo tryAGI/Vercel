@@ -67,6 +67,12 @@ namespace Vercel
         public global::Vercel.UpdateResourceRequestCustomClaims? CustomClaims { get; set; }
 
         /// <summary>
+        /// Claims that can be set when minting a resource token with a user token. A claim set by the caller replaces the value given by custom claims. Never applies to tokens minted with a deployment or project OIDC token.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("callerClaims")]
+        public global::Vercel.UpdateResourceRequestCallerClaims? CallerClaims { get; set; }
+
+        /// <summary>
         /// The credential types the resource accepts: `static` for long-lived secrets, `oidc` for Vercel resource OIDC tokens. Can be set freely while the resource has none. After that, only to confirm a change Vercel requested with a secrets rotation, once it is complete. Without `static`, all long-lived secrets must be expired and removed, and no new ones minted or injected.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("credentialTypes")]
@@ -92,6 +98,9 @@ namespace Vercel
         /// <param name="customClaims">
         /// Custom claims embedded in the resource tokens Vercel mints for this resource.
         /// </param>
+        /// <param name="callerClaims">
+        /// Claims that can be set when minting a resource token with a user token. A claim set by the caller replaces the value given by custom claims. Never applies to tokens minted with a deployment or project OIDC token.
+        /// </param>
         /// <param name="credentialTypes">
         /// The credential types the resource accepts: `static` for long-lived secrets, `oidc` for Vercel resource OIDC tokens. Can be set freely while the resource has none. After that, only to confirm a change Vercel requested with a secrets rotation, once it is complete. Without `static`, all long-lived secrets must be expired and removed, and no new ones minted or injected.
         /// </param>
@@ -108,6 +117,7 @@ namespace Vercel
             object? extras,
             global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.UpdateResourceRequestSecret>, global::Vercel.UpdateResourceRequestSecrets>? secrets,
             global::Vercel.UpdateResourceRequestCustomClaims? customClaims,
+            global::Vercel.UpdateResourceRequestCallerClaims? callerClaims,
             global::System.Collections.Generic.IList<global::Vercel.UpdateResourceRequestCredentialType>? credentialTypes)
         {
             this.Ownership = ownership;
@@ -119,6 +129,7 @@ namespace Vercel
             this.Extras = extras;
             this.Secrets = secrets;
             this.CustomClaims = customClaims;
+            this.CallerClaims = callerClaims;
             this.CredentialTypes = credentialTypes;
         }
 

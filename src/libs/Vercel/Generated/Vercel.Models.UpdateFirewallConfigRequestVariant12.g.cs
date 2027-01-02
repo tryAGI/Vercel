@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// Update a custom rule
+    /// Remove an IP Blocking rule
     /// </summary>
     public sealed partial class UpdateFirewallConfigRequestVariant12
     {
@@ -12,8 +12,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("action")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Action { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant12ActionJsonConverter))]
+        public global::Vercel.UpdateFirewallConfigRequestVariant12Action Action { get; set; }
 
         /// <summary>
         ///
@@ -26,8 +26,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("value")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Vercel.UpdateFirewallConfigRequestVariant12Value Value { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.UpdateFirewallConfigRequestVariant12ValueJsonConverter))]
+        public global::Vercel.UpdateFirewallConfigRequestVariant12Value? Value { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -38,20 +38,20 @@ namespace Vercel
         /// <summary>
         /// Initializes a new instance of the <see cref="UpdateFirewallConfigRequestVariant12" /> class.
         /// </summary>
-        /// <param name="action"></param>
         /// <param name="id"></param>
+        /// <param name="action"></param>
         /// <param name="value"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateFirewallConfigRequestVariant12(
-            string action,
             string id,
-            global::Vercel.UpdateFirewallConfigRequestVariant12Value value)
+            global::Vercel.UpdateFirewallConfigRequestVariant12Action action,
+            global::Vercel.UpdateFirewallConfigRequestVariant12Value? value)
         {
-            this.Action = action ?? throw new global::System.ArgumentNullException(nameof(action));
+            this.Action = action;
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
-            this.Value = value ?? throw new global::System.ArgumentNullException(nameof(value));
+            this.Value = value;
         }
 
         /// <summary>

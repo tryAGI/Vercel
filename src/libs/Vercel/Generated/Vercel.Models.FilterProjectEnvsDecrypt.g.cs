@@ -4,13 +4,12 @@
 namespace Vercel
 {
     /// <summary>
-    /// If true, the environment variable value will be decrypted<br/>
-    /// Example: true
+    /// Deprecated. Use `GET /v1/projects/{idOrName}/env/{id}` to read the decrypted value of one `encrypted` variable. API v9 and later ignore `decrypt`: values of `encrypted` variables stay encrypted, and the `decrypted` field is `false`.
     /// </summary>
     public enum FilterProjectEnvsDecrypt
     {
         /// <summary>
-        ///
+        /// values of `encrypted` variables stay encrypted, and the `decrypted` field is `false`.
         /// </summary>
         False,
         /// <summary>

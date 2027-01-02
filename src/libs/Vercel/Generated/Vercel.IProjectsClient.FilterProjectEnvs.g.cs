@@ -19,8 +19,7 @@ namespace Vercel
         /// Example: feature-1
         /// </param>
         /// <param name="decrypt">
-        /// If true, the environment variable value will be decrypted<br/>
-        /// Example: true
+        /// Deprecated. Use `GET /v1/projects/{idOrName}/env/{id}` to read the decrypted value of one `encrypted` variable. API v9 and later ignore `decrypt`: values of `encrypted` variables stay encrypted, and the `decrypted` field is `false`.
         /// </param>
         /// <param name="source">
         /// The source that is calling the endpoint.<br/>
@@ -43,7 +42,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::Vercel.FilterProjectEnvsResponseVariant1, global::Vercel.FilterProjectEnvsResponseVariant2, global::Vercel.FilterProjectEnvsResponseVariant3>> FilterProjectEnvsAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.FilterProjectEnvsResponseVariant1Item>, global::Vercel.FilterProjectEnvsResponseVariant2, global::Vercel.FilterProjectEnvsResponseVariant3>> FilterProjectEnvsAsync(
             string idOrName,
             string? gitBranch = default,
             global::Vercel.FilterProjectEnvsDecrypt? decrypt = default,
@@ -67,8 +66,7 @@ namespace Vercel
         /// Example: feature-1
         /// </param>
         /// <param name="decrypt">
-        /// If true, the environment variable value will be decrypted<br/>
-        /// Example: true
+        /// Deprecated. Use `GET /v1/projects/{idOrName}/env/{id}` to read the decrypted value of one `encrypted` variable. API v9 and later ignore `decrypt`: values of `encrypted` variables stay encrypted, and the `decrypted` field is `false`.
         /// </param>
         /// <param name="source">
         /// The source that is calling the endpoint.<br/>
@@ -91,7 +89,7 @@ namespace Vercel
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Vercel.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::Vercel.FilterProjectEnvsResponseVariant1, global::Vercel.FilterProjectEnvsResponseVariant2, global::Vercel.FilterProjectEnvsResponseVariant3>>> FilterProjectEnvsAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Vercel.AutoSDKHttpResponse<global::Vercel.OneOf<global::System.Collections.Generic.IList<global::Vercel.FilterProjectEnvsResponseVariant1Item>, global::Vercel.FilterProjectEnvsResponseVariant2, global::Vercel.FilterProjectEnvsResponseVariant3>>> FilterProjectEnvsAsResponseAsync(
             string idOrName,
             string? gitBranch = default,
             global::Vercel.FilterProjectEnvsDecrypt? decrypt = default,

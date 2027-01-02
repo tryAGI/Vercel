@@ -11,7 +11,7 @@ namespace Vercel
         /// <summary>
         ///
         /// </summary>
-        AutomationBypass,
+        AppAutomationBypass,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Vercel
         {
             return value switch
             {
-                GetProjectResponseProtectionBypassVariant2Scope.AutomationBypass => "automation-bypass",
+                GetProjectResponseProtectionBypassVariant2Scope.AppAutomationBypass => "app-automation-bypass",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Vercel
         {
             return value switch
             {
-                "automation-bypass" => GetProjectResponseProtectionBypassVariant2Scope.AutomationBypass,
+                "app-automation-bypass" => GetProjectResponseProtectionBypassVariant2Scope.AppAutomationBypass,
                 _ => null,
             };
         }

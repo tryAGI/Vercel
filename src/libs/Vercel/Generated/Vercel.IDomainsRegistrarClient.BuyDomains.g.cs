@@ -47,14 +47,14 @@ namespace Vercel
         /// </param>
         /// <param name="domains"></param>
         /// <param name="contactInformation">
-        /// The contact information for the domain. Some TLDs require additional contact information. Use the [Get contact info schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema) endpoint to retrieve the required fields.
+        /// The contact information for the domain. Some TLDs require additional contact information, which is sent in `additional`. Use the [Get contact info schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema) endpoint to retrieve the required fields.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
         global::System.Threading.Tasks.Task<global::Vercel.BuyDomainsResponse> BuyDomainsAsync(
             global::System.Collections.Generic.IList<global::Vercel.BuyDomainsRequestDomain> domains,
-            global::Vercel.BuyDomainsRequestContactInformation contactInformation,
+            global::Vercel.AutoSDKShared3b3db00d710e39e9 contactInformation,
             string? teamId = default,
             global::Vercel.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);

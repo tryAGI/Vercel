@@ -1,4 +1,6 @@
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 #nullable enable
 
 namespace Vercel
@@ -73,9 +75,10 @@ namespace Vercel
         public required global::Vercel.TeamDefaultDeploymentProtection DefaultDeploymentProtection { get; set; }
 
         /// <summary>
-        /// Default deployment expiration settings for this team
+        /// Deprecated. Use /v1/settings/deployment-retention instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("defaultExpirationSettings")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Vercel.TeamDefaultExpirationSettings? DefaultExpirationSettings { get; set; }
 
         /// <summary>
@@ -224,7 +227,7 @@ namespace Vercel
         /// The membership of the authenticated User in relation to the Team.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("membership")]
-        public global::Vercel.AutoSDKShared39b84c098d962a66? Membership { get; set; }
+        public global::Vercel.AutoSDKSharedd30ba693eff004ad? Membership { get; set; }
 
         /// <summary>
         /// Name associated with the Team account, or `null` if none has been provided.<br/>
@@ -271,7 +274,7 @@ namespace Vercel
         public bool? Platform { get; set; }
 
         /// <summary>
-        /// The hostname that is current set as preview deployment suffix.<br/>
+        /// The hostname that is currently set as the Custom Domain Suffix (formerly Preview Deployment Suffix).<br/>
         /// Example: example.dev
         /// </summary>
         /// <example>example.dev</example>
@@ -416,9 +419,6 @@ namespace Vercel
         /// <param name="defaultContinuousUsageKind">
         /// Default continuous-usage billing kind for projects under this team. Absent means projects stay unmetered.
         /// </param>
-        /// <param name="defaultExpirationSettings">
-        /// Default deployment expiration settings for this team
-        /// </param>
         /// <param name="defaultPassport">
         /// Default Passport configuration for new projects in this team.
         /// </param>
@@ -500,7 +500,7 @@ namespace Vercel
         /// Example: true
         /// </param>
         /// <param name="previewDeploymentSuffix">
-        /// The hostname that is current set as preview deployment suffix.<br/>
+        /// The hostname that is currently set as the Custom Domain Suffix (formerly Preview Deployment Suffix).<br/>
         /// Example: example.dev
         /// </param>
         /// <param name="remoteCaching">
@@ -547,7 +547,6 @@ namespace Vercel
             global::Vercel.TeamBilling? billing,
             global::Vercel.TeamConnect? connect,
             global::Vercel.TeamDefaultContinuousUsageKind? defaultContinuousUsageKind,
-            global::Vercel.TeamDefaultExpirationSettings? defaultExpirationSettings,
             global::Vercel.TeamDefaultPassport? defaultPassport,
             global::Vercel.TeamDefaultProjectJobs? defaultProjectJobs,
             global::Vercel.TeamDefaultRoles? defaultRoles,
@@ -566,7 +565,7 @@ namespace Vercel
             double? integrationTokensInvalidatedAt,
             string? inviteCode,
             global::System.Collections.Generic.IList<global::Vercel.TeamIpBucket>? ipBuckets,
-            global::Vercel.AutoSDKShared39b84c098d962a66? membership,
+            global::Vercel.AutoSDKSharedd30ba693eff004ad? membership,
             string? name,
             global::Vercel.TeamNsnbConfig? nsnbConfig,
             string? orgRootTeamId,
@@ -593,7 +592,6 @@ namespace Vercel
             this.CreatorId = creatorId ?? throw new global::System.ArgumentNullException(nameof(creatorId));
             this.DefaultContinuousUsageKind = defaultContinuousUsageKind;
             this.DefaultDeploymentProtection = defaultDeploymentProtection ?? throw new global::System.ArgumentNullException(nameof(defaultDeploymentProtection));
-            this.DefaultExpirationSettings = defaultExpirationSettings;
             this.DefaultPassport = defaultPassport;
             this.DefaultProjectJobs = defaultProjectJobs;
             this.DefaultRoles = defaultRoles;

@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// The project role of the member that will be added. \"null\" will remove this project level role.<br/>
+    /// The project role of the member that will be added. "null" will remove this project level role.<br/>
     /// Example: ADMIN
     /// </summary>
     public enum UpdateTeamMemberRequestProjectRole

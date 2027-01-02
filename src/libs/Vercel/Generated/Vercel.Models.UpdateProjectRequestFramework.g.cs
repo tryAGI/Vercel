@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// The framework that is being used for this project. When `null` is used no framework is selected
+    /// The framework for this project. If you do not send this field, the project keeps its current framework. If you send `null`, the project uses the "Other" preset and Vercel does not detect the framework.
     /// </summary>
     public enum UpdateProjectRequestFramework
     {
@@ -12,6 +12,10 @@ namespace Vercel
         ///
         /// </summary>
         ActixWeb,
+        /// <summary>
+        ///
+        /// </summary>
+        Adonisjs,
         /// <summary>
         ///
         /// </summary>
@@ -319,6 +323,7 @@ namespace Vercel
             return value switch
             {
                 UpdateProjectRequestFramework.ActixWeb => "actix-web",
+                UpdateProjectRequestFramework.Adonisjs => "adonisjs",
                 UpdateProjectRequestFramework.Angular => "angular",
                 UpdateProjectRequestFramework.Ash => "ash",
                 UpdateProjectRequestFramework.Astro => "astro",
@@ -403,6 +408,7 @@ namespace Vercel
             return value switch
             {
                 "actix-web" => UpdateProjectRequestFramework.ActixWeb,
+                "adonisjs" => UpdateProjectRequestFramework.Adonisjs,
                 "angular" => UpdateProjectRequestFramework.Angular,
                 "ash" => UpdateProjectRequestFramework.Ash,
                 "astro" => UpdateProjectRequestFramework.Astro,

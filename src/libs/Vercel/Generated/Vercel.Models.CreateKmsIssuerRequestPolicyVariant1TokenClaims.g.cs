@@ -4,7 +4,7 @@
 namespace Vercel
 {
     /// <summary>
-    /// The claims that KMS should include in signed JWTs for this policy.
+    /// The claims that KMS should include in signed JWTs for this policy. At most 16 KiB as JSON.
     /// </summary>
     public sealed partial class CreateKmsIssuerRequestPolicyVariant1TokenClaims
     {

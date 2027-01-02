@@ -182,8 +182,8 @@ namespace Vercel
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("gitSource")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared4cd5b795d6ac66fcJsonConverter))]
-        public global::Vercel.AutoSDKShared4cd5b795d6ac66fc? GitSource { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.AutoSDKShared8e0c6598fa572badJsonConverter))]
+        public global::Vercel.AutoSDKShared8e0c6598fa572bad? GitSource { get; set; }
 
         /// <summary>
         /// A string holding the unique ID of the deployment<br/>
@@ -302,7 +302,7 @@ namespace Vercel
         public double? Ready { get; set; }
 
         /// <summary>
-        /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state<br/>
+        /// The state of the deployment. `READY` shows that the build is ready. `READY` does not show that production serves the deployment. A new production deployment starts to serve production traffic when `readySubstate` changes to `PROMOTED`.<br/>
         /// Example: READY
         /// </summary>
         /// <example>READY</example>
@@ -318,7 +318,7 @@ namespace Vercel
         public string? ReadyStateReason { get; set; }
 
         /// <summary>
-        /// Substate of deployment when readyState is 'READY' Tracks whether or not deployment has seen production traffic: - STAGED: never seen production traffic - ROLLING: in the process of having production traffic gradually transitioned. - PROMOTED: has seen production traffic
+        /// The substate of a deployment when `readyState` is `READY`: - `STAGED`: production does not serve the deployment. - `ROLLING`: a rolling release sends part of the production traffic to the deployment. - `PROMOTED`: Vercel promoted the deployment to serve production traffic. The value stays after a newer deployment takes production.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("readySubstate")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Vercel.JsonConverters.GetDeploymentResponseVariant3ReadySubstateJsonConverter))]
@@ -372,12 +372,6 @@ namespace Vercel
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("team")]
         public global::Vercel.GetDeploymentResponseVariant3Team? Team { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("ttyBuildLogs")]
-        public bool? TtyBuildLogs { get; set; }
 
         /// <summary>
         ///
@@ -468,7 +462,7 @@ namespace Vercel
         /// Example: false
         /// </param>
         /// <param name="readyState">
-        /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state<br/>
+        /// The state of the deployment. `READY` shows that the build is ready. `READY` does not show that production serves the deployment. A new production deployment starts to serve production traffic when `readySubstate` changes to `PROMOTED`.<br/>
         /// Example: READY
         /// </param>
         /// <param name="regions">
@@ -544,7 +538,7 @@ namespace Vercel
         /// <param name="ready"></param>
         /// <param name="readyStateReason"></param>
         /// <param name="readySubstate">
-        /// Substate of deployment when readyState is 'READY' Tracks whether or not deployment has seen production traffic: - STAGED: never seen production traffic - ROLLING: in the process of having production traffic gradually transitioned. - PROMOTED: has seen production traffic
+        /// The substate of a deployment when `readyState` is `READY`: - `STAGED`: production does not serve the deployment. - `ROLLING`: a rolling release sends part of the production traffic to the deployment. - `PROMOTED`: Vercel promoted the deployment to serve production traffic. The value stays after a newer deployment takes production.
         /// </param>
         /// <param name="softDeletedByRetention">
         /// flag to indicate if the deployment was deleted by retention policy<br/>
@@ -561,7 +555,6 @@ namespace Vercel
         /// <param name="team">
         /// The team that owns the deployment if any
         /// </param>
-        /// <param name="ttyBuildLogs"></param>
         /// <param name="type"></param>
         /// <param name="undeletedAt">
         /// A number containing the date when the deployment was undeleted at milliseconds<br/>
@@ -613,7 +606,7 @@ namespace Vercel
             string? errorLink,
             string? errorMessage,
             string? errorStep,
-            global::Vercel.AutoSDKShared4cd5b795d6ac66fc? gitSource,
+            global::Vercel.AutoSDKShared8e0c6598fa572bad? gitSource,
             double? initReadyAt,
             bool? isFirstBranchDeployment,
             global::System.Collections.Generic.IList<global::Vercel.GetDeploymentResponseVariant3Lambda>? lambdas,
@@ -633,7 +626,6 @@ namespace Vercel
             global::Vercel.GetDeploymentResponseVariant3Source? source,
             global::Vercel.GetDeploymentResponseVariant3Target? target,
             global::Vercel.GetDeploymentResponseVariant3Team? team,
-            bool? ttyBuildLogs,
             global::Vercel.GetDeploymentResponseVariant3Type type,
             double? undeletedAt,
             global::System.Collections.Generic.IList<string>? userAliases,
@@ -691,7 +683,6 @@ namespace Vercel
             this.Status = status;
             this.Target = target;
             this.Team = team;
-            this.TtyBuildLogs = ttyBuildLogs;
             this.Type = type;
             this.UndeletedAt = undeletedAt;
             this.Url = url ?? throw new global::System.ArgumentNullException(nameof(url));
